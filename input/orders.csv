@@ -1,0 +1,1001 @@
+order_id,customer_name,customer_email,order_date,quantity,unit_price,amount,status,currency
+ORD-00001,Hamza Khan,hamza.khan.1@acme.co,14-Apr-2026,4,70.97,283.88,pending,CAD
+ORD-00002,Fatima Raza,fatima.raza.2@northstar.io,07-06-2026,1,50.77,50.77,paid,AED
+ORD-00003,Ayesha Patel,ayesha.patel.3@shopmail.org,2026/01/27,7,106.60,746.20,cancelled,GBP
+ORD-00004,Ayesha Bennett,ayesha.bennett.4@shopmail.org,2026-02-27,6,131.90,791.40,paid,GBP
+ORD-00005,Fatima O'Brien,fatima.obrien.5@example.com,16-Mar-2026,14,161.01,2254.14,shipped,USD
+ORD-00006,Maya Patel,maya.patel.6@example.com,2026/03/11,2,252.67,505.34,refunded,AED
+ORD-00007,Elena Raza,elena.raza.7@shopmail.org,2026/05/29,1,300.79,300.79,shipped,USD
+ORD-00008,Usman Qureshi,usman.qureshi.8@example.com,2026-03-10,5,209.23,1046.15,shipped,EUR
+ORD-00009,Elena Siddiqui,elena.siddiqui.9@acme.co,2026-05-28,10,289.21,2892.10,cancelled,CAD
+ORD-00010,Omar Al-Mansoor,omar.al-mansoor.10@northstar.io,07-Apr-2026,15,291.42,4371.30,cancelled,EUR
+ORD-00011,Priya Qureshi,,2026-04-18,14,23.64,330.96,SHIPPED,PKR
+ORD-00012,Fatima Siddiqui,fatima.siddiqui.12@corp.net,27/03/2026,4,298.22,1192.88,delivered,CAD
+ORD-00013,Zainab García,  ZAINAB.GARCIA.13@shopmail.org  ,13-04-2026,12,256.78,3081.36,shipped,CAD
+ORD-00014,Noah Raza,noah.raza.14@northstar.io,15/03/2026,4,448.82,1795.28,paid,AED
+ORD-00015,Fatima Bennett,fatima.bennett.15@example.com,18-05-2026,3,285.89,857.67,refunded,PKR
+ORD-00016,Fatima O'Brien,fatima.obrien.16@northstar.io,14-Jan-2026,8,242.57,1940.56,cancelled,USD
+ORD-00017,  hamza  SHEIKH ,hamza.sheikh.17@corp.net,08/04/2026,13,291.84,3793.92,pending,GBP
+ORD-00018,   ,omar.al-mansoor.18@example.com,2026/04/09,9,345.14,3106.26,cancelled,USD
+ORD-00019,Lukas Qureshi,lukas.qureshi.19@corp.net,2026/01/11,4,76.83,307.32,paid,aed
+ORD-00020,Ayesha Raza,ayesha.raza.20@acme.co,2026-02-10,1,58.78,58.78,shipped,GBP
+ORD-00021,Bilal Siddiqui,bilal.siddiqui.21@corp.net,2026/05/26,2,331.91,663.82,pending,AED
+ORD-00022,Zainab Malik,zainab.malik.22@northstar.io,2026-01-26,3,126.26,378.78,CANCELLED,PKR
+ORD-00023,Sana Hassan,sana.hassan.23@acme.co,05/03/2026,11,295.77,3253.47,delivered,AED
+ORD-00024,Hamza Siddiqui,hamza.siddiqui.24@shopmail.org,30-05-2026,6,18.77,112.62,cancelled,EUR
+,Usman Khan,usman.khan.25@example.com,2026-05-31,4,39.19,156.76,pending,GBP
+ORD-00026,Usman García,  USMAN.GARCIA.26@northstar.io  ,22/04/2026,9,67.78,610.02,cancelled,AED
+ORD-00027,Usman Bennett,usman.bennett.27@northstar.io,2026-03-03,4,51.05,204.20,refunded,PKR
+ORD-00028,Noah O'Brien,noah.obrien.28@northstar.io,2026-06-02,11,297.35,3270.85,refunded,USD
+ORD-00029,Liam Hassan,liam.hassan.29@acme.co,2026-05-19,4,93.90,375.60,cancelled,PKR
+ORD-00030,Noah Malik,noah.malik.30@acme.co,2026/02/17,4,394.71,1578.84,pending,PKR
+ORD-00031,Hamza Khan,hamza.khan.31@corp.net,12/06/2026,2,417.56,835.12,paid,EUR
+ORD-00032,Hira Al-Mansoor,,05/03/2026,15,35.33,529.95,delivered,USD
+ORD-00033,José Bennett,jose.bennett.33@northstar.io,03-Apr-2026,7,316.35,2214.45,REFUNDED,AED
+ORD-00034,  hira  MALIK ,hira.malik.34@shopmail.org,01-04-2026,4,436.22,1744.88,cancelled,CAD
+ORD-00035,Bilal Hassan,bilal.hassan.35@acme.co,2026-06-01,1,266.83,266.83,cancelled,AED
+ORD-00036,Bilal Patel,bilal.patel.36@example.com,29/04/2026,2,271.61,543.22,refunded,EUR
+ORD-00037,Hamza Raza,hamza.raza.37@shopmail.org,18-Jan-2026,10,27.01,270.10,pending,PKR
+ORD-00038,Priya García,priya.garcia.38@shopmail.org,27-Mar-2026,4,126.50,506.00,paid,cad
+ORD-00039,   ,  LUKAS.AL-MANSOOR.39@acme.co  ,2026-05-28,1,211.37,211.37,cancelled,USD
+ORD-00040,Sana Patel,sana.patel.40@acme.co,2026-05-13,15,163.24,2448.60,pending,EUR
+ORD-00041,Lukas Malik,lukas.malik.41@northstar.io,2026-01-27,12,142.76,1713.12,refunded,AED
+ORD-00042,Lukas Sheikh,lukas.sheikh.42@example.com,12-05-2026,5,60.35,301.75,pending,CAD
+ORD-00043,Zainab García,zainab.garcia.43@acme.co,12-Jan-2026,4,325.61,1302.44,paid,CAD
+ORD-00044,José Patel,jose.patel.44@northstar.io,12-Apr-2026,15,409.54,6143.10,PENDING,USD
+ORD-00045,Noah Qureshi,noah.qureshi.45@acme.co,2026-06-04,1,156.43,156.43,paid,CAD
+,Omar Hassan,omar.hassan.46@northstar.io,2026-01-25,12,197.90,2374.80,pending,USD
+ORD-00047,Zainab Patel,zainab.patel.47@example.com,2026-03-13,10,252.89,2528.90,delivered,EUR
+ORD-00048,Lukas Müller,lukas.muller.48@example.com,2026-03-16,4,309.95,1239.80,refunded,USD
+ORD-00049,Noah Raza,noah.raza.49@shopmail.org,2026-04-16,14,81.08,1135.12,paid,PKR
+ORD-00050,Omar Hassan,omar.hassan.50@acme.co,2026-03-02,13,304.59,3959.67,refunded,EUR
+ORD-00051,  omar  BENNETT ,omar.bennett.51@example.com,2026-03-10,14,26.56,371.84,delivered,EUR
+ORD-00052,Maya Müller,  MAYA.MULLER.52@acme.co  ,2026-04-18,4,19.92,79.68,paid,PKR
+ORD-00053,José Qureshi,,2026/04/05,6,292.07,1752.42,delivered,CAD
+ORD-00054,Priya Khan,priya.khan.54@example.com,2026-04-10,3,265.25,795.75,shipped,USD
+ORD-00055,Noah Müller,noah.muller.55@acme.co,24-02-2026,10,443.06,4430.60,PENDING,PKR
+ORD-00056,Sana García,sana.garcia.56@example.com,24-Feb-2026,1,238.52,238.52,cancelled,CAD
+ORD-00057,Sana Müller,sana.muller.57@northstar.io,29-May-2026,11,415.10,4566.10,cancelled,gbp
+ORD-00058,Hamza Hassan,hamza.hassan.58@acme.co,06-Feb-2026,5,303.27,1516.35,shipped,PKR
+ORD-00059,Lukas Patel,lukas.patel.59@shopmail.org,27-Apr-2026,7,302.40,2116.80,delivered,CAD
+ORD-00060,   ,omar.raza.60@corp.net,2026-03-30,7,250.87,1756.09,pending,GBP
+ORD-00061,Sana O'Brien,sana.obrien.61@corp.net,11-Jan-2026,11,151.45,1665.95,delivered,PKR
+ORD-00062,Sana Patel,sana.patel.62@northstar.io,03-May-2026,11,46.85,515.35,cancelled,CAD
+ORD-00063,Priya Ahmed,priya.ahmed.63@shopmail.org,2026-03-28,4,364.79,1459.16,paid,USD
+ORD-00064,Usman Al-Mansoor,usman.al-mansoor.64@corp.net,2026-05-28,8,192.06,1536.48,refunded,AED
+ORD-00065,Liam Al-Mansoor,  LIAM.AL-MANSOOR.65@northstar.io  ,2026/04/14,3,298.49,895.47,pending,USD
+ORD-00066,Noah Siddiqui,noah.siddiqui.66@shopmail.org,03/02/2026,8,31.62,252.96,PAID,USD
+,Zainab Bennett,zainab.bennett.67@northstar.io,2026/01/31,9,271.80,2446.20,delivered,AED
+ORD-00068,  noah  QURESHI ,noah.qureshi.68@corp.net,2026-02-21,15,79.61,1194.15,delivered,PKR
+ORD-00069,Usman Qureshi,usman.qureshi.69@acme.co,2026-02-02,8,285.58,2284.64,shipped,PKR
+ORD-00070,Lukas Siddiqui,lukas.siddiqui.70@acme.co,2026-03-22,6,402.88,2417.28,pending,EUR
+ORD-00071,Usman O'Brien,usman.obrien.71@shopmail.org,22/04/2026,2,192.25,384.50,shipped,AED
+ORD-00072,Noah Khan,noah.khan.72@shopmail.org,2026-02-28,7,408.08,2856.56,cancelled,CAD
+ORD-00073,Liam Al-Mansoor,liam.al-mansoor.73@example.com,17-Mar-2026,5,341.41,1707.05,delivered,AED
+ORD-00074,Usman Al-Mansoor,,07-Apr-2026,7,223.43,1564.01,delivered,GBP
+ORD-00075,Liam Hassan,liam.hassan.75@shopmail.org,2026-02-16,15,65.72,985.80,cancelled,AED
+ORD-00076,Liam Raza,liam.raza.76@corp.net,2026-06-09,2,292.63,585.26,paid,pkr
+ORD-00077,Bilal García,bilal.garcia.77@northstar.io,2026-03-24,4,209.80,839.20,SHIPPED,PKR
+ORD-00078,Noah García,  NOAH.GARCIA.78@example.com  ,2026-02-15,1,339.45,339.45,pending,GBP
+ORD-00079,Fatima Bennett,fatima.bennett.79@example.com,2026-06-08,4,97.32,389.28,pending,AED
+ORD-00080,Usman Malik,usman.malik.80@northstar.io,2026-05-17,10,426.99,4269.90,delivered,CAD
+ORD-00081,Elena Malik,elena.malik.81@corp.net,2026-01-11,12,325.94,3911.28,paid,GBP
+ORD-00082,Ayesha García,ayesha.garcia.82@corp.net,11-03-2026,7,424.22,2969.54,paid,USD
+ORD-00083,Usman Ahmed,usman.ahmed.83@acme.co,2026-01-13,13,62.82,816.66,cancelled,USD
+ORD-00084,Noah Sheikh,noah.sheikh.84@acme.co,2026/05/29,9,294.74,2652.66,pending,PKR
+ORD-00085,  hira  AHMED ,hira.ahmed.85@northstar.io,2026-03-15,11,402.24,4424.64,delivered,CAD
+ORD-00086,Noah Malik,noah.malik.86@corp.net,07/04/2026,10,365.51,3655.10,cancelled,PKR
+ORD-00087,Noah Qureshi,noah.qureshi.87@corp.net,08/04/2026,6,384.68,2308.08,pending,GBP
+ORD-00088,Usman Bennett,usman.bennett.88@northstar.io,21/01/2026,10,303.84,3038.40,SHIPPED,USD
+ORD-00089,Priya Malik,priya.malik.89@northstar.io,22-04-2026,6,360.95,2165.70,shipped,GBP
+ORD-00090,José Patel,jose.patel.90@example.com,03/02/2026,4,47.21,188.84,refunded,PKR
+ORD-00091,Usman Hassan,  USMAN.HASSAN.91@northstar.io  ,2026-02-10,8,358.79,2870.32,pending,GBP
+ORD-00092,Liam Hassan,liam.hassan.92@shopmail.org,29-03-2026,11,265.68,2922.48,delivered,AED
+ORD-00093,Elena O'Brien,elena.obrien.93@corp.net,2026-03-23,6,319.11,1914.66,shipped,GBP
+ORD-00094,Usman Ahmed,usman.ahmed.94@shopmail.org,2026-03-27,2,336.74,673.48,refunded,EUR
+ORD-00095,Sana Hassan,sana.hassan.95@northstar.io,2026-04-06,12,269.21,3230.52,cancelled,aed
+ORD-00096,Hamza Qureshi,hamza.qureshi.96@shopmail.org,01-Apr-2026,4,168.47,673.88,shipped,USD
+ORD-00097,Zainab García,zainab.garcia.97@example.com,2026/06/02,9,138.19,1243.71,paid,CAD
+ORD-00098,Hira Ahmed,hira.ahmed.98@example.com,2026-01-20,5,216.27,1081.35,delivered,GBP
+ORD-00099,Bilal García,bilal.garcia.99@northstar.io,17-05-2026,14,38.28,535.92,DELIVERED,USD
+ORD-00100,Bilal Malik,bilal.malik.100@shopmail.org,22-01-2026,5,47.02,235.10,paid,USD
+ORD-00101,Noah Raza,noah.raza.101@corp.net,08/01/2026,4,351.19,1404.76,delivered,PKR
+ORD-00102,  lukas  QURESHI ,lukas.qureshi.102@corp.net,26-Feb-2026,5,259.98,1299.90,pending,AED
+ORD-00103,Hamza Bennett,hamza.bennett.103@shopmail.org,2026-01-06,4,126.08,504.32,pending,EUR
+ORD-00104,Omar Patel,  OMAR.PATEL.104@example.com  ,06/05/2026,1,189.45,189.45,refunded,AED
+ORD-00105,Lukas Khan,lukas.khan.105@shopmail.org,03-Apr-2026,12,134.04,1608.48,delivered,USD
+ORD-00106,Usman García,usman.garcia.106@corp.net,2026-04-26,7,60.06,420.42,paid,CAD
+ORD-00107,José Qureshi,jose.qureshi.107@shopmail.org,28-May-2026,1,82.59,82.59,shipped,AED
+ORD-00108,Lukas Al-Mansoor,lukas.al-mansoor.108@example.com,16-02-2026,12,143.45,1721.40,delivered,GBP
+ORD-00109,Hira Al-Mansoor,hira.al-mansoor.109@example.com,13-01-2026,1,401.29,401.29,refunded,GBP
+ORD-00110,José Khan,jose.khan.110@example.com,2026-04-18,11,377.74,4155.14,CANCELLED,AED
+ORD-00111,José Raza,jose.raza.111@example.com,2026-05-02,8,238.10,1904.80,delivered,GBP
+ORD-00112,Noah Sheikh,noah.sheikh.112@northstar.io,23-May-2026,8,162.78,1302.24,shipped,GBP
+ORD-00113,Hamza Qureshi,hamza.qureshi.113@shopmail.org,23/03/2026,7,315.06,2205.42,shipped,CAD
+ORD-00114,Bilal Al-Mansoor,bilal.al-mansoor.114@example.com,2026/03/27,5,151.90,759.50,delivered,aed
+ORD-00115,Ayesha Sheikh,ayesha.sheikh.115@corp.net,17-02-2026,7,33.38,233.66,cancelled,GBP
+ORD-00116,Hira Sheikh,hira.sheikh.116@northstar.io,02/06/2026,4,127.14,508.56,paid,GBP
+ORD-00117,Hira Ahmed,  HIRA.AHMED.117@example.com  ,11-01-2026,13,114.91,1493.83,paid,GBP
+ORD-00118,Ayesha Patel,ayesha.patel.118@northstar.io,2026-05-23,4,446.59,1786.36,pending,PKR
+ORD-00119,  zainab  AL-MANSOOR ,zainab.al-mansoor.119@acme.co,2026-02-05,12,129.94,1559.28,delivered,PKR
+ORD-00120,Maya Patel,maya.patel.120@shopmail.org,2026-03-09,4,415.58,1662.32,cancelled,CAD
+ORD-00121,Fatima García,not-an-email,2026-03-20,15,356.49,5347.35,SHIPPED,USD
+ORD-00122,Lukas Qureshi,lukas.qureshi.122@corp.net,18-01-2026,11,225.19,2477.09,paid,PKR
+ORD-00123,Hira Müller,hira.muller.123@acme.co,2026/01/25,13,248.88,3235.44,delivered,GBP
+ORD-00124,Sana Hassan,sana.hassan.124@shopmail.org,2026-01-20,7,112.38,786.66,delivered,USD
+ORD-00125,Hira Hassan,hira.hassan.125@northstar.io,09/03/2026,11,358.55,3944.05,refunded,EUR
+ORD-00126,Bilal Malik,alice@missingtld,15-01-2026,6,392.60,2355.60,delivered,USD
+ORD-00127,Maya Khan,maya.khan.127@shopmail.org,03/03/2026,14,297.93,4171.02,paid,USD
+ORD-00128,José Müller,jose.muller.128@corp.net,2026/03/06,11,44.88,493.68,shipped,CAD
+ORD-00129,Liam Müller,liam.muller.129@northstar.io,28-Jan-2026,1,281.49,281.49,paid,CAD
+ORD-00130,Lukas Siddiqui,  LUKAS.SIDDIQUI.130@example.com  ,24/02/2026,2,344.44,688.88,refunded,USD
+ORD-00131,Omar Hassan,bob..smith@example.com,2026-06-08,1,152.39,152.39,pending,GBP
+ORD-00132,Elena O'Brien,elena.obrien.132@shopmail.org,2026-04-14,9,191.01,1719.09,REFUNDED,EUR
+ORD-00133,Omar Ahmed,omar.ahmed.133@corp.net,2026-03-10,10,310.42,3104.20,delivered,aed
+ORD-00134,Usman Al-Mansoor,usman.al-mansoor.134@acme.co,18-Feb-2026,5,303.24,1516.20,delivered,GBP
+ORD-00135,Omar Ahmed,omar.ahmed.135@northstar.io,2026-03-19,10,141.28,1412.80,delivered,CAD
+ORD-00136,  maya  QURESHI ,@example.com,26/04/2026,7,385.39,2697.73,pending,EUR
+ORD-00137,Elena Raza,elena.raza.137@acme.co,2026-04-01,1,440.28,440.28,refunded,PKR
+ORD-00138,Ayesha Raza,ayesha.raza.138@example.com,11-01-2026,12,228.31,2739.72,shipped,EUR
+ORD-00139,Elena Siddiqui,elena.siddiqui.139@shopmail.org,08-Jan-2026,5,308.06,1540.30,refunded,CAD
+ORD-00140,Zainab Sheikh,zainab.sheikh.140@example.com,06-01-2026,11,26.87,295.57,delivered,USD
+ORD-00141,Elena Hassan,alice smith@example.com,2026-05-23,15,139.50,2092.50,refunded,PKR
+ORD-00142,Sana Malik,sana.malik.142@corp.net,2026-03-14,9,230.54,2074.86,shipped,EUR
+ORD-00143,Hira Bennett,  HIRA.BENNETT.143@acme.co  ,2026/03/21,13,60.23,782.99,PENDING,EUR
+ORD-00144,Usman Qureshi,usman.qureshi.144@northstar.io,2026-01-24,6,49.28,295.68,delivered,USD
+ORD-00145,Hamza Al-Mansoor,hamza.al-mansoor.145@acme.co,2026-04-09,10,177.34,1773.40,refunded,GBP
+ORD-00146,Usman Al-Mansoor,user@.example.com,2026-01-08,15,424.97,6374.55,shipped,AED
+ORD-00147,Fatima Sheikh,fatima.sheikh.147@northstar.io,2026-03-30,11,189.35,2082.85,paid,USD
+ORD-00148,Lukas Al-Mansoor,lukas.al-mansoor.148@example.com,22/05/2026,4,400.34,1601.36,paid,PKR
+ORD-00149,Elena Sheikh,elena.sheikh.149@corp.net,28-Feb-2026,10,336.47,3364.70,paid,PKR
+ORD-00150,Hamza Qureshi,hamza.qureshi.150@northstar.io,09-Jan-2026,7,423.15,2962.05,shipped,USD
+ORD-00151,Elena Siddiqui,user@domain.,2026-02-22,4,386.33,1545.32,pending,CAD
+ORD-00152,Elena Khan,elena.khan.152@northstar.io,06-Apr-2026,4,436.00,1744.00,delivered,usd
+ORD-00153,  sana  SHEIKH ,sana.sheikh.153@corp.net,2026/06/10,1,356.08,356.08,paid,EUR
+ORD-00154,Sana Ahmed,sana.ahmed.154@corp.net,2026/04/23,10,104.63,1046.30,PAID,GBP
+ORD-00155,Zainab Bennett,zainab.bennett.155@corp.net,15-06-2026,5,387.63,1938.15,paid,EUR
+ORD-00156,José Bennett,plainaddress,2026-05-18,11,391.17,4302.87,paid,USD
+ORD-00157,Usman Raza,usman.raza.157@acme.co,11/06/2026,3,126.39,379.17,paid,CAD
+ORD-00158,Hamza Hassan,hamza.hassan.158@example.com,2026-02-14,8,352.22,2817.76,cancelled,AED
+ORD-00159,Maya Patel,maya.patel.159@shopmail.org,2026-01-09,1,329.85,329.85,refunded,AED
+ORD-00160,Maya Sheikh,maya.sheikh.160@example.com,2026-05-31,8,382.74,3061.92,delivered,CAD
+ORD-00161,Hira Hassan,double@@example.com,2026-05-28,15,45.09,676.35,cancelled,EUR
+ORD-00162,Zainab García,zainab.garcia.162@corp.net,17-01-2026,9,323.20,2908.80,delivered,AED
+ORD-00163,Lukas Al-Mansoor,lukas.al-mansoor.163@corp.net,2026/01/12,7,53.19,372.33,refunded,USD
+ORD-00164,Sana O'Brien,sana.obrien.164@northstar.io,18/04/2026,7,158.80,1111.60,delivered,PKR
+ORD-00165,Hamza Müller,hamza.muller.165@northstar.io,27/03/2026,11,121.78,1339.58,PAID,CAD
+ORD-00166,Fatima Ahmed,bad@host..com,2026/05/23,7,52.04,364.28,refunded,GBP
+ORD-00167,Zainab Patel,zainab.patel.167@example.com,16/01/2026,9,256.92,2312.28,refunded,USD
+ORD-00168,Elena Qureshi,elena.qureshi.168@northstar.io,02-06-2026,5,273.98,1369.90,shipped,USD
+ORD-00169,Sana Malik,  SANA.MALIK.169@northstar.io  ,2026-04-19,14,57.17,800.38,cancelled,GBP
+ORD-00170,  josé  RAZA ,jose.raza.170@shopmail.org,26-Feb-2026,14,256.61,3592.54,cancelled,AED
+ORD-00171,Ayesha Raza,ayesha.raza.171@acme.co,2026-06-08,3,129.88,389.64,shipped,gbp
+ORD-00172,Ayesha Malik,ayesha.malik.172@shopmail.org,22-Jan-2026,11,186.05,2046.55,paid,CAD
+ORD-00173,Ayesha Ahmed,ayesha.ahmed.173@corp.net,2026-04-21,7,194.44,1361.08,shipped,EUR
+ORD-00174,Lukas Hassan,lukas.hassan.174@acme.co,2026-01-21,10,46.92,469.20,pending,EUR
+ORD-00175,Bilal Sheikh,bilal.sheikh.175@example.com,07/04/2026,8,301.08,2408.64,delivered,AED
+ORD-00176,Noah García,noah.garcia.176@shopmail.org,04-Feb-2026,2,161.55,323.10,PENDING,GBP
+ORD-00177,Hira Patel,hira.patel.177@acme.co,2026-06-04,4,183.61,734.44,cancelled,USD
+ORD-00178,Sana García,sana.garcia.178@shopmail.org,2026-05-11,13,122.06,1586.78,shipped,USD
+ORD-00179,Hira Hassan,hira.hassan.179@northstar.io,02-05-2026,3,176.98,530.94,refunded,EUR
+ORD-00180,Elena Ahmed,elena.ahmed.180@northstar.io,05-06-2026,7,17.76,124.32,pending,GBP
+ORD-00181,Noah Raza,noah.raza.181@northstar.io,2026-03-01,5,60.23,301.15,pending,GBP
+ORD-00182,Maya Qureshi,  MAYA.QURESHI.182@acme.co  ,24-05-2026,7,381.50,2670.50,paid,PKR
+ORD-00183,Liam Patel,liam.patel.183@example.com,2026-03-06,14,146.18,2046.52,shipped,EUR
+ORD-00184,Omar Ahmed,omar.ahmed.184@corp.net,17-May-2026,9,234.13,2107.17,shipped,GBP
+ORD-00185,Zainab Siddiqui,zainab.siddiqui.185@example.com,2026/05/09,5,96.40,482.00,cancelled,EUR
+ORD-00186,Fatima Malik,fatima.malik.186@northstar.io,17-Feb-2026,13,257.83,3351.79,cancelled,PKR
+ORD-00187,  priya  QURESHI ,priya.qureshi.187@acme.co,2026-05-08,8,39.58,316.64,DELIVERED,CAD
+ORD-00188,José Raza,jose.raza.188@example.com,2026-03-17,9,42.18,379.62,delivered,PKR
+ORD-00189,Bilal Müller,bilal.muller.189@acme.co,27-05-2026,11,390.20,4292.20,pending,AED
+ORD-00190,Liam Al-Mansoor,liam.al-mansoor.190@corp.net,2026/01/25,13,334.99,4354.87,pending,pkr
+ORD-00191,Sana Müller,sana.muller.191@corp.net,2026-02-14,9,75.95,683.55,pending,PKR
+ORD-00192,Priya Hassan,priya.hassan.192@example.com,06/02/2026,11,85.51,940.61,paid,CAD
+ORD-00193,Maya Patel,maya.patel.193@corp.net,10/01/2026,3,169.80,509.40,shipped,PKR
+ORD-00194,Priya Sheikh,priya.sheikh.194@corp.net,2026-06-02,13,287.41,3736.33,shipped,USD
+ORD-00195,Hamza Patel,  HAMZA.PATEL.195@northstar.io  ,2026/04/04,5,328.30,1641.50,refunded,AED
+ORD-00196,Zainab Müller,zainab.muller.196@example.com,17-Jan-2026,11,71.80,789.80,shipped,GBP
+ORD-00197,Liam Malik,liam.malik.197@corp.net,2026/05/25,5,255.71,1278.55,refunded,GBP
+ORD-00198,Zainab Sheikh,zainab.sheikh.198@corp.net,2026-05-23,11,304.84,3353.24,CANCELLED,GBP
+ORD-00199,Elena García,elena.garcia.199@shopmail.org,2026-04-22,6,426.95,2561.70,delivered,EUR
+ORD-00200,Zainab Malik,zainab.malik.200@example.com,2026/04/01,14,356.67,4993.38,cancelled,AED
+ORD-00201,Bilal Sheikh,bilal.sheikh.201@acme.co,2026-01-08,3,272.59,817.77,paid,EUR
+ORD-00202,Omar Hassan,omar.hassan.202@northstar.io,04/06/2026,7,169.97,1189.79,refunded,EUR
+ORD-00203,Lukas Bennett,lukas.bennett.203@northstar.io,2026-04-17,9,114.85,1033.65,delivered,EUR
+ORD-00204,  maya  AL-MANSOOR ,maya.al-mansoor.204@acme.co,2026/03/10,9,241.85,2176.65,paid,EUR
+ORD-00205,Zainab Qureshi,zainab.qureshi.205@acme.co,2026-06-02,11,221.20,2433.20,shipped,AED
+ORD-00206,Hamza García,hamza.garcia.206@example.com,2026/05/05,5,207.43,1037.15,cancelled,EUR
+ORD-00207,Noah Ahmed,noah.ahmed.207@shopmail.org,2026-02-20,15,163.49,2452.35,pending,PKR
+ORD-00208,Liam Patel,  LIAM.PATEL.208@acme.co  ,2026-04-16,7,447.59,3133.13,shipped,EUR
+ORD-00209,Priya Ahmed,priya.ahmed.209@acme.co,2026/05/09,3,26.37,79.11,DELIVERED,cad
+ORD-00210,Zainab Bennett,zainab.bennett.210@northstar.io,2026-02-21,10,11.81,118.10,pending,USD
+ORD-00211,Sana Qureshi,sana.qureshi.211@shopmail.org,2026-02-30,12,277.71,3332.52,delivered,USD
+ORD-00212,Lukas Siddiqui,lukas.siddiqui.212@acme.co,15/05/2026,1,114.53,114.53,refunded,AED
+ORD-00213,Fatima Ahmed,fatima.ahmed.213@northstar.io,2026-01-14,9,16.74,150.66,cancelled,AED
+ORD-00214,Zainab García,zainab.garcia.214@northstar.io,2026-06-15,10,164.92,1649.20,cancelled,PKR
+ORD-00215,Fatima Patel,fatima.patel.215@acme.co,2026-05-29,9,249.17,2242.53,cancelled,AED
+ORD-00216,Liam Qureshi,liam.qureshi.216@northstar.io,04-Jun-2026,11,179.92,1979.12,shipped,GBP
+ORD-00217,Ayesha Müller,ayesha.muller.217@example.com,2026-13-01,4,332.36,1329.44,refunded,USD
+ORD-00218,Priya Malik,priya.malik.218@example.com,2026/03/17,9,158.63,1427.67,refunded,EUR
+ORD-00219,Maya Hassan,maya.hassan.219@northstar.io,2026-04-30,13,68.90,895.70,refunded,PKR
+ORD-00220,Lukas Siddiqui,lukas.siddiqui.220@example.com,25/04/2026,15,27.96,419.40,SHIPPED,AED
+ORD-00221,  hira  GARCÍA ,  HIRA.GARCIA.221@example.com  ,2026-04-28,5,166.75,833.75,pending,CAD
+ORD-00222,José Ahmed,jose.ahmed.222@acme.co,2026-02-24,15,185.71,2785.65,delivered,PKR
+ORD-00223,Omar Al-Mansoor,omar.al-mansoor.223@northstar.io,32/01/2026,15,360.71,5410.65,shipped,USD
+ORD-00224,Noah Ahmed,noah.ahmed.224@northstar.io,2026-01-12,14,88.99,1245.86,shipped,GBP
+ORD-00225,Fatima Müller,fatima.muller.225@acme.co,29-Mar-2026,8,274.95,2199.60,delivered,EUR
+ORD-00226,Maya Müller,maya.muller.226@northstar.io,05/06/2026,12,392.75,4713.00,shipped,AED
+ORD-00227,José Sheikh,jose.sheikh.227@example.com,2026/05/27,11,290.32,3193.52,shipped,AED
+ORD-00228,Omar Khan,omar.khan.228@shopmail.org,2026-01-11,11,353.67,3890.37,pending,eur
+ORD-00229,Usman Bennett,usman.bennett.229@acme.co,not-a-date,7,427.74,2994.18,pending,AED
+ORD-00230,Maya Müller,maya.muller.230@acme.co,2026-02-22,13,43.37,563.81,paid,AED
+ORD-00231,Liam Müller,liam.muller.231@acme.co,13-04-2026,2,20.91,41.82,PAID,PKR
+ORD-00232,Liam Patel,liam.patel.232@example.com,09-04-2026,13,124.16,1614.08,delivered,EUR
+ORD-00233,Lukas Hassan,lukas.hassan.233@northstar.io,2026-04-25,2,69.29,138.58,pending,PKR
+ORD-00234,Maya Ahmed,  MAYA.AHMED.234@acme.co  ,2026-03-19,12,38.11,457.32,cancelled,GBP
+ORD-00235,Omar Hassan,omar.hassan.235@shopmail.org,2026/00/10,9,108.28,974.52,paid,EUR
+ORD-00236,Hira Khan,hira.khan.236@acme.co,25-01-2026,10,172.01,1720.10,cancelled,EUR
+ORD-00237,Fatima Ahmed,fatima.ahmed.237@acme.co,2026/03/06,12,326.16,3913.92,cancelled,PKR
+ORD-00238,  noah  QURESHI ,noah.qureshi.238@corp.net,28/05/2026,3,437.83,1313.49,refunded,USD
+ORD-00239,Maya Sheikh,maya.sheikh.239@corp.net,19-03-2026,3,396.24,1188.72,cancelled,CAD
+ORD-00240,Omar Bennett,omar.bennett.240@shopmail.org,25-02-2026,9,410.67,3696.03,pending,USD
+ORD-00241,Zainab García,zainab.garcia.241@shopmail.org,99-99-9999,6,421.25,2527.50,paid,GBP
+ORD-00242,Lukas Qureshi,lukas.qureshi.242@example.com,2026-04-12,4,289.24,1156.96,CANCELLED,GBP
+ORD-00243,Lukas Raza,lukas.raza.243@corp.net,2026-05-23,9,291.85,2626.65,cancelled,AED
+ORD-00244,Omar Sheikh,omar.sheikh.244@corp.net,2026/01/12,6,380.63,2283.78,cancelled,USD
+ORD-00245,Ayesha Ahmed,ayesha.ahmed.245@example.com,19-01-2026,5,296.32,1481.60,cancelled,PKR
+ORD-00246,Ayesha Al-Mansoor,ayesha.al-mansoor.246@corp.net,2026/04/02,11,430.90,4739.90,delivered,EUR
+ORD-00247,Liam García,  LIAM.GARCIA.247@northstar.io  ,2025-04-31,12,35.89,430.68,delivered,pkr
+ORD-00248,Maya Siddiqui,maya.siddiqui.248@acme.co,11-Jan-2026,3,147.19,441.57,refunded,GBP
+ORD-00249,Elena O'Brien,elena.obrien.249@shopmail.org,13/03/2026,9,256.91,2312.19,shipped,EUR
+ORD-00250,Hamza García,hamza.garcia.250@northstar.io,2026/04/13,3,52.15,156.45,shipped,PKR
+ORD-00251,Noah Siddiqui,noah.siddiqui.251@shopmail.org,2026/03/24,15,263.97,3959.55,shipped,EUR
+ORD-00252,Omar Al-Mansoor,omar.al-mansoor.252@corp.net,2026-02-16,8,396.73,3173.84,delivered,USD
+ORD-00253,Liam Patel,liam.patel.253@northstar.io,yesterday,4,266.46,1065.84,PENDING,USD
+ORD-00254,Hira Raza,hira.raza.254@northstar.io,2026-04-03,9,13.10,117.90,pending,PKR
+ORD-00255,  josé  HASSAN ,jose.hassan.255@acme.co,04-03-2026,6,29.43,176.58,pending,AED
+ORD-00256,Sana Müller,sana.muller.256@corp.net,2026-04-03,2,179.69,359.38,delivered,AED
+ORD-00257,Hamza Malik,hamza.malik.257@example.com,2026-03-07,6,359.65,2157.90,shipped,AED
+ORD-00258,Zainab Siddiqui,zainab.siddiqui.258@corp.net,2026-02-05,7,229.78,1608.46,pending,USD
+ORD-00259,Priya Bennett,priya.bennett.259@northstar.io,2026-02-29,8,75.11,600.88,cancelled,EUR
+ORD-00260,Priya Malik,  PRIYA.MALIK.260@northstar.io  ,09-01-2026,12,380.67,4568.04,cancelled,GBP
+ORD-00261,Hira Hassan,hira.hassan.261@corp.net,31-Mar-2026,8,368.84,2950.72,shipped,GBP
+ORD-00262,Hamza O'Brien,hamza.obrien.262@corp.net,2026-03-29,13,405.41,5270.33,refunded,CAD
+ORD-00263,Hira García,hira.garcia.263@corp.net,2026-01-19,4,327.28,1309.12,cancelled,PKR
+ORD-00264,Liam Malik,liam.malik.264@shopmail.org,2026-06-07,10,427.18,4271.80,PENDING,EUR
+ORD-00265,Maya Müller,maya.muller.265@northstar.io,13/13/2026,7,313.67,2195.69,delivered,AED
+ORD-00266,Hira Qureshi,hira.qureshi.266@example.com,11/05/2026,9,100.83,907.47,shipped,cad
+ORD-00267,Liam Müller,liam.muller.267@shopmail.org,18-Feb-2026,15,244.34,3665.10,cancelled,GBP
+ORD-00268,José Raza,jose.raza.268@northstar.io,2026-04-27,4,132.40,529.60,shipped,EUR
+ORD-00269,Lukas Hassan,lukas.hassan.269@shopmail.org,2026-02-10,6,220.85,1325.10,cancelled,CAD
+ORD-00270,Lukas Ahmed,lukas.ahmed.270@corp.net,2026/01/27,7,404.08,2828.56,delivered,GBP
+ORD-00271,Zainab García,zainab.garcia.271@example.com,2026-04-03,12,44.31,531.72,delivered,CAD
+ORD-00272,  hira  SIDDIQUI ,hira.siddiqui.272@shopmail.org,2026-01-29,5,420.50,2102.50,refunded,GBP
+ORD-00273,Hamza Raza,  HAMZA.RAZA.273@corp.net  ,15-Apr-2026,4,31.86,127.44,cancelled,EUR
+ORD-00274,Usman Khan,usman.khan.274@example.com,2026/03/02,6,325.50,1953.00,pending,CAD
+ORD-00275,Zainab Khan,zainab.khan.275@corp.net,06-May-2026,7,297.10,2079.70,DELIVERED,PKR
+ORD-00276,Sana Bennett,sana.bennett.276@acme.co,25-03-2026,5,294.02,1470.10,pending,CAD
+ORD-00277,Usman Patel,usman.patel.277@example.com,2026/05/02,7,398.13,2786.91,paid,USD
+ORD-00278,Liam Bennett,liam.bennett.278@northstar.io,2026-04-29,15,339.44,5091.60,shipped,USD
+ORD-00279,Lukas Raza,lukas.raza.279@corp.net,19-May-2026,15,442.51,6637.65,shipped,PKR
+ORD-00280,Hira Malik,hira.malik.280@corp.net,2026-02-16,5,94.43,472.15,pending,GBP
+ORD-00281,Maya Sheikh,maya.sheikh.281@acme.co,29-Apr-2026,1,333.98,333.98,shipped,AED
+ORD-00282,Sana Malik,sana.malik.282@corp.net,04/03/2026,14,197.90,2770.60,shipped,USD
+ORD-00283,Hamza Malik,hamza.malik.283@shopmail.org,13/02/2026,6,421.73,2530.38,pending,GBP
+ORD-00284,Usman Al-Mansoor,usman.al-mansoor.284@acme.co,2026-03-23,5,266.07,1330.35,cancelled,USD
+ORD-00285,Elena Hassan,elena.hassan.285@shopmail.org,31/05/2026,11,61.58,677.38,shipped,eur
+ORD-00286,Lukas Hassan,  LUKAS.HASSAN.286@example.com  ,01/04/2026,6,280.24,1681.44,PAID,EUR
+ORD-00287,Zainab Al-Mansoor,zainab.al-mansoor.287@corp.net,2026/03/12,7,318.70,2230.90,delivered,AED
+ORD-00288,Sana Bennett,sana.bennett.288@shopmail.org,14-01-2026,14,356.34,4988.76,cancelled,PKR
+ORD-00289,  elena  AHMED ,elena.ahmed.289@corp.net,18-05-2026,1,374.57,374.57,cancelled,EUR
+ORD-00290,Zainab Malik,zainab.malik.290@acme.co,02-02-2026,8,60.70,485.60,paid,CAD
+ORD-00291,Hira Ahmed,hira.ahmed.291@corp.net,21/02/2026,13,34.01,442.13,paid,AED
+ORD-00292,Maya Raza,maya.raza.292@example.com,2026-01-23,8,305.85,2446.80,shipped,CAD
+ORD-00293,Liam García,liam.garcia.293@example.com,21-Apr-2026,10,41.67,416.70,delivered,GBP
+ORD-00294,Fatima Patel,fatima.patel.294@example.com,2026-05-29,15,217.45,3261.75,shipped,PKR
+ORD-00295,Zainab Bennett,zainab.bennett.295@northstar.io,2026-03-12,15,177.98,2669.70,delivered,PKR
+ORD-00296,Zainab Sheikh,zainab.sheikh.296@acme.co,2026-05-16,3,446.85,1340.55,delivered,AED
+ORD-00297,Usman Qureshi,usman.qureshi.297@example.com,10/06/2026,5,213.45,1067.25,REFUNDED,AED
+ORD-00298,Liam Qureshi,liam.qureshi.298@shopmail.org,13-Apr-2026,8,161.98,1295.84,shipped,EUR
+ORD-00299,Hamza Khan,  HAMZA.KHAN.299@northstar.io  ,2026-01-09,13,421.91,5484.83,pending,EUR
+ORD-00300,Fatima Ahmed,fatima.ahmed.300@corp.net,2026-06-07,8,272.82,2182.56,refunded,USD
+ORD-00301,Bilal O'Brien,bilal.obrien.301@northstar.io,17-04-2026,9,105.21,946.89,pending,EUR
+ORD-00302,Lukas Siddiqui,lukas.siddiqui.302@corp.net,2026-03-26,10,272.88,2728.80,refunded,GBP
+ORD-00303,Lukas Malik,lukas.malik.303@corp.net,20-04-2026,7,141.87,993.09,pending,AED
+ORD-00304,Omar Sheikh,omar.sheikh.304@northstar.io,24-Jan-2026,8,30.15,241.20,shipped,cad
+ORD-00305,Liam Bennett,liam.bennett.305@corp.net,26/03/2026,12,192.89,2314.68,paid,GBP
+ORD-00306,  omar  BENNETT ,omar.bennett.306@corp.net,2026-02-14,4,383.63,1534.52,shipped,CAD
+ORD-00307,Maya Khan,maya.khan.307@corp.net,2026-03-02,7,254.98,1784.86,paid,PKR
+ORD-00308,José Siddiqui,jose.siddiqui.308@acme.co,26-05-2026,15,207.63,3114.45,SHIPPED,USD
+ORD-00309,Sana Khan,sana.khan.309@acme.co,2026-03-11,11,275.99,3035.89,pending,USD
+ORD-00310,Sana Al-Mansoor,sana.al-mansoor.310@shopmail.org,2026-03-22,5,431.07,2155.35,pending,EUR
+ORD-00311,Hamza Hassan,hamza.hassan.311@northstar.io,2029-01-15,12,275.74,3308.88,paid,PKR
+ORD-00312,Priya Bennett,  PRIYA.BENNETT.312@acme.co  ,2026-03-10,8,244.57,1956.56,shipped,GBP
+ORD-00313,Elena Patel,elena.patel.313@northstar.io,2026/02/16,2,363.14,726.28,refunded,PKR
+ORD-00314,Priya Siddiqui,priya.siddiqui.314@acme.co,2026-03-27,7,29.64,207.48,paid,CAD
+ORD-00315,Ayesha García,ayesha.garcia.315@corp.net,2026-01-17,10,326.67,3266.70,shipped,EUR
+ORD-00316,Priya Siddiqui,priya.siddiqui.316@northstar.io,2029-02-15,14,117.74,1648.36,cancelled,CAD
+ORD-00317,Priya García,priya.garcia.317@northstar.io,2026-02-10,8,83.61,668.88,shipped,EUR
+ORD-00318,Hira Malik,hira.malik.318@corp.net,2026-05-31,9,24.40,219.60,pending,CAD
+ORD-00319,Ayesha O'Brien,ayesha.obrien.319@shopmail.org,17-04-2026,2,321.01,642.02,PENDING,EUR
+ORD-00320,Maya Müller,maya.muller.320@example.com,08-Jan-2026,11,303.21,3335.31,cancelled,PKR
+ORD-00321,Hira Khan,hira.khan.321@example.com,2029-03-15,9,190.69,1716.21,pending,AED
+ORD-00322,José Patel,jose.patel.322@acme.co,2026/06/11,9,367.70,3309.30,refunded,PKR
+ORD-00323,  omar  AHMED ,omar.ahmed.323@example.com,2026-02-01,3,115.65,346.95,cancelled,aed
+ORD-00324,Elena García,elena.garcia.324@northstar.io,2026-05-26,6,432.07,2592.42,delivered,AED
+ORD-00325,Usman García,  USMAN.GARCIA.325@example.com  ,07/06/2026,2,188.03,376.06,delivered,AED
+ORD-00326,Bilal Sheikh,bilal.sheikh.326@example.com,2029-04-15,2,229.69,459.38,delivered,CAD
+ORD-00327,Priya Raza,priya.raza.327@example.com,31-01-2026,15,28.24,423.60,paid,CAD
+ORD-00328,Hira García,hira.garcia.328@example.com,27-May-2026,11,417.22,4589.42,cancelled,AED
+ORD-00329,Bilal Malik,bilal.malik.329@acme.co,2026-06-11,4,268.09,1072.36,refunded,PKR
+ORD-00330,Lukas Malik,lukas.malik.330@corp.net,15-04-2026,10,377.16,3771.60,DELIVERED,CAD
+ORD-00331,Priya O'Brien,priya.obrien.331@shopmail.org,2029-05-15,9,337.87,3040.83,shipped,USD
+ORD-00332,Noah Siddiqui,noah.siddiqui.332@example.com,2026/03/20,10,348.25,3482.50,cancelled,PKR
+ORD-00333,Priya Khan,priya.khan.333@acme.co,20/02/2026,8,109.99,879.92,cancelled,PKR
+ORD-00334,Omar Sheikh,omar.sheikh.334@corp.net,10-Mar-2026,2,349.64,699.28,shipped,EUR
+ORD-00335,Fatima Ahmed,fatima.ahmed.335@acme.co,07-May-2026,7,322.99,2260.93,refunded,EUR
+ORD-00336,Liam Müller,liam.muller.336@acme.co,2029-06-15,2,11.79,23.58,shipped,PKR
+ORD-00337,José Ahmed,jose.ahmed.337@shopmail.org,24-05-2026,3,199.35,598.05,cancelled,AED
+ORD-00338,Noah Ahmed,  NOAH.AHMED.338@example.com  ,2026/05/24,6,253.63,1521.78,cancelled,AED
+ORD-00339,Priya Qureshi,priya.qureshi.339@northstar.io,12-06-2026,5,191.78,958.90,pending,CAD
+ORD-00340,  usman  RAZA ,usman.raza.340@corp.net,2026-05-03,11,177.21,1949.31,paid,GBP
+ORD-00341,José Al-Mansoor,jose.al-mansoor.341@shopmail.org,2029-07-15,3,200.97,602.91,DELIVERED,GBP
+ORD-00342,Fatima Müller,fatima.muller.342@acme.co,2026-04-13,12,284.83,3417.96,cancelled,aed
+ORD-00343,Maya Ahmed,maya.ahmed.343@shopmail.org,30/03/2026,1,427.46,427.46,shipped,AED
+ORD-00344,Priya Al-Mansoor,priya.al-mansoor.344@acme.co,2026-02-25,14,372.27,5211.78,refunded,AED
+ORD-00345,Lukas Müller,lukas.muller.345@corp.net,2026-04-25,8,147.90,1183.20,delivered,GBP
+ORD-00346,Hira Raza,hira.raza.346@shopmail.org,2029-08-15,7,132.97,930.79,delivered,GBP
+ORD-00347,Sana Raza,sana.raza.347@corp.net,30/04/2026,11,347.64,3824.04,pending,CAD
+ORD-00348,Sana Al-Mansoor,sana.al-mansoor.348@acme.co,29/05/2026,14,382.95,5361.30,delivered,CAD
+ORD-00349,Zainab Sheikh,zainab.sheikh.349@acme.co,2026/04/15,5,299.64,1498.20,refunded,PKR
+ORD-00350,Liam Ahmed,liam.ahmed.350@northstar.io,2026/01/13,8,265.98,2127.84,cancelled,AED
+ORD-00351,Noah Patel,  NOAH.PATEL.351@example.com  ,15-Mar-2026,12,403.97,4847.64,cancelled,AED
+ORD-00352,Fatima Ahmed,fatima.ahmed.352@shopmail.org,17-Mar-2026,3,294.50,883.50,PENDING,AED
+ORD-00353,Liam Bennett,liam.bennett.353@acme.co,25-02-2026,2,14.15,28.30,shipped,EUR
+ORD-00354,Usman Al-Mansoor,usman.al-mansoor.354@acme.co,07-03-2026,8,349.72,2797.76,cancelled,CAD
+ORD-00355,Zainab Müller,zainab.muller.355@example.com,2026/02/12,2,139.64,279.28,pending,USD
+ORD-00356,Zainab Müller,zainab.muller.356@acme.co,2026-03-20,8,354.97,2839.76,cancelled,PKR
+ORD-00357,  hira  AHMED ,hira.ahmed.357@northstar.io,2026-02-20,6,39.09,234.54,pending,CAD
+ORD-00358,Ayesha Qureshi,ayesha.qureshi.358@acme.co,19-05-2026,11,361.92,3981.12,refunded,EUR
+ORD-00359,Omar Patel,omar.patel.359@shopmail.org,2026/03/23,9,197.32,1775.88,delivered,EUR
+ORD-00360,Liam Sheikh,liam.sheikh.360@shopmail.org,29-Apr-2026,11,299.04,3289.44,delivered,USD
+ORD-00361,Sana Al-Mansoor,sana.al-mansoor.361@corp.net,2026-02-26,7,11.46,80.22,paid,eur
+ORD-00362,Fatima Raza,fatima.raza.362@example.com,2026-01-29,3,170.63,511.89,paid,PKR
+ORD-00363,José Sheikh,jose.sheikh.363@northstar.io,31/01/2026,11,147.55,1623.05,DELIVERED,AED
+ORD-00364,Hamza Müller,  HAMZA.MULLER.364@acme.co  ,2026/02/18,10,85.50,855.00,refunded,CAD
+ORD-00365,Lukas Raza,lukas.raza.365@corp.net,2026-05-25,11,68.50,753.50,pending,EUR
+ORD-00366,Hamza Malik,hamza.malik.366@acme.co,10-05-2026,9,180.62,1625.58,cancelled,EUR
+ORD-00367,Liam O'Brien,liam.obrien.367@shopmail.org,11-02-2026,11,246.22,2708.42,refunded,EUR
+ORD-00368,Omar Al-Mansoor,omar.al-mansoor.368@acme.co,2026-05-11,3,148.07,444.21,delivered,AED
+ORD-00369,Elena Khan,elena.khan.369@northstar.io,12-May-2026,4,368.60,1474.40,cancelled,AED
+ORD-00370,Hira O'Brien,hira.obrien.370@northstar.io,2026-03-01,12,379.47,4553.64,delivered,EUR
+ORD-00371,Ayesha Bennett,ayesha.bennett.371@shopmail.org,2026-04-02,1,130.57,130.57,cancelled,GBP
+ORD-00372,Maya Raza,maya.raza.372@northstar.io,2026/01/26,9,59.37,534.33,pending,GBP
+ORD-00373,Elena Patel,elena.patel.373@example.com,23-Feb-2026,9,105.77,951.93,delivered,USD
+ORD-00374,  usman  GARCÍA ,usman.garcia.374@example.com,2026/02/20,5,163.05,815.25,PENDING,PKR
+ORD-00375,Hamza Bennett,hamza.bennett.375@shopmail.org,2026/04/23,13,334.42,4347.46,refunded,GBP
+ORD-00376,Noah Malik,noah.malik.376@corp.net,11-05-2026,13,100.52,1306.76,paid,USD
+ORD-00377,Elena Patel,  ELENA.PATEL.377@acme.co  ,2026-01-14,9,83.67,753.03,refunded,GBP
+ORD-00378,José Qureshi,jose.qureshi.378@corp.net,2026-05-22,3,433.60,1300.80,delivered,USD
+ORD-00379,Zainab Hassan,zainab.hassan.379@shopmail.org,13/04/2026,3,322.87,968.61,paid,CAD
+ORD-00380,Hira Malik,hira.malik.380@corp.net,08-Apr-2026,11,191.97,2111.67,delivered,usd
+ORD-00381,Fatima O'Brien,fatima.obrien.381@corp.net,05/04/2026,12,421.96,5063.52,shipped,PKR
+ORD-00382,Priya Raza,priya.raza.382@example.com,23-May-2026,12,437.73,5252.76,refunded,CAD
+ORD-00383,Elena Qureshi,elena.qureshi.383@example.com,30/01/2026,7,105.45,738.15,delivered,EUR
+ORD-00384,José Müller,jose.muller.384@acme.co,2026/03/21,9,264.08,2376.72,cancelled,PKR
+ORD-00385,Priya Sheikh,priya.sheikh.385@example.com,2026-06-04,2,285.33,570.66,DELIVERED,USD
+ORD-00386,Omar Al-Mansoor,omar.al-mansoor.386@northstar.io,15-Jun-2026,7,98.62,690.34,refunded,EUR
+ORD-00387,Lukas Malik,lukas.malik.387@acme.co,23-May-2026,11,168.27,1850.97,pending,GBP
+ORD-00388,Omar Khan,omar.khan.388@northstar.io,06-Jan-2026,5,329.30,1646.50,paid,PKR
+ORD-00389,Fatima Hassan,fatima.hassan.389@example.com,2026-06-15,4,219.53,878.12,paid,AED
+ORD-00390,Maya Khan,  MAYA.KHAN.390@example.com  ,2026-03-20,14,62.62,876.68,delivered,CAD
+ORD-00391,  hira  AHMED ,hira.ahmed.391@shopmail.org,2026-03-09,2,331.40,662.80,pending,USD
+ORD-00392,Elena García,elena.garcia.392@shopmail.org,10-Mar-2026,13,367.79,4781.27,paid,CAD
+ORD-00393,Zainab Ahmed,zainab.ahmed.393@corp.net,2026-01-22,1,278.35,278.35,paid,PKR
+ORD-00394,Sana Sheikh,sana.sheikh.394@shopmail.org,2026-03-02,10,311.93,3119.30,paid,USD
+ORD-00395,Zainab Bennett,zainab.bennett.395@example.com,2026/01/16,12,178.67,2144.04,delivered,GBP
+ORD-00396,Zainab Siddiqui,zainab.siddiqui.396@acme.co,25-05-2026,4,253.27,1013.08,CANCELLED,CAD
+ORD-00397,Lukas Bennett,lukas.bennett.397@example.com,30-Mar-2026,4,237.57,950.28,cancelled,EUR
+ORD-00398,Liam García,liam.garcia.398@example.com,15-Apr-2026,8,179.48,1435.84,paid,PKR
+ORD-00399,Fatima Patel,fatima.patel.399@example.com,15/03/2026,15,148.91,2233.65,delivered,aed
+ORD-00400,Elena Patel,elena.patel.400@shopmail.org,2026-02-15,13,41.65,541.45,cancelled,USD
+ORD-00401,José Siddiqui,jose.siddiqui.401@example.com,31-May-2026,13,184.81,-10.50,shipped,CAD
+ORD-00402,Noah O'Brien,noah.obrien.402@northstar.io,2026-05-25,11,245.86,2704.46,cancelled,EUR
+ORD-00403,Fatima García,  FATIMA.GARCIA.403@example.com  ,2026-02-05,15,99.01,1485.15,paid,AED
+ORD-00404,Liam Raza,liam.raza.404@example.com,2026-03-28,12,202.21,2426.52,paid,USD
+ORD-00405,Fatima O'Brien,fatima.obrien.405@example.com,19-Feb-2026,10,277.69,2776.90,shipped,CAD
+ORD-00406,Omar Ahmed,omar.ahmed.406@example.com,11-05-2026,12,14.50,174.00,delivered,GBP
+ORD-00407,José Malik,jose.malik.407@acme.co,2026-05-14,12,-5.00,4243.08,SHIPPED,CAD
+ORD-00408,  ayesha  MÜLLER ,ayesha.muller.408@northstar.io,07-Apr-2026,9,37.64,338.76,refunded,AED
+ORD-00409,Fatima Al-Mansoor,fatima.al-mansoor.409@northstar.io,2026-02-05,6,33.92,203.52,cancelled,EUR
+ORD-00410,Omar García,omar.garcia.410@example.com,20-01-2026,11,327.88,3606.68,paid,CAD
+ORD-00411,Ayesha Khan,ayesha.khan.411@example.com,2026-04-14,1,217.31,217.31,delivered,EUR
+ORD-00412,Bilal Patel,bilal.patel.412@northstar.io,2026-04-19,6,118.86,713.16,refunded,GBP
+ORD-00413,Fatima Raza,fatima.raza.413@acme.co,2026-05-16,9,306.10,-12.50,pending,EUR
+ORD-00414,Bilal O'Brien,bilal.obrien.414@example.com,2026-02-16,14,133.86,1874.04,shipped,GBP
+ORD-00415,Maya Khan,maya.khan.415@acme.co,25-04-2026,5,257.86,1289.30,shipped,CAD
+ORD-00416,Usman Al-Mansoor,  USMAN.AL-MANSOOR.416@acme.co  ,15-01-2026,8,449.03,3592.24,paid,CAD
+ORD-00417,Usman Malik,usman.malik.417@example.com,2026/03/03,1,112.14,112.14,shipped,CAD
+ORD-00418,Ayesha Müller,ayesha.muller.418@example.com,2026-03-11,14,334.63,4684.82,SHIPPED,usd
+ORD-00419,Usman O'Brien,usman.obrien.419@northstar.io,2026-05-31,3,-5.00,968.94,pending,USD
+ORD-00420,Noah Hassan,noah.hassan.420@acme.co,2026-02-18,12,46.90,562.80,pending,AED
+ORD-00421,Liam Ahmed,liam.ahmed.421@corp.net,2026-01-21,1,201.11,201.11,paid,EUR
+ORD-00422,José Qureshi,jose.qureshi.422@acme.co,07/03/2026,12,375.95,4511.40,shipped,GBP
+ORD-00423,José Siddiqui,jose.siddiqui.423@example.com,2026-04-25,3,353.06,1059.18,cancelled,USD
+ORD-00424,Hamza Malik,hamza.malik.424@northstar.io,2026/02/16,6,188.57,1131.42,cancelled,GBP
+ORD-00425,  sana  AL-MANSOOR ,sana.al-mansoor.425@acme.co,2026/02/17,5,385.02,-14.50,pending,EUR
+ORD-00426,Lukas Qureshi,lukas.qureshi.426@corp.net,2026-06-05,4,377.72,1510.88,shipped,EUR
+ORD-00427,Usman Müller,usman.muller.427@northstar.io,2026-02-04,1,307.80,307.80,shipped,EUR
+ORD-00428,Liam Qureshi,liam.qureshi.428@northstar.io,2026-01-24,12,251.83,3021.96,pending,PKR
+ORD-00429,Zainab Ahmed,  ZAINAB.AHMED.429@example.com  ,2026-05-31,14,353.51,4949.14,PAID,EUR
+ORD-00430,Liam Müller,liam.muller.430@example.com,2026-01-17,10,123.51,1235.10,pending,USD
+ORD-00431,Sana Sheikh,sana.sheikh.431@northstar.io,2026-05-14,2,-5.00,816.38,shipped,USD
+ORD-00432,Maya Khan,maya.khan.432@shopmail.org,2026-01-20,7,371.45,2600.15,delivered,PKR
+ORD-00433,Liam Sheikh,liam.sheikh.433@northstar.io,2026-05-02,6,104.08,624.48,paid,GBP
+ORD-00434,Maya Malik,maya.malik.434@example.com,09/01/2026,10,281.28,2812.80,refunded,GBP
+ORD-00435,Noah Patel,noah.patel.435@northstar.io,2026-05-31,2,132.74,265.48,paid,PKR
+ORD-00436,Usman Sheikh,usman.sheikh.436@corp.net,11-06-2026,7,353.93,2477.51,shipped,PKR
+ORD-00437,Hira Müller,hira.muller.437@corp.net,2026-02-07,6,180.58,-16.50,paid,usd
+ORD-00438,Usman Khan,usman.khan.438@acme.co,2026/06/01,13,446.27,5801.51,cancelled,GBP
+ORD-00439,Usman Malik,usman.malik.439@example.com,2026-04-13,11,115.73,1273.03,cancelled,CAD
+ORD-00440,Usman Raza,usman.raza.440@northstar.io,2026-03-17,15,379.18,5687.70,PAID,EUR
+ORD-00441,Priya Bennett,priya.bennett.441@acme.co,15-01-2026,1,319.37,319.37,shipped,AED
+ORD-00442,  zainab  RAZA ,  ZAINAB.RAZA.442@shopmail.org  ,2026-02-09,9,145.64,1310.76,delivered,USD
+ORD-00443,Bilal Siddiqui,bilal.siddiqui.443@corp.net,20-04-2026,1,-5.00,241.40,pending,GBP
+ORD-00444,Sana Bennett,sana.bennett.444@shopmail.org,2026-03-20,12,87.67,1052.04,shipped,USD
+ORD-00445,Zainab Raza,zainab.raza.445@shopmail.org,2026-05-18,14,241.33,3378.62,shipped,USD
+ORD-00446,Liam Raza,liam.raza.446@example.com,21/03/2026,5,151.61,758.05,paid,CAD
+ORD-00447,Hira Sheikh,hira.sheikh.447@acme.co,2026/05/02,12,436.23,5234.76,refunded,AED
+ORD-00448,Elena Siddiqui,elena.siddiqui.448@corp.net,2026-05-02,7,144.66,1012.62,refunded,GBP
+ORD-00449,Omar Hassan,omar.hassan.449@example.com,2026-01-20,7,384.26,-18.50,cancelled,USD
+ORD-00450,Priya Bennett,priya.bennett.450@corp.net,2026-04-20,11,258.62,2844.82,delivered,EUR
+ORD-00451,Fatima Siddiqui,fatima.siddiqui.451@acme.co,26-Mar-2026,3,289.74,869.22,PENDING,CAD
+ORD-00452,Priya Al-Mansoor,priya.al-mansoor.452@example.com,2026-04-09,4,119.42,477.68,pending,GBP
+ORD-00453,Hamza Hassan,hamza.hassan.453@example.com,03/06/2026,7,202.54,1417.78,delivered,EUR
+ORD-00454,Hira O'Brien,hira.obrien.454@acme.co,27-Jan-2026,7,54.18,379.26,delivered,AED
+ORD-00455,Usman Malik,  USMAN.MALIK.455@northstar.io  ,2026-05-28,13,-5.00,4966.78,shipped,USD
+ORD-00456,José Ahmed,jose.ahmed.456@example.com,2026-03-20,3,400.63,1201.89,paid,cad
+ORD-00457,Fatima Müller,fatima.muller.457@corp.net,09-Jan-2026,15,222.15,3332.25,pending,PKR
+ORD-00458,Omar Raza,omar.raza.458@northstar.io,06/05/2026,1,54.10,54.10,paid,EUR
+ORD-00459,  josé  SHEIKH ,jose.sheikh.459@acme.co,31-03-2026,4,51.75,207.00,delivered,AED
+ORD-00460,Hira Malik,hira.malik.460@example.com,15-Mar-2026,1,197.86,197.86,shipped,CAD
+ORD-00461,Hira Siddiqui,hira.siddiqui.461@example.com,09/06/2026,4,84.75,339.00,shipped,USD
+ORD-00462,Hamza García,hamza.garcia.462@northstar.io,15-Feb-2026,8,403.69,3229.52,SHIPPED,USD
+ORD-00463,Liam Malik,liam.malik.463@acme.co,10/03/2026,6,91.69,550.14,pending,GBP
+ORD-00464,Maya García,maya.garcia.464@shopmail.org,2026-04-08,10,36.65,366.50,refunded,CAD
+ORD-00465,Fatima Sheikh,fatima.sheikh.465@acme.co,28-01-2026,7,437.10,3059.70,cancelled,EUR
+ORD-00466,Bilal Qureshi,bilal.qureshi.466@northstar.io,02-02-2026,7,434.86,3044.02,refunded,PKR
+ORD-00467,Usman Al-Mansoor,usman.al-mansoor.467@acme.co,26-05-2026,7,407.17,2850.19,refunded,USD
+ORD-00468,Zainab Ahmed,  ZAINAB.AHMED.468@northstar.io  ,2026-05-02,3,437.74,1313.22,paid,EUR
+ORD-00469,Noah Ahmed,noah.ahmed.469@northstar.io,2026-04-25,14,285.79,4001.06,cancelled,GBP
+ORD-00470,Fatima Ahmed,fatima.ahmed.470@northstar.io,24/01/2026,7,252.68,1768.76,shipped,AED
+ORD-00471,Ayesha Bennett,ayesha.bennett.471@corp.net,2026-01-16,9,353.83,3184.47,pending,PKR
+ORD-00472,Zainab Raza,zainab.raza.472@corp.net,17-01-2026,13,434.51,5648.63,pending,USD
+ORD-00473,Hamza Bennett,hamza.bennett.473@acme.co,29/01/2026,15,160.97,2414.55,DELIVERED,GBP
+ORD-00474,Hira Raza,hira.raza.474@corp.net,14-02-2026,1,85.35,85.35,delivered,EUR
+ORD-00475,Liam Khan,liam.khan.475@northstar.io,2026-03-23,12,114.15,1369.80,refunded,pkr
+ORD-00476,  elena  KHAN ,elena.khan.476@acme.co,30-Mar-2026,5,132.99,664.95,delivered,CAD
+ORD-00477,Hamza Qureshi,hamza.qureshi.477@shopmail.org,2026-05-12,5,438.64,2193.20,delivered,GBP
+ORD-00478,Noah Raza,noah.raza.478@example.com,28/04/2026,8,102.62,820.96,delivered,CAD
+ORD-00479,Elena Qureshi,elena.qureshi.479@example.com,04-02-2026,13,79.53,1033.89,shipped,CAD
+ORD-00480,Liam Malik,liam.malik.480@corp.net,2026-01-21,1,86.03,86.03,paid,USD
+ORD-00481,Bilal Al-Mansoor,  BILAL.AL-MANSOOR.481@example.com  ,15-03-2026,12,97.21,1166.52,shipped,PKR
+ORD-00482,Liam Sheikh,liam.sheikh.482@example.com,2026-06-08,4,173.57,694.28,cancelled,PKR
+ORD-00483,Hira Raza,hira.raza.483@corp.net,2026/03/18,6,81.53,489.18,shipped,CAD
+ORD-00484,Fatima García,fatima.garcia.484@example.com,2026/03/09,1,81.26,81.26,CANCELLED,EUR
+ORD-00485,Usman Sheikh,usman.sheikh.485@shopmail.org,2026/04/24,5,296.52,1482.60,cancelled,USD
+ORD-00486,Ayesha Al-Mansoor,ayesha.al-mansoor.486@shopmail.org,02-05-2026,10,362.28,3622.80,paid,GBP
+ORD-00487,Lukas Hassan,lukas.hassan.487@acme.co,2026-02-27,15,175.34,2630.10,shipped,PKR
+ORD-00488,Sana Al-Mansoor,sana.al-mansoor.488@acme.co,2026-02-02,14,284.20,3978.80,cancelled,USD
+ORD-00489,Elena Patel,elena.patel.489@corp.net,2026-01-11,5,140.98,704.90,pending,PKR
+ORD-00490,Priya García,priya.garcia.490@acme.co,2026-04-06,5,298.52,1492.60,refunded,GBP
+ORD-00491,Zainab Patel,zainab.patel.491@shopmail.org,01-Jun-2026,13,387.15,5032.95,cancelled,PKR
+ORD-00492,Priya Sheikh,priya.sheikh.492@shopmail.org,09/06/2026,11,228.59,2514.49,shipped,GBP
+ORD-00493,  liam  O'BRIEN ,liam.obrien.493@example.com,17-Jan-2026,12,447.69,5372.28,paid,GBP
+ORD-00494,Usman Sheikh,  USMAN.SHEIKH.494@corp.net  ,2026-02-14,15,423.86,6357.90,shipped,aed
+ORD-00495,Omar Qureshi,omar.qureshi.495@corp.net,2026-04-30,5,52.49,262.45,PAID,CAD
+ORD-00496,Omar Sheikh,omar.sheikh.496@acme.co,24/05/2026,4,166.00,664.00,refunded,GBP
+ORD-00497,Priya Müller,priya.muller.497@acme.co,2026-01-17,5,213.79,1068.95,pending,PKR
+ORD-00498,Fatima Al-Mansoor,fatima.al-mansoor.498@shopmail.org,2026-02-07,2,391.63,783.26,delivered,AED
+ORD-00499,Noah Khan,noah.khan.499@shopmail.org,2026-05-11,4,160.45,641.80,cancelled,PKR
+ORD-00500,Priya Qureshi,priya.qureshi.500@shopmail.org,26-May-2026,8,156.02,1248.16,paid,GBP
+ORD-00501,Bilal Khan,bilal.khan.501@northstar.io,2026/04/06,4,344.81,1379.24,paid,AED
+ORD-00502,Omar Al-Mansoor,omar.al-mansoor.502@example.com,13/05/2026,10,200.55,2005.50,delivered,PKR
+ORD-00503,Hira O'Brien,hira.obrien.503@example.com,2026-06-06,9,97.34,876.06,shipped,USD
+ORD-00504,Sana Khan,sana.khan.504@example.com,2026-01-06,12,119.11,1429.32,refunded,GBP
+ORD-00505,Zainab Ahmed,zainab.ahmed.505@northstar.io,2026-02-07,10,144.34,1443.40,pending,USD
+ORD-00506,Lukas Al-Mansoor,lukas.al-mansoor.506@corp.net,2026-01-14,9,158.32,1424.88,REFUNDED,EUR
+ORD-00507,Hira Müller,  HIRA.MULLER.507@shopmail.org  ,2026-05-04,15,413.97,6209.55,delivered,USD
+ORD-00508,Usman Hassan,usman.hassan.508@shopmail.org,2026-04-22,12,19.15,229.80,cancelled,EUR
+ORD-00509,Elena Hassan,elena.hassan.509@example.com,2026-03-11,15,291.56,4373.40,cancelled,AED
+ORD-00510,  bilal  SHEIKH ,bilal.sheikh.510@example.com,10/06/2026,1,313.33,313.33,delivered,PKR
+ORD-00511,Hamza Patel,hamza.patel.511@acme.co,14-Feb-2026,0,76.95,923.40,refunded,CAD
+ORD-00512,Ayesha García,ayesha.garcia.512@northstar.io,21-May-2026,11,238.70,2625.70,cancelled,AED
+ORD-00513,Zainab O'Brien,zainab.obrien.513@example.com,2026/02/05,12,281.60,3379.20,shipped,usd
+ORD-00514,Hamza Al-Mansoor,hamza.al-mansoor.514@shopmail.org,2026-01-11,4,352.19,1408.76,cancelled,EUR
+ORD-00515,Noah García,noah.garcia.515@shopmail.org,05/06/2026,9,228.14,2053.26,paid,CAD
+ORD-00516,Priya Siddiqui,priya.siddiqui.516@example.com,12-Jun-2026,11,48.71,535.81,pending,AED
+ORD-00517,Hira Malik,hira.malik.517@example.com,05-Feb-2026,2,328.23,656.46,PENDING,GBP
+ORD-00518,Usman Al-Mansoor,usman.al-mansoor.518@acme.co,2026/04/09,two,31.56,252.48,paid,USD
+ORD-00519,Lukas Müller,lukas.muller.519@acme.co,2026/02/26,12,60.55,726.60,pending,USD
+ORD-00520,Zainab Sheikh,  ZAINAB.SHEIKH.520@shopmail.org  ,23-Mar-2026,6,403.54,2421.24,cancelled,GBP
+ORD-00521,Fatima Müller,fatima.muller.521@acme.co,2026/04/30,2,186.04,372.08,delivered,GBP
+ORD-00522,Liam Hassan,liam.hassan.522@northstar.io,2026-02-28,11,399.84,4398.24,paid,USD
+ORD-00523,Bilal Qureshi,bilal.qureshi.523@shopmail.org,20-May-2026,7,410.90,2876.30,delivered,AED
+ORD-00524,Maya Malik,maya.malik.524@corp.net,2026/03/10,13,167.46,2176.98,pending,CAD
+ORD-00525,Zainab Al-Mansoor,zainab.al-mansoor.525@northstar.io,2026-05-18,2.5,190.67,2860.05,pending,USD
+ORD-00526,Priya Khan,priya.khan.526@corp.net,19-01-2026,12,258.39,3100.68,refunded,GBP
+ORD-00527,  hamza  O'BRIEN ,hamza.obrien.527@shopmail.org,2026-02-12,6,301.86,1811.16,refunded,PKR
+ORD-00528,Bilal Khan,bilal.khan.528@shopmail.org,2026-02-06,14,216.22,3027.08,DELIVERED,EUR
+ORD-00529,Hira Müller,hira.muller.529@shopmail.org,23-Mar-2026,5,31.68,158.40,paid,AED
+ORD-00530,Liam O'Brien,liam.obrien.530@shopmail.org,2026-05-26,8,205.17,1641.36,cancelled,PKR
+ORD-00531,Hira Al-Mansoor,hira.al-mansoor.531@acme.co,16/05/2026,8,337.78,2702.24,pending,USD
+ORD-00532,Noah Khan,noah.khan.532@corp.net,26-Jan-2026,1,373.31,ABC,cancelled,aed
+ORD-00533,Lukas Patel,  LUKAS.PATEL.533@corp.net  ,2026/04/24,11,305.28,3358.08,shipped,GBP
+ORD-00534,Bilal Qureshi,bilal.qureshi.534@shopmail.org,19/02/2026,6,256.25,1537.50,cancelled,AED
+ORD-00535,Elena Hassan,elena.hassan.535@northstar.io,2026-05-17,2,343.98,687.96,paid,USD
+ORD-00536,Elena Qureshi,elena.qureshi.536@acme.co,2026-01-26,9,174.20,1567.80,pending,USD
+ORD-00537,Hira Malik,hira.malik.537@northstar.io,2026/05/19,5,278.58,1392.90,paid,USD
+ORD-00538,Liam Siddiqui,liam.siddiqui.538@northstar.io,28-Apr-2026,12,158.36,1900.32,delivered,USD
+ORD-00539,Hamza Bennett,hamza.bennett.539@northstar.io,18/02/2026,0,269.09,2959.99,CANCELLED,EUR
+ORD-00540,Ayesha Patel,ayesha.patel.540@example.com,25-01-2026,15,200.15,3002.25,cancelled,PKR
+ORD-00541,Omar Hassan,omar.hassan.541@corp.net,02-May-2026,12,368.62,4423.44,pending,PKR
+ORD-00542,Priya Patel,priya.patel.542@northstar.io,28/02/2026,10,412.96,4129.60,paid,GBP
+ORD-00543,Priya García,priya.garcia.543@northstar.io,12-05-2026,3,191.31,573.93,refunded,CAD
+ORD-00544,  lukas  QURESHI ,lukas.qureshi.544@corp.net,2026-03-27,12,334.07,4008.84,cancelled,CAD
+ORD-00545,Sana Siddiqui,sana.siddiqui.545@corp.net,02-Apr-2026,11,161.60,1777.60,refunded,EUR
+ORD-00546,Omar Patel,  OMAR.PATEL.546@corp.net  ,25/03/2026,two,60.34,724.08,shipped,AED
+ORD-00547,Noah Sheikh,noah.sheikh.547@corp.net,2026-04-03,15,382.74,5741.10,pending,AED
+ORD-00548,Ayesha O'Brien,ayesha.obrien.548@shopmail.org,2026-06-02,11,34.43,378.73,shipped,EUR
+ORD-00549,José Malik,jose.malik.549@example.com,2026/04/01,4,341.46,1365.84,pending,GBP
+ORD-00550,Maya Ahmed,maya.ahmed.550@corp.net,23/01/2026,14,108.31,1516.34,REFUNDED,AED
+ORD-00551,Usman Patel,usman.patel.551@acme.co,2026-06-03,15,177.59,2663.85,delivered,cad
+ORD-00552,Bilal Khan,bilal.khan.552@acme.co,25-Apr-2026,10,392.23,3922.30,delivered,EUR
+ORD-00553,Elena Bennett,elena.bennett.553@corp.net,2026-01-27,2.5,275.29,3303.48,refunded,EUR
+ORD-00554,Maya Malik,maya.malik.554@example.com,2026-04-29,3,333.30,999.90,pending,PKR
+ORD-00555,Noah García,noah.garcia.555@corp.net,2026-04-09,3,80.39,241.17,shipped,USD
+ORD-00556,Maya Hassan,maya.hassan.556@shopmail.org,2026/06/05,3,418.56,1255.68,cancelled,USD
+ORD-00557,Lukas Al-Mansoor,lukas.al-mansoor.557@corp.net,26-01-2026,6,41.60,249.60,refunded,GBP
+ORD-00558,Usman Malik,usman.malik.558@corp.net,29-05-2026,13,232.01,3016.13,delivered,AED
+ORD-00559,Liam Ahmed,  LIAM.AHMED.559@acme.co  ,2026-04-20,15,103.48,1552.20,shipped,GBP
+ORD-00560,Lukas Siddiqui,lukas.siddiqui.560@corp.net,2026-01-31,8,448.52,ABC,refunded,USD
+ORD-00561,  elena  AL-MANSOOR ,elena.al-mansoor.561@shopmail.org,2026-01-09,15,283.11,4246.65,PENDING,CAD
+ORD-00562,Liam Bennett,liam.bennett.562@example.com,09-03-2026,5,247.47,1237.35,shipped,USD
+ORD-00563,Elena Patel,elena.patel.563@corp.net,2026-02-21,8,28.82,230.56,refunded,EUR
+ORD-00564,Fatima Ahmed,fatima.ahmed.564@shopmail.org,29-Jan-2026,9,12.73,114.57,pending,EUR
+ORD-00565,Sana Qureshi,sana.qureshi.565@northstar.io,2026/05/20,4,246.38,985.52,refunded,CAD
+ORD-00566,Noah Sheikh,noah.sheikh.566@example.com,2026-05-07,1,211.79,211.79,shipped,USD
+ORD-00567,Fatima Khan,fatima.khan.567@shopmail.org,12/04/2026,9,40.53,364.77,paid,GBP
+ORD-00568,Liam Al-Mansoor,liam.al-mansoor.568@northstar.io,25-02-2026,6,16.94,101.64,refunded,USD
+ORD-00569,Ayesha Sheikh,ayesha.sheikh.569@corp.net,2026/05/30,13,338.09,4395.17,pending,CAD
+ORD-00570,Fatima Müller,fatima.muller.570@corp.net,2026-05-19,5,356.13,1780.65,shipped,aed
+ORD-00571,Lukas Bennett,lukas.bennett.571@northstar.io,2026-03-10,7,371.64,2601.48,pending,PKR
+ORD-00572,Usman Malik,  USMAN.MALIK.572@northstar.io  ,27-Jan-2026,5,432.44,2162.20,PAID,GBP
+ORD-00573,Elena Khan,elena.khan.573@corp.net,24-01-2026,3,63.79,191.37,pending,AED
+ORD-00574,Liam Patel,liam.patel.574@corp.net,2026-05-25,5,102.03,510.15,refunded,CAD
+ORD-00575,Sana O'Brien,sana.obrien.575@corp.net,2026-05-10,3,90.55,271.65,cancelled,GBP
+ORD-00576,Hamza Malik,hamza.malik.576@corp.net,02-Jun-2026,14,340.33,4764.62,cancelled,PKR
+ORD-00577,Fatima García,fatima.garcia.577@example.com,2026-04-12,2,96.46,192.92,cancelled,PKR
+ORD-00578,  elena  MALIK ,elena.malik.578@shopmail.org,21/05/2026,5,282.40,1412.00,paid,GBP
+ORD-00579,Maya Müller,maya.muller.579@corp.net,2026-03-29,12,266.83,3201.96,cancelled,AED
+ORD-00580,Priya O'Brien,priya.obrien.580@shopmail.org,14-Jun-2026,6,117.94,707.64,paid,CAD
+ORD-00581,Noah García,noah.garcia.581@acme.co,12/05/2026,11,332.37,3656.07,delivered,PKR
+ORD-00582,Elena Bennett,elena.bennett.582@acme.co,2026-02-11,9,57.44,516.96,refunded,AED
+ORD-00583,José Qureshi,jose.qureshi.583@shopmail.org,29-Jan-2026,4,125.45,501.80,REFUNDED,USD
+ORD-00584,Fatima Khan,fatima.khan.584@corp.net,2026-06-08,14,265.82,3721.48,delivered,AED
+ORD-00585,Bilal Patel,  BILAL.PATEL.585@acme.co  ,2026/01/27,15,449.44,6741.60,delivered,CAD
+ORD-00586,Zainab Müller,zainab.muller.586@northstar.io,2026-04-19,15,349.63,5244.45,refunded,GBP
+ORD-00587,Maya Patel,maya.patel.587@corp.net,2026-05-23,7,169.78,1188.46,pending,CAD
+ORD-00588,Omar Bennett,omar.bennett.588@corp.net,11-May-2026,8,79.64,637.12,cancelled,AED
+ORD-00589,Zainab Hassan,zainab.hassan.589@northstar.io,2026-03-16,1,105.89,105.89,delivered,eur
+ORD-00590,José Müller,jose.muller.590@shopmail.org,05/06/2026,11,100.58,1106.38,shipped,PKR
+ORD-00591,Maya Khan,maya.khan.591@example.com,2026/03/25,2,319.50,639.00,cancelled,CAD
+ORD-00592,José Qureshi,jose.qureshi.592@acme.co,18/01/2026,9,260.66,2345.94,delivered,CAD
+ORD-00593,Elena Raza,elena.raza.593@example.com,03/02/2026,5,175.27,876.35,paid,AED
+ORD-00594,Elena Qureshi,elena.qureshi.594@acme.co,11-02-2026,13,221.87,2884.31,CANCELLED,USD
+ORD-00595,  zainab  AL-MANSOOR ,zainab.al-mansoor.595@shopmail.org,2026-04-18,2,236.16,472.32,shipped,EUR
+ORD-00596,Omar Malik,omar.malik.596@acme.co,12/01/2026,12,369.37,4432.44,refunded,EUR
+ORD-00597,Priya Hassan,priya.hassan.597@example.com,2026-02-12,11,220.42,2424.62,paid,AED
+ORD-00598,Noah Khan,  NOAH.KHAN.598@shopmail.org  ,04-Jun-2026,3,262.12,786.36,paid,EUR
+ORD-00599,Bilal Raza,bilal.raza.599@shopmail.org,01/06/2026,3,123.26,369.78,paid,AED
+ORD-00600,Ayesha Hassan,ayesha.hassan.600@acme.co,2026-05-25,4,207.37,829.48,delivered,PKR
+ORD-00601,Usman Qureshi,usman.qureshi.601@northstar.io,13-Jan-2026,3,359.53,1078.59,paid,AED
+ORD-00602,José Malik,jose.malik.602@acme.co,19/02/2026,10,269.66,2696.60,paid,PKR
+ORD-00603,Zainab Ahmed,zainab.ahmed.603@example.com,25/04/2026,9,388.15,3493.35,cancelled,CAD
+ORD-00604,Zainab Raza,zainab.raza.604@example.com,2026/05/01,8,406.66,3253.28,cancelled,USD
+ORD-00605,Hamza Ahmed,hamza.ahmed.605@northstar.io,13-May-2026,15,275.33,4129.95,PENDING,CAD
+ORD-00606,Noah Patel,noah.patel.606@northstar.io,2026-03-13,14,28.63,400.82,cancelled,PKR
+ORD-00607,Hira Bennett,hira.bennett.607@northstar.io,2026-03-18,10,363.94,3639.40,refunded,AED
+ORD-00608,Noah Malik,noah.malik.608@acme.co,13-02-2026,13,111.92,1454.96,pending,gbp
+ORD-00609,Noah García,noah.garcia.609@shopmail.org,14-06-2026,12,337.08,4044.96,pending,AED
+ORD-00610,Hamza Patel,hamza.patel.610@example.com,2026-03-11,11,99.99,1099.89,shipped,PKR
+ORD-00611,Hamza Malik,  HAMZA.MALIK.611@northstar.io  ,17-01-2026,5,124.60,623.00,unknown_state,PKR
+ORD-00612,  elena  RAZA ,elena.raza.612@acme.co,06/03/2026,13,99.23,1289.99,cancelled,AED
+ORD-00613,Omar Müller,omar.muller.613@corp.net,2026-01-24,8,121.29,970.32,shipped,AED
+ORD-00614,Liam Hassan,liam.hassan.614@shopmail.org,2026-05-16,12,110.71,1328.52,refunded,EUR
+ORD-00615,Sana Patel,sana.patel.615@northstar.io,21-Mar-2026,13,252.03,3276.39,refunded,CAD
+ORD-00616,Bilal Malik,bilal.malik.616@northstar.io,14-06-2026,13,49.62,645.06,PAID,PKR
+ORD-00617,Noah Ahmed,noah.ahmed.617@example.com,09-Apr-2026,4,172.85,691.40,cancelled,XYZ
+ORD-00618,Liam O'Brien,liam.obrien.618@corp.net,2026/02/02,5,322.96,1614.80,cancelled,USD
+ORD-00619,Omar Sheikh,omar.sheikh.619@northstar.io,2026-02-23,1,98.35,98.35,refunded,AED
+ORD-00620,Sana Khan,sana.khan.620@corp.net,05-Feb-2026,9,317.17,2854.53,cancelled,EUR
+ORD-00621,Bilal Müller,bilal.muller.621@shopmail.org,2026-06-15,3,47.75,143.25,shipped,PKR
+ORD-00622,Liam O'Brien,liam.obrien.622@corp.net,2026-04-25,9,16.27,146.43,refunded,USD
+ORD-00623,Lukas Hassan,lukas.hassan.623@corp.net,17-01-2026,6,162.56,975.36,unknown_state,EUR
+ORD-00624,Sana Al-Mansoor,  SANA.AL-MANSOOR.624@northstar.io  ,2026-01-19,1,124.52,124.52,delivered,AED
+ORD-00625,Fatima Patel,fatima.patel.625@acme.co,2026/03/20,2,363.20,726.40,shipped,AED
+ORD-00626,José Hassan,jose.hassan.626@northstar.io,2026/03/11,10,222.54,2225.40,paid,GBP
+ORD-00627,Maya Sheikh,maya.sheikh.627@northstar.io,2026-01-16,14,21.55,301.70,PENDING,gbp
+ORD-00628,Liam Sheikh,liam.sheikh.628@shopmail.org,18-04-2026,13,148.58,1931.54,shipped,AED
+ORD-00629,  ayesha  HASSAN ,ayesha.hassan.629@acme.co,2026/04/13,5,50.47,252.35,refunded,XYZ
+ORD-00630,Priya Ahmed,priya.ahmed.630@corp.net,2026-05-01,8,147.76,1182.08,paid,AED
+ORD-00631,Omar Hassan,omar.hassan.631@shopmail.org,2026/02/08,12,97.45,1169.40,refunded,EUR
+ORD-00632,José Siddiqui,jose.siddiqui.632@shopmail.org,2026-04-25,14,119.49,1672.86,cancelled,GBP
+ORD-00633,Hamza Ahmed,hamza.ahmed.633@example.com,2026/02/09,10,12.42,124.20,cancelled,USD
+ORD-00634,Hira Müller,hira.muller.634@corp.net,27/03/2026,8,405.12,3240.96,cancelled,GBP
+ORD-00635,Omar Bennett,omar.bennett.635@corp.net,2026-04-05,7,107.33,751.31,unknown_state,EUR
+ORD-00636,Noah Al-Mansoor,noah.al-mansoor.636@corp.net,07/06/2026,9,162.48,1462.32,refunded,EUR
+ORD-00637,Hamza Hassan,  HAMZA.HASSAN.637@corp.net  ,2026-02-18,6,313.10,1878.60,pending,CAD
+ORD-00638,Liam Raza,liam.raza.638@example.com,24-03-2026,6,279.43,1676.58,SHIPPED,EUR
+ORD-00639,José Siddiqui,jose.siddiqui.639@acme.co,15/02/2026,10,160.63,1606.30,paid,PKR
+ORD-00640,Sana O'Brien,sana.obrien.640@acme.co,14-03-2026,14,185.96,2603.44,delivered,EUR
+ORD-00641,Zainab Raza,zainab.raza.641@shopmail.org,21/05/2026,12,128.41,1540.92,paid,XYZ
+ORD-00642,Liam Siddiqui,liam.siddiqui.642@shopmail.org,08/05/2026,8,364.40,2915.20,paid,PKR
+ORD-00643,Zainab Qureshi,zainab.qureshi.643@corp.net,2026-01-30,12,148.58,1782.96,delivered,GBP
+ORD-00644,Bilal O'Brien,bilal.obrien.644@example.com,2026/05/05,1,104.41,104.41,shipped,PKR
+ORD-00645,Hamza Al-Mansoor,hamza.al-mansoor.645@acme.co,2026-04-10,6,168.22,1009.32,cancelled,GBP
+ORD-00646,  ayesha  O'BRIEN ,ayesha.obrien.646@example.com,18-03-2026,14,308.86,4324.04,cancelled,eur
+ORD-00647,Omar Bennett,omar.bennett.647@acme.co,17/03/2026,6,306.04,1836.24,unknown_state,CAD
+ORD-00648,Fatima O'Brien,fatima.obrien.648@corp.net,03-Apr-2026,8,287.77,2302.16,paid,EUR
+ORD-00649,Priya O'Brien,priya.obrien.649@corp.net,2026-01-20,7,383.44,2684.08,PENDING,USD
+ORD-00650,Priya Siddiqui,  PRIYA.SIDDIQUI.650@acme.co  ,26-Mar-2026,11,137.84,1516.24,shipped,AED
+ORD-00651,Liam García,liam.garcia.651@northstar.io,2026-03-15,12,268.04,3216.48,delivered,PKR
+ORD-00652,Omar Qureshi,omar.qureshi.652@example.com,14-May-2026,12,112.85,1354.20,shipped,CAD
+ORD-00653,Fatima Siddiqui,fatima.siddiqui.653@shopmail.org,2026-03-06,2,51.59,103.18,delivered,XYZ
+ORD-00654,Ayesha Bennett,ayesha.bennett.654@northstar.io,01-02-2026,13,448.24,5827.12,pending,GBP
+ORD-00655,Zainab Ahmed,zainab.ahmed.655@northstar.io,28-Mar-2026,4,118.48,473.92,shipped,PKR
+ORD-00656,Zainab Malik,zainab.malik.656@corp.net,2026/05/03,1,24.99,24.99,shipped,GBP
+ORD-00657,Hira Al-Mansoor,hira.al-mansoor.657@corp.net,2026-04-07,9,205.45,1849.05,refunded,AED
+ORD-00658,Maya Sheikh,maya.sheikh.658@corp.net,2026-02-24,9,291.33,2621.97,cancelled,GBP
+ORD-00659,Hira Patel,hira.patel.659@shopmail.org,2026-05-24,8,145.12,1160.96,delivered,GBP
+ORD-00660,Lukas Khan,lukas.khan.660@example.com,2026-02-02,14,343.53,4809.42,PAID,GBP
+ORD-00661,Hira Patel,hira.patel.661@example.com,2026/02/10,13,219.65,2855.45,pending,PKR
+ORD-00662,Lukas Raza,lukas.raza.662@shopmail.org,14/06/2026,9,174.09,1566.81,delivered,AED
+ORD-00663,  liam  SIDDIQUI ,  LIAM.SIDDIQUI.663@shopmail.org  ,08/03/2026,14,176.17,2466.38,shipped,USD
+ORD-00664,Usman Patel,usman.patel.664@corp.net,07/04/2026,5,295.15,1475.75,cancelled,GBP
+ORD-00665,Sana Qureshi,sana.qureshi.665@example.com,30-04-2026,3,137.07,411.21,refunded,pkr
+ORD-00666,Maya García,maya.garcia.666@corp.net,10-02-2026,4,150.74,602.96,paid,USD
+ORD-00667,Ayesha Malik,ayesha.malik.667@example.com,2026-04-04,5,64.58,322.90,delivered,CAD
+ORD-00668,Usman Ahmed,usman.ahmed.668@shopmail.org,2026/06/12,8,105.17,841.36,delivered,GBP
+ORD-00669,Hira Müller,hira.muller.669@northstar.io,2026-06-07,6,44.84,269.04,paid,USD
+ORD-00670,Liam Ahmed,liam.ahmed.670@corp.net,2026/02/15,3,94.16,282.48,shipped,PKR
+ORD-00671,Ayesha Ahmed,ayesha.ahmed.671@shopmail.org,2026-03-09,13,438.98,5706.74,PAID,CAD
+ORD-00672,Sana Al-Mansoor,sana.al-mansoor.672@example.com,02-Feb-2026,11,442.12,4863.32,delivered,PKR
+ORD-00673,Lukas Müller,lukas.muller.673@shopmail.org,2026-06-05,12,422.43,5069.16,cancelled,USD
+ORD-00674,Hira Sheikh,hira.sheikh.674@acme.co,2026-04-26,6,400.45,2402.70,refunded,EUR
+ORD-00675,Usman Sheikh,usman.sheikh.675@northstar.io,2026-03-24,1,83.22,83.22,shipped,AED
+ORD-00676,Liam Bennett,  LIAM.BENNETT.676@shopmail.org  ,13-Jun-2026,1,265.46,265.46,refunded,PKR
+ORD-00677,Zainab Müller,zainab.muller.677@example.com,2026-04-13,3,229.71,689.13,refunded,AED
+ORD-00678,Bilal Khan,bilal.khan.678@acme.co,07/05/2026,12,245.76,2949.12,pending,EUR
+ORD-00679,Usman Müller,usman.muller.679@corp.net,2026-03-19,13,402.34,5230.42,refunded,EUR
+ORD-00680,  liam  MÜLLER ,liam.muller.680@shopmail.org,12-04-2026,15,26.89,403.35,refunded,PKR
+ORD-00681,Lukas Patel,lukas.patel.681@northstar.io,28-Apr-2026,10,91.71,917.10,shipped,GBP
+ORD-00682,Maya García,maya.garcia.682@corp.net,2026-01-25,3,39.84,119.52,PAID,PKR
+ORD-00683,José Patel,jose.patel.683@acme.co,19-Feb-2026,1,351.29,351.29,cancelled,PKR
+ORD-00684,Omar Khan,omar.khan.684@corp.net,2026-03-14,13,282.70,3675.10,shipped,cad
+ORD-00685,Liam Siddiqui,liam.siddiqui.685@corp.net,2026-02-08,13,252.42,3281.46,cancelled,GBP
+ORD-00686,Noah Sheikh,noah.sheikh.686@acme.co,2026/05/18,2,239.97,479.94,pending,USD
+ORD-00687,Zainab Malik,zainab.malik.687@example.com,25-04-2026,2,223.31,446.62,pending,USD
+ORD-00688,Liam Sheikh,liam.sheikh.688@northstar.io,2026-02-01,10,318.43,3184.30,shipped,USD
+ORD-00689,Usman Raza,  USMAN.RAZA.689@example.com  ,2026/06/12,15,415.22,6228.30,refunded,PKR
+ORD-00690,Fatima Al-Mansoor,fatima.al-mansoor.690@example.com,2026/03/15,9,337.00,3033.00,delivered,GBP
+ORD-00691,Bilal Qureshi,bilal.qureshi.691@corp.net,2026-04-08,9,27.41,246.69,pending,GBP
+ORD-00692,Sana Patel,sana.patel.692@example.com,2026-05-21,12,111.26,1335.12,delivered,EUR
+ORD-00693,Usman Raza,usman.raza.693@shopmail.org,2026/01/24,12,255.36,3064.32,REFUNDED,USD
+ORD-00694,Elena Sheikh,elena.sheikh.694@northstar.io,26/02/2026,15,55.36,830.40,paid,AED
+ORD-00695,Priya Sheikh,priya.sheikh.695@shopmail.org,30-01-2026,10,204.65,2046.50,shipped,GBP
+ORD-00696,Priya Qureshi,priya.qureshi.696@acme.co,02-03-2026,13,288.44,3749.72,refunded,GBP
+ORD-00697,  usman  RAZA ,usman.raza.697@corp.net,2026-04-22,7,346.79,2427.53,refunded,GBP
+ORD-00698,Maya Al-Mansoor,maya.al-mansoor.698@northstar.io,2026-06-15,12,24.77,297.24,shipped,AED
+ORD-00699,Zainab García,zainab.garcia.699@example.com,2026/03/31,4,104.13,416.52,shipped,USD
+ORD-00700,José Patel,jose.patel.700@corp.net,2026-01-24,10,417.37,4173.70,paid,USD
+ORD-00701,Maya Müller,maya.muller.701@shopmail.org,2026-05-11,5,171.20,856.00,cancelled,EUR
+ORD-00702,José Bennett,  JOSE.BENNETT.702@acme.co  ,2026-05-23,10,185.61,1856.10,paid,CAD
+ORD-00703,Priya Bennett,priya.bennett.703@northstar.io,02-05-2026,8,373.22,2985.76,refunded,cad
+ORD-00704,Hamza Raza,hamza.raza.704@acme.co,2026/06/06,12,365.57,4386.84,DELIVERED,USD
+ORD-00705,Bilal Bennett,bilal.bennett.705@acme.co,2026/03/18,15,369.45,5541.75,delivered,USD
+ORD-00706,Usman Hassan,usman.hassan.706@corp.net,2026-06-13,11,351.95,3871.45,delivered,USD
+ORD-00707,Bilal Müller,bilal.muller.707@corp.net,2026-01-22,3,153.47,460.41,refunded,EUR
+ORD-00708,Bilal Sheikh,bilal.sheikh.708@northstar.io,2026-02-21,13,271.66,3531.58,cancelled,USD
+ORD-00709,Noah García,noah.garcia.709@northstar.io,09-May-2026,3,157.58,472.74,delivered,AED
+ORD-00710,Bilal Patel,bilal.patel.710@northstar.io,2026-04-09,2,185.05,370.10,delivered,CAD
+ORD-00001,Zainab Al-Mansoor,zainab.al-mansoor.711@corp.net,26-04-2026,8,183.64,1469.12,cancelled,EUR
+ORD-00712,Usman Siddiqui,usman.siddiqui.712@example.com,2026-04-08,13,198.94,2586.22,refunded,AED
+ORD-00713,Hamza Sheikh,hamza.sheikh.713@northstar.io,27-02-2026,6,162.93,977.58,shipped,GBP
+ORD-00714,  ayesha  BENNETT ,ayesha.bennett.714@acme.co,2026-05-03,6,280.95,1685.70,delivered,AED
+ORD-00715,Maya Khan,  MAYA.KHAN.715@shopmail.org  ,2026-04-25,11,174.17,1915.87,REFUNDED,USD
+ORD-00002,Bilal Siddiqui,bilal.siddiqui.716@corp.net,2026-05-09,14,376.19,5266.66,shipped,USD
+ORD-00717,Hamza García,hamza.garcia.717@northstar.io,2026-02-15,1,155.69,155.69,refunded,AED
+ORD-00718,Sana Patel,sana.patel.718@corp.net,10-Apr-2026,9,222.27,2000.43,refunded,EUR
+ORD-00719,Ayesha O'Brien,ayesha.obrien.719@corp.net,2026-02-01,1,122.03,122.03,pending,GBP
+ORD-00720,José Khan,jose.khan.720@northstar.io,2026/06/13,2,180.70,361.40,shipped,CAD
+ORD-00003,Elena Qureshi,elena.qureshi.721@example.com,2026-06-11,5,391.59,1957.95,refunded,PKR
+ORD-00722,Liam Patel,liam.patel.722@example.com,2026-03-27,8,391.31,3130.48,cancelled,usd
+ORD-00723,Sana Patel,sana.patel.723@northstar.io,23-01-2026,15,323.34,4850.10,pending,EUR
+ORD-00724,Lukas Müller,lukas.muller.724@northstar.io,2026-03-07,12,78.66,943.92,shipped,CAD
+ORD-00725,Elena Sheikh,elena.sheikh.725@acme.co,2026-04-16,9,131.02,1179.18,pending,CAD
+ORD-00004,Liam Qureshi,liam.qureshi.726@example.com,24-Jan-2026,5,108.87,544.35,SHIPPED,PKR
+ORD-00727,Zainab Ahmed,zainab.ahmed.727@northstar.io,2026-02-02,11,279.28,3072.08,refunded,CAD
+ORD-00728,Noah Siddiqui,  NOAH.SIDDIQUI.728@corp.net  ,07/05/2026,7,437.02,3059.14,cancelled,GBP
+ORD-00729,Zainab Siddiqui,zainab.siddiqui.729@shopmail.org,2026-01-18,9,310.82,2797.38,paid,EUR
+ORD-00730,Zainab O'Brien,zainab.obrien.730@shopmail.org,22-01-2026,15,79.12,1186.80,pending,AED
+ORD-00005,  hamza  MALIK ,hamza.malik.731@acme.co,09/05/2026,12,22.49,269.88,shipped,PKR
+ORD-00732,Lukas Al-Mansoor,lukas.al-mansoor.732@acme.co,2026-05-08,13,92.28,1199.64,paid,EUR
+ORD-00733,José Raza,jose.raza.733@corp.net,2026-01-10,4,272.20,1088.80,paid,CAD
+ORD-00734,Elena Ahmed,elena.ahmed.734@northstar.io,12-May-2026,9,382.22,3439.98,delivered,CAD
+ORD-00735,Elena Malik,elena.malik.735@northstar.io,2026-02-10,8,70.07,560.56,paid,EUR
+ORD-00006,Noah Bennett,noah.bennett.736@example.com,2026/04/07,7,107.54,752.78,refunded,EUR
+ORD-00737,Sana Ahmed,sana.ahmed.737@shopmail.org,2026/02/23,14,281.31,3938.34,REFUNDED,GBP
+ORD-00738,Maya Siddiqui,maya.siddiqui.738@northstar.io,04-Mar-2026,13,27.92,362.96,refunded,PKR
+ORD-00739,Priya O'Brien,priya.obrien.739@corp.net,2026/01/20,10,245.68,2456.80,refunded,CAD
+ORD-00740,Bilal Patel,bilal.patel.740@example.com,20-02-2026,8,373.80,2990.40,pending,EUR
+ORD-00741,Liam Hassan,  LIAM.HASSAN.741@example.com  ,2026-01-24,7,236.85,1657.95,refunded,usd
+ORD-00742,Lukas Al-Mansoor,lukas.al-mansoor.742@northstar.io,30/03/2026,13,374.07,4862.91,delivered,EUR
+ORD-00743,Lukas Raza,lukas.raza.743@example.com,2026-02-03,15,72.16,1082.40,refunded,PKR
+ORD-00744,Hamza Malik,hamza.malik.744@corp.net,2026-01-27,3,182.65,547.95,shipped,PKR
+ORD-00745,Omar Al-Mansoor,omar.al-mansoor.745@corp.net,25-Apr-2026,15,209.79,3146.85,shipped,GBP
+ORD-00746,Omar Hassan,omar.hassan.746@example.com,2026-05-23,2,320.59,641.18,refunded,GBP
+ORD-00747,Liam Hassan,liam.hassan.747@corp.net,2026/01/10,3,176.31,528.93,delivered,USD
+ORD-00748,  omar  MÜLLER ,omar.muller.748@corp.net,2026-05-08,3,392.21,1176.63,PAID,CAD
+ORD-00749,Noah García,noah.garcia.749@acme.co,2026-02-21,5,285.45,1427.25,pending,EUR
+ORD-00750,Ayesha Raza,ayesha.raza.750@acme.co,2026/06/12,8,228.70,1829.60,delivered,AED
+ORD-00751,Ayesha Raza,ayesha.raza.751@northstar.io,16/04/2026,4,268.89,1075.56,delivered,PKR
+ORD-00752,Maya Ahmed,maya.ahmed.752@corp.net,13-01-2026,1,117.30,117.30,cancelled,GBP
+ORD-00753,Sana Khan,sana.khan.753@shopmail.org,2026/05/09,1,297.27,297.27,pending,EUR
+ORD-00754,Bilal Sheikh,  BILAL.SHEIKH.754@corp.net  ,2026-01-12,5,155.35,776.75,pending,USD
+ORD-00755,Noah Malik,noah.malik.755@shopmail.org,04-04-2026,10,300.64,3006.40,refunded,AED
+ORD-00756,Omar Al-Mansoor,omar.al-mansoor.756@corp.net,2026-03-15,15,25.29,379.35,shipped,GBP
+ORD-00757,Liam Qureshi,liam.qureshi.757@example.com,2026-02-26,14,251.98,3527.72,shipped,PKR
+ORD-00758,Hamza Hassan,hamza.hassan.758@acme.co,2026-03-23,9,191.76,1725.84,paid,CAD
+ORD-00759,Bilal Ahmed,bilal.ahmed.759@corp.net,2026/01/31,2,222.55,445.10,REFUNDED,AED
+ORD-00760,Lukas O'Brien,lukas.obrien.760@corp.net,2026-03-26,5,240.93,1204.65,cancelled,gbp
+ORD-00761,Hira Patel,hira.patel.761@northstar.io,09-Feb-2026,13,88.75,1153.75,cancelled,EUR
+ORD-00762,Lukas Siddiqui,lukas.siddiqui.762@example.com,2026/05/16,1,214.28,214.28,pending,CAD
+ORD-00763,Sana Bennett,sana.bennett.763@corp.net,2026/03/01,7,29.54,206.78,shipped,AED
+ORD-00764,Sana Khan,sana.khan.764@shopmail.org,04-04-2026,5,357.58,1787.90,shipped,GBP
+ORD-00765,  priya  BENNETT ,priya.bennett.765@example.com,17-05-2026,11,156.31,1719.41,delivered,CAD
+ORD-00766,Ayesha Qureshi,ayesha.qureshi.766@shopmail.org,27/04/2026,6,376.80,2260.80,refunded,PKR
+ORD-00767,Bilal Sheikh,  BILAL.SHEIKH.767@shopmail.org  ,12/02/2026,3,285.78,857.34,cancelled,GBP
+ORD-00768,Noah Hassan,noah.hassan.768@example.com,02-02-2026,5,258.36,1291.80,refunded,GBP
+ORD-00769,Ayesha Siddiqui,ayesha.siddiqui.769@corp.net,2026-03-23,13,413.08,5370.04,shipped,USD
+ORD-00770,José Qureshi,jose.qureshi.770@example.com,21-03-2026,7,285.48,1998.36,PAID,AED
+ORD-00771,Liam Malik,liam.malik.771@corp.net,2026/05/17,14,354.12,4957.68,shipped,CAD
+ORD-00772,Priya Hassan,priya.hassan.772@example.com,07/04/2026,7,47.73,334.11,paid,GBP
+ORD-00773,Lukas Siddiqui,lukas.siddiqui.773@corp.net,2026-03-30,3,58.94,176.82,pending,EUR
+ORD-00774,Maya Patel,maya.patel.774@example.com,12/02/2026,15,229.77,3446.55,paid,GBP
+ORD-00775,Lukas Bennett,lukas.bennett.775@acme.co,2026-05-10,13,393.53,5115.89,cancelled,CAD
+ORD-00776,Sana Hassan,sana.hassan.776@example.com,2026-02-18,7,323.87,2267.09,cancelled,USD
+ORD-00777,Lukas Khan,lukas.khan.777@corp.net,24-05-2026,6,215.16,1290.96,pending,USD
+ORD-00778,Lukas Khan,lukas.khan.778@corp.net,2026-03-28,11,402.49,4427.39,shipped,EUR
+ORD-00779,Lukas García,lukas.garcia.779@corp.net,2026-03-26,13,203.81,2649.53,pending,gbp
+ORD-00780,Omar García,  OMAR.GARCIA.780@example.com  ,12-06-2026,10,256.02,2560.20,pending,EUR
+ORD-00781,Elena Patel,elena.patel.781@acme.co,2026-04-07,3,425.01,1275.03,SHIPPED,AED
+ORD-00782,  omar  AHMED ,omar.ahmed.782@acme.co,2026-01-10,15,158.71,2380.65,delivered,USD
+ORD-00783,Ayesha Al-Mansoor,ayesha.al-mansoor.783@example.com,2026-05-19,7,33.20,232.40,delivered,PKR
+ORD-00784,Maya Raza,maya.raza.784@acme.co,2026/03/28,6,369.58,2217.48,refunded,CAD
+ORD-00785,Fatima Bennett,fatima.bennett.785@northstar.io,2026-01-21,3,50.43,151.29,refunded,PKR
+ORD-00786,Maya García,maya.garcia.786@northstar.io,2026-02-15,4,426.85,1707.40,paid,AED
+ORD-00787,Elena O'Brien,elena.obrien.787@shopmail.org,23/03/2026,13,388.68,5052.84,shipped,PKR
+ORD-00788,Ayesha Ahmed,ayesha.ahmed.788@northstar.io,2026/05/18,6,220.35,1322.10,paid,GBP
+ORD-00789,Elena Raza,elena.raza.789@corp.net,2026-05-14,9,54.84,493.56,refunded,USD
+ORD-00790,Fatima Bennett,fatima.bennett.790@acme.co,30-01-2026,8,186.06,1488.48,delivered,EUR
+ORD-00791,Usman Patel,usman.patel.791@shopmail.org,12-02-2026,7,38.60,270.20,paid,CAD
+ORD-00792,Noah Bennett,noah.bennett.792@northstar.io,2026-01-21,13,160.24,2083.12,REFUNDED,EUR
+ORD-00793,Fatima Hassan,  FATIMA.HASSAN.793@corp.net  ,11-02-2026,2,270.35,540.70,delivered,GBP
+ORD-00794,Hamza Qureshi,hamza.qureshi.794@northstar.io,2026-05-01,5,430.57,2152.85,pending,AED
+ORD-00795,Liam Müller,liam.muller.795@northstar.io,2026/05/31,2,105.36,210.72,paid,AED
+ORD-00796,Ayesha Bennett,ayesha.bennett.796@shopmail.org,08-05-2026,8,243.52,1948.16,delivered,AED
+ORD-00797,Maya Siddiqui,maya.siddiqui.797@shopmail.org,26/03/2026,5,260.71,1303.55,refunded,GBP
+ORD-00798,Elena Ahmed,elena.ahmed.798@corp.net,2026/06/13,10,444.02,4440.20,delivered,eur
+ORD-00799,  lukas  KHAN ,lukas.khan.799@acme.co,2026-01-26,1,9.87,9.87,cancelled,GBP
+ORD-00800,Lukas Qureshi,lukas.qureshi.800@example.com,2026-04-16,7,318.83,2231.81,delivered,CAD
+ORD-00801,Liam O'Brien,liam.obrien.801@northstar.io,2026-02-24,9,102.54,922.86,paid,PKR
+ORD-00802,Sana Patel,sana.patel.802@northstar.io,2026-03-15,14,193.29,2706.06,shipped,CAD
+ORD-00803,Zainab Khan,zainab.khan.803@example.com,11/06/2026,3,327.25,981.75,DELIVERED,CAD
+ORD-00804,Zainab Ahmed,zainab.ahmed.804@shopmail.org,01/03/2026,14,210.38,2945.32,refunded,AED
+ORD-00805,Omar Al-Mansoor,omar.al-mansoor.805@corp.net,2026-02-27,9,370.74,3336.66,delivered,GBP
+ORD-00806,Omar O'Brien,  OMAR.OBRIEN.806@corp.net  ,14-Jun-2026,10,228.94,2289.40,refunded,EUR
+ORD-00807,José O'Brien,jose.obrien.807@corp.net,19/01/2026,6,24.24,145.44,pending,AED
+ORD-00808,Elena Ahmed,elena.ahmed.808@corp.net,12-02-2026,12,44.77,537.24,refunded,CAD
+ORD-00809,José Al-Mansoor,jose.al-mansoor.809@corp.net,26/05/2026,9,401.51,3613.59,pending,EUR
+ORD-00810,Fatima Sheikh,fatima.sheikh.810@corp.net,2026/01/18,5,279.54,1397.70,shipped,AED
+ORD-00811,Ayesha Al-Mansoor,ayesha.al-mansoor.811@northstar.io,04/02/2026,15,216.20,3258.00,refunded,GBP
+ORD-00812,Elena Bennett,elena.bennett.812@acme.co,2026-04-02,3,25.06,75.18,cancelled,CAD
+ORD-00813,José Khan,jose.khan.813@northstar.io,2026/01/18,3,261.84,785.52,refunded,GBP
+ORD-00814,Ayesha García,ayesha.garcia.814@northstar.io,2026-05-25,3,232.22,696.66,SHIPPED,GBP
+ORD-00815,José García,jose.garcia.815@acme.co,12-Jun-2026,12,58.64,703.68,paid,AED
+ORD-00816,  zainab  SHEIKH ,zainab.sheikh.816@northstar.io,13/03/2026,13,86.76,1127.88,refunded,EUR
+ORD-00817,Omar Bennett,omar.bennett.817@corp.net,2026/06/07,6,442.98,2672.88,paid,aed
+ORD-00818,Zainab Qureshi,zainab.qureshi.818@northstar.io,02-Mar-2026,13,178.29,2317.77,refunded,PKR
+ORD-00819,Omar Siddiqui,  OMAR.SIDDIQUI.819@corp.net  ,2026-03-19,1,292.42,292.42,pending,USD
+ORD-00820,Maya O'Brien,maya.obrien.820@northstar.io,30/03/2026,8,338.18,2705.44,cancelled,EUR
+ORD-00821,Liam Al-Mansoor,liam.al-mansoor.821@acme.co,2026/05/09,9,392.86,3535.74,pending,GBP
+ORD-00822,Maya O'Brien,maya.obrien.822@acme.co,31-Jan-2026,11,430.56,4736.16,pending,AED
+ORD-00823,Elena Qureshi,elena.qureshi.823@northstar.io,2026-01-10,15,296.74,4466.10,shipped,GBP
+ORD-00824,José Bennett,jose.bennett.824@example.com,11-Apr-2026,11,266.83,2935.13,delivered,CAD
+ORD-00825,Usman Hassan,usman.hassan.825@corp.net,2026-04-27,9,158.13,1423.17,REFUNDED,EUR
+ORD-00826,Ayesha Sheikh,ayesha.sheikh.826@example.com,29-May-2026,1,190.66,190.66,cancelled,USD
+ORD-00827,Maya Müller,maya.muller.827@shopmail.org,2026-04-04,5,94.55,472.75,pending,AED
+ORD-00828,Bilal Raza,bilal.raza.828@shopmail.org,2026/01/13,11,63.15,694.65,pending,USD
+ORD-00829,Zainab O'Brien,zainab.obrien.829@corp.net,2026-04-29,15,58.33,889.95,paid,GBP
+ORD-00830,Maya Sheikh,maya.sheikh.830@example.com,19-Feb-2026,15,447.91,6718.65,delivered,CAD
+ORD-00831,Priya García,priya.garcia.831@shopmail.org,2026-05-28,5,351.82,1759.10,delivered,PKR
+ORD-00832,Bilal García,  BILAL.GARCIA.832@acme.co  ,01/05/2026,8,40.07,320.56,paid,AED
+ORD-00833,  omar  SHEIKH ,omar.sheikh.833@northstar.io,19-05-2026,3,247.65,742.95,delivered,EUR
+ORD-00834,Hamza Al-Mansoor,hamza.al-mansoor.834@acme.co,2026-05-20,1,41.62,41.62,cancelled,CAD
+ORD-00835,Maya Khan,maya.khan.835@northstar.io,08/05/2026,11,291.57,3222.27,pending,CAD
+ORD-00836,José Malik,jose.malik.836@acme.co,07/03/2026,10,11.13,111.30,REFUNDED,pkr
+ORD-00837,Noah O'Brien,noah.obrien.837@example.com,2026-01-28,4,10.96,43.84,refunded,PKR
+ORD-00838,Elena Müller,elena.muller.838@acme.co,2026-03-05,1,288.02,288.02,refunded,USD
+ORD-00839,Priya Ahmed,priya.ahmed.839@northstar.io,02/04/2026,11,98.97,1088.67,cancelled,USD
+ORD-00840,Sana García,sana.garcia.840@northstar.io,19-May-2026,11,312.94,3442.34,delivered,USD
+ORD-00841,Maya Hassan,maya.hassan.841@shopmail.org,2026-05-11,1,94.56,109.56,refunded,AED
+ORD-00842,Hira O'Brien,hira.obrien.842@example.com,2026-01-28,11,145.06,1595.66,cancelled,PKR
+ORD-00843,Bilal Müller,bilal.muller.843@example.com,2026-03-21,13,327.11,4252.43,delivered,USD
+ORD-00844,Maya Sheikh,maya.sheikh.844@corp.net,08-May-2026,12,264.70,3176.40,pending,USD
+ORD-00845,Zainab Al-Mansoor,  ZAINAB.AL-MANSOOR.845@example.com  ,15-Feb-2026,15,413.89,6208.35,pending,EUR
+ORD-00846,Zainab Khan,zainab.khan.846@shopmail.org,03-06-2026,15,144.88,2173.20,pending,PKR
+ORD-00847,Omar Qureshi,omar.qureshi.847@corp.net,30-05-2026,14,369.60,5174.40,PENDING,PKR
+ORD-00848,Usman Ahmed,usman.ahmed.848@shopmail.org,26/02/2026,6,366.98,2201.88,refunded,CAD
+ORD-00849,Priya Ahmed,priya.ahmed.849@corp.net,27-01-2026,3,151.16,453.48,paid,USD
+ORD-00850,  omar  MÜLLER ,omar.muller.850@example.com,16-May-2026,5,71.71,358.55,delivered,EUR
+ORD-00851,Elena Patel,elena.patel.851@shopmail.org,2026-02-23,4,417.26,1669.04,pending,EUR
+ORD-00852,Liam Bennett,liam.bennett.852@shopmail.org,2026-06-11,15,224.01,3360.15,pending,USD
+ORD-00853,Fatima Hassan,fatima.hassan.853@corp.net,2026-04-04,7,314.99,2204.93,delivered,CAD
+ORD-00854,Sana Malik,sana.malik.854@acme.co,02-Feb-2026,8,191.00,1528.00,paid,AED
+ORD-00855,Bilal Raza,bilal.raza.855@shopmail.org,2026-02-08,10,428.11,4281.10,refunded,gbp
+ORD-00856,Noah Khan,noah.khan.856@corp.net,16-04-2026,4,61.26,245.04,cancelled,USD
+ORD-00857,Elena Qureshi,elena.qureshi.857@corp.net,2026-02-06,4,213.99,855.96,refunded,CAD
+ORD-00858,José Khan,  JOSE.KHAN.858@shopmail.org  ,2026-05-18,13,75.23,977.99,DELIVERED,PKR
+ORD-00859,Omar Sheikh,omar.sheikh.859@example.com,2026-06-02,11,169.93,1869.23,paid,PKR
+ORD-00860,Priya Raza,priya.raza.860@northstar.io,2026-06-04,2,335.65,671.30,cancelled,EUR
+ORD-00861,Ayesha Al-Mansoor,ayesha.al-mansoor.861@corp.net,17-05-2026,2,403.78,807.56,refunded,PKR
+ORD-00862,Priya O'Brien,priya.obrien.862@shopmail.org,2026-03-24,4,352.64,1410.56,shipped,EUR
+ORD-00863,Usman Hassan,usman.hassan.863@northstar.io,25-04-2026,7,402.15,2815.05,pending,PKR
+ORD-00864,Hira Khan,hira.khan.864@northstar.io,09/05/2026,4,418.23,1672.92,delivered,EUR
+ORD-00865,Elena Malik,elena.malik.865@northstar.io,2026-04-27,11,167.46,1842.06,shipped,EUR
+ORD-00866,Zainab Khan,zainab.khan.866@corp.net,31/05/2026,5,69.63,348.15,delivered,PKR
+ORD-00867,  omar  BENNETT ,omar.bennett.867@acme.co,20-04-2026,15,139.52,2092.80,paid,CAD
+ORD-00868,Omar Raza,omar.raza.868@corp.net,2026/04/18,2,190.85,381.70,cancelled,PKR
+ORD-00869,Sana Raza,sana.raza.869@northstar.io,2026/02/17,5,15.89,79.45,DELIVERED,CAD
+ORD-00870,Usman Siddiqui,usman.siddiqui.870@acme.co,24-02-2026,10,107.47,1074.70,cancelled,EUR
+ORD-00871,Ayesha O'Brien,  AYESHA.OBRIEN.871@example.com  ,05/06/2026,8,332.60,2660.80,cancelled,USD
+ORD-00872,Liam Al-Mansoor,liam.al-mansoor.872@example.com,20-Feb-2026,8,115.45,923.60,cancelled,USD
+ORD-00873,Noah Siddiqui,noah.siddiqui.873@shopmail.org,16/03/2026,5,114.81,574.05,pending,USD
+ORD-00874,Lukas Malik,lukas.malik.874@northstar.io,2026/01/20,12,266.60,3199.20,delivered,pkr
+ORD-00875,Zainab Qureshi,zainab.qureshi.875@northstar.io,29-Apr-2026,13,393.42,5114.46,refunded,PKR
+ORD-00876,Ayesha Qureshi,ayesha.qureshi.876@example.com,2026-03-09,15,313.78,4706.70,cancelled,USD
+ORD-00877,Noah Bennett,noah.bennett.877@acme.co,2026-01-10,9,262.89,2366.01,paid,CAD
+ORD-00878,Priya Hassan,priya.hassan.878@example.com,04/02/2026,15,306.68,4600.20,pending,USD
+ORD-00879,Elena Al-Mansoor,elena.al-mansoor.879@corp.net,05-Jun-2026,6,170.91,1025.46,refunded,AED
+ORD-00880,Fatima Patel,fatima.patel.880@shopmail.org,11/05/2026,6,114.62,687.72,PENDING,CAD
+ORD-00881,Sana Bennett,sana.bennett.881@shopmail.org,25/03/2026,6,405.04,2430.24,cancelled,CAD
+ORD-00882,José Khan,jose.khan.882@example.com,2026/03/12,6,208.79,1252.74,cancelled,AED
+ORD-00883,Hamza Al-Mansoor,hamza.al-mansoor.883@corp.net,2026/01/30,15,138.24,2073.60,cancelled,GBP
+ORD-00884,  fatima  SIDDIQUI ,  FATIMA.SIDDIQUI.884@northstar.io  ,2026-05-24,2,181.60,363.20,paid,GBP
+ORD-00885,Hamza Malik,hamza.malik.885@acme.co,18-05-2026,12,74.67,896.04,paid,EUR
+ORD-00886,Ayesha García,ayesha.garcia.886@northstar.io,28/01/2026,15,67.66,1014.90,shipped,PKR
+ORD-00887,Ayesha García,ayesha.garcia.887@shopmail.org,30-May-2026,1,393.53,393.53,paid,AED
+ORD-00888,Priya O'Brien,priya.obrien.888@corp.net,20-03-2026,11,294.09,3234.99,shipped,PKR
+ORD-00889,Maya Al-Mansoor,maya.al-mansoor.889@acme.co,2026/01/21,3,405.19,1215.57,shipped,EUR
+ORD-00890,José Siddiqui,jose.siddiqui.890@northstar.io,2026-03-12,5,348.57,1742.85,pending,EUR
+ORD-00891,Lukas Al-Mansoor,lukas.al-mansoor.891@shopmail.org,2026-01-08,15,80.33,1204.95,CANCELLED,GBP
+ORD-00892,Omar Qureshi,omar.qureshi.892@shopmail.org,2026-05-05,4,61.00,244.00,shipped,AED
+ORD-00893,Maya García,maya.garcia.893@acme.co,2026-04-29,4,257.28,1029.12,pending,cad
+ORD-00894,Elena Malik,elena.malik.894@acme.co,2026-02-21,9,439.19,3952.71,cancelled,GBP
+ORD-00895,Ayesha O'Brien,ayesha.obrien.895@northstar.io,09-May-2026,8,418.20,3345.60,paid,USD
+ORD-00896,Priya Sheikh,priya.sheikh.896@acme.co,2026-02-14,15,137.17,2057.55,cancelled,CAD
+ORD-00897,Maya Müller,  MAYA.MULLER.897@example.com  ,2026-02-13,15,27.16,407.40,refunded,AED
+ORD-00898,Lukas Khan,lukas.khan.898@northstar.io,2026-01-08,14,106.57,1491.98,shipped,USD
+ORD-00899,Bilal Raza,bilal.raza.899@shopmail.org,2026-01-17,9,107.35,966.15,shipped,EUR
+ORD-00900,Fatima Patel,fatima.patel.900@northstar.io,24-05-2026,9,183.24,1649.16,delivered,GBP
+ORD-00901,  bilal  SHEIKH ,bilal.sheikh.901@acme.co,06/03/2026,3,324.88,974.64,delivered,GBP
+ORD-00902,Elena Khan,elena.khan.902@acme.co,2026-03-19,6,145.21,871.26,DELIVERED,AED
+ORD-00903,Sana Hassan,sana.hassan.903@northstar.io,01/03/2026,13,204.42,2657.46,paid,CAD
+ORD-00904,Noah Malik,noah.malik.904@corp.net,2026/01/13,2,72.77,145.54,shipped,PKR
+ORD-00905,Priya Ahmed,priya.ahmed.905@corp.net,11/03/2026,2,12.42,24.84,refunded,GBP
+ORD-00906,Omar Patel,omar.patel.906@northstar.io,2026/01/21,13,412.50,5362.50,paid,EUR
+ORD-00907,Liam García,liam.garcia.907@corp.net,2026-02-10,1,371.94,371.94,shipped,AED
+ORD-00908,Hira Patel,hira.patel.908@northstar.io,2026-04-19,1,358.03,358.03,paid,GBP
+ORD-00909,Hira Ahmed,hira.ahmed.909@acme.co,2026-03-01,3,226.18,678.54,refunded,CAD
+ORD-00910,Ayesha Ahmed,  AYESHA.AHMED.910@acme.co  ,09/02/2026,2,273.31,546.62,shipped,AED
+ORD-00911,Noah Qureshi,noah.qureshi.911@acme.co,2026-01-06,11,219.20,2411.20,refunded,USD
+ORD-00912,Ayesha Qureshi,ayesha.qureshi.912@acme.co,05-May-2026,10,35.27,352.70,shipped,pkr
+ORD-00913,Zainab Müller,zainab.muller.913@shopmail.org,2026-06-02,5,168.59,842.95,REFUNDED,GBP
+ORD-00914,Lukas García,lukas.garcia.914@corp.net,2026/05/27,9,94.88,853.92,refunded,EUR
+ORD-00915,Hamza Raza,hamza.raza.915@shopmail.org,2026-01-27,6,393.81,2362.86,refunded,GBP
+ORD-00916,Elena Ahmed,elena.ahmed.916@corp.net,18-01-2026,6,372.17,2233.02,pending,EUR
+ORD-00917,Lukas Müller,lukas.muller.917@northstar.io,2026-03-02,6,415.16,2490.96,paid,USD
+ORD-00918,  zainab  PATEL ,zainab.patel.918@shopmail.org,2026/04/28,13,404.65,5260.45,cancelled,CAD
+ORD-00919,Hamza O'Brien,hamza.obrien.919@northstar.io,2026-05-27,2,370.20,740.40,pending,PKR
+ORD-00920,Lukas Hassan,lukas.hassan.920@acme.co,2026/05/11,14,204.17,2858.38,cancelled,AED
+ORD-00921,Priya Malik,bad-email,2026/06/08,12,368.32,-25.00,bogus,EUR
+ORD-00922,Zainab Hassan,zainab.hassan.922@shopmail.org,29-Mar-2026,3,101.93,305.79,pending,PKR
+ORD-00923,Hamza Ahmed,  HAMZA.AHMED.923@example.com  ,2026-02-12,13,199.46,2592.98,paid,USD
+ORD-00924,Bilal Al-Mansoor,bilal.al-mansoor.924@example.com,2026/04/12,1,38.68,38.68,REFUNDED,USD
+ORD-00925,Hamza Bennett,hamza.bennett.925@example.com,12-Jan-2026,4,268.34,1073.36,paid,EUR
+ORD-00926,Elena Khan,elena.khan.926@example.com,2026-05-09,14,338.20,4734.80,shipped,AED
+ORD-00927,Elena Malik,elena.malik.927@corp.net,2026/01/10,4,231.91,927.64,pending,USD
+ORD-00928,Ayesha Patel,ayesha.patel.928@shopmail.org,27-Apr-2026,5,85.17,425.85,cancelled,USD
+ORD-00929,Hamza Siddiqui,hamza.siddiqui.929@corp.net,14-Feb-2026,6,317.03,1902.18,paid,PKR
+ORD-00930,Hamza Malik,hamza.malik.930@acme.co,2026-03-10,7,103.89,727.23,paid,PKR
+ORD-00931,Priya Ahmed,priya.ahmed.931@northstar.io,2026-05-18,9,69.37,624.33,shipped,cad
+ORD-00932,Bilal Ahmed,bilal.ahmed.932@acme.co,09-Feb-2026,2,179.00,358.00,delivered,AED
+ORD-00933,Lukas Sheikh,lukas.sheikh.933@northstar.io,2026/04/19,9,188.91,1700.19,delivered,EUR
+ORD-00934,Fatima Qureshi,fatima.qureshi.934@northstar.io,13-Mar-2026,3,15.13,45.39,refunded,PKR
+ORD-00935,  hamza  O'BRIEN ,hamza.obrien.935@northstar.io,02/02/2026,11,307.51,3382.61,PENDING,EUR
+ORD-00936,Liam Hassan,  LIAM.HASSAN.936@corp.net  ,2026-05-20,12,417.09,5005.08,paid,USD
+ORD-00937,Sana Müller,sana.muller.937@shopmail.org,2026/01/14,14,445.89,6242.46,pending,EUR
+ORD-00938,Noah Hassan,noah.hassan.938@northstar.io,2026-04-05,13,323.79,4209.27,cancelled,AED
+ORD-00939,Liam Müller,liam.muller.939@northstar.io,2026-01-12,7,444.50,3111.50,cancelled,GBP
+ORD-00940,Maya Ahmed,maya.ahmed.940@example.com,2026-04-12,8,228.55,1828.40,refunded,EUR
+ORD-00941,Hamza Hassan,hamza.hassan.941@example.com,2026-02-30,0,308.21,2465.68,paid,ZZZ
+ORD-00942,Priya Malik,priya.malik.942@acme.co,2026/01/07,10,51.93,519.30,pending,CAD
+ORD-00943,Hira Bennett,hira.bennett.943@northstar.io,2026-04-25,5,301.15,1505.75,delivered,AED
+ORD-00944,Priya Bennett,priya.bennett.944@corp.net,2026-01-27,1,429.11,429.11,pending,PKR
+ORD-00945,Liam Al-Mansoor,liam.al-mansoor.945@acme.co,11-03-2026,8,211.98,1695.84,pending,EUR
+ORD-00946,Lukas Hassan,lukas.hassan.946@shopmail.org,10/02/2026,7,68.74,481.18,REFUNDED,PKR
+ORD-00947,Hamza Raza,hamza.raza.947@northstar.io,25-01-2026,11,247.10,2718.10,delivered,PKR
+ORD-00948,Omar Patel,omar.patel.948@example.com,07-Mar-2026,5,227.41,1137.05,delivered,AED
+ORD-00949,Elena Bennett,  ELENA.BENNETT.949@acme.co  ,2026/03/25,1,21.90,21.90,pending,EUR
+ORD-00950,Elena Müller,elena.muller.950@corp.net,2026-06-09,13,402.14,5227.82,shipped,pkr
+ORD-00951,Noah Müller,noah.muller.951@acme.co,2026-03-02,6,34.37,206.22,paid,EUR
+ORD-00952,  lukas  RAZA ,lukas.raza.952@example.com,2026-05-30,14,143.81,2013.34,shipped,EUR
+ORD-00953,Priya Khan,priya.khan.953@northstar.io,2026-02-27,10,236.25,2362.50,delivered,GBP
+ORD-00954,Hira Raza,hira.raza.954@example.com,2026-03-26,7,260.74,1825.18,shipped,AED
+ORD-00955,Hira Ahmed,hira.ahmed.955@shopmail.org,2026-03-21,8,230.97,1847.76,refunded,GBP
+ORD-00956,Lukas Müller,lukas.muller.956@northstar.io,2026-04-25,8,289.41,2315.28,pending,AED
+ORD-00957,Lukas García,lukas.garcia.957@example.com,31-Mar-2026,10,186.59,1865.90,PAID,AED
+ORD-00958,Fatima Hassan,fatima.hassan.958@corp.net,2026/05/22,10,157.88,1578.80,pending,AED
+ORD-00959,Hira O'Brien,hira.obrien.959@shopmail.org,2026/03/19,13,43.27,562.51,shipped,AED
+ORD-00960,Lukas O'Brien,lukas.obrien.960@corp.net,27-03-2026,4,192.01,768.04,shipped,AED
+ORD-00961,,x@y,2030-01-01,15,17.69,265.35,refunded,AED
+ORD-00962,Omar Raza,  OMAR.RAZA.962@northstar.io  ,2026-04-22,11,433.31,4766.41,refunded,PKR
+ORD-00963,Noah Raza,noah.raza.963@example.com,2026-02-02,4,169.96,679.84,paid,EUR
+ORD-00964,Lukas Qureshi,lukas.qureshi.964@northstar.io,2026-03-02,6,388.41,2330.46,pending,CAD
+ORD-00965,Noah García,noah.garcia.965@acme.co,2026-05-05,5,312.06,1560.30,paid,PKR
+ORD-00966,Hamza Malik,hamza.malik.966@shopmail.org,08/06/2026,4,360.60,1442.40,shipped,PKR
+ORD-00967,Noah O'Brien,noah.obrien.967@example.com,2026/04/25,3,129.63,388.89,pending,GBP
+ORD-00968,José Sheikh,jose.sheikh.968@corp.net,2026/05/01,11,385.04,4235.44,REFUNDED,PKR
+ORD-00969,  ayesha  KHAN ,ayesha.khan.969@example.com,2026-03-27,10,140.76,1407.60,pending,pkr
+ORD-00970,Fatima O'Brien,fatima.obrien.970@shopmail.org,16-04-2026,2,261.01,522.02,cancelled,USD
+ORD-00971,José Al-Mansoor,jose.al-mansoor.971@example.com,2026/04/16,10,63.36,633.60,shipped,GBP
+ORD-00972,Liam Bennett,liam.bennett.972@shopmail.org,2026-02-27,4,73.05,292.20,paid,EUR
+ORD-00973,Maya O'Brien,maya.obrien.973@acme.co,2026-01-16,1,225.50,225.50,shipped,CAD
+ORD-00974,Priya Patel,priya.patel.974@northstar.io,2026-02-14,11,118.02,1298.22,shipped,EUR
+ORD-00975,Hira Hassan,  HIRA.HASSAN.975@acme.co  ,2026/03/29,1,293.80,293.80,cancelled,USD
+ORD-00976,Bilal Hassan,bilal.hassan.976@shopmail.org,2026-04-12,9,178.96,1610.64,refunded,CAD
+ORD-00977,Hamza Patel,hamza.patel.977@shopmail.org,2026-02-22,7,12.97,90.79,delivered,GBP
+ORD-00978,Fatima Qureshi,fatima.qureshi.978@shopmail.org,31-Mar-2026,4,388.07,1552.28,paid,PKR
+ORD-00979,Priya Bennett,priya.bennett.979@northstar.io,07-Jun-2026,5,391.17,1955.85,DELIVERED,PKR
+ORD-00980,Noah Qureshi,noah.qureshi.980@acme.co,27-Feb-2026,15,414.12,6211.80,pending,EUR
+ORD-00001,José Patel,no_at_sign,2026-03-17,7,274.73,1923.11,nope,CAD
+ORD-00982,Maya Hassan,maya.hassan.982@example.com,2026/06/02,11,292.12,3213.32,refunded,PKR
+ORD-00983,Zainab Khan,zainab.khan.983@northstar.io,2026-04-25,11,144.09,1584.99,cancelled,USD
+ORD-00984,Omar Siddiqui,omar.siddiqui.984@corp.net,13/05/2026,14,271.16,3796.24,delivered,GBP
+ORD-00985,Hira Qureshi,hira.qureshi.985@shopmail.org,2026-04-10,3,312.33,936.99,shipped,GBP
+ORD-00986,  fatima  O'BRIEN ,fatima.obrien.986@acme.co,2026-04-30,7,395.55,2768.85,cancelled,EUR
+ORD-00987,Ayesha Patel,ayesha.patel.987@corp.net,2026-01-06,4,408.97,1635.88,delivered,EUR
+ORD-00988,Omar Khan,  OMAR.KHAN.988@northstar.io  ,2026-01-08,7,273.97,1917.79,paid,usd
+ORD-00989,Omar Raza,omar.raza.989@example.com,12/06/2026,12,241.13,2893.56,delivered,CAD
+ORD-00990,Hamza Siddiqui,hamza.siddiqui.990@shopmail.org,28-Apr-2026,14,367.81,5149.34,SHIPPED,GBP
+ORD-00991,Hira O'Brien,hira.obrien.991@shopmail.org,25-Feb-2026,14,100.51,1407.14,paid,GBP
+ORD-00992,Sana O'Brien,sana.obrien.992@shopmail.org,2026-03-03,13,73.79,959.27,shipped,GBP
+ORD-00993,Maya Siddiqui,maya.siddiqui.993@acme.co,17/01/2026,11,294.61,3240.71,pending,USD
+ORD-00994,Zainab Qureshi,zainab.qureshi.994@acme.co,06/03/2026,11,102.98,1132.78,delivered,CAD
+ORD-00995,José Ahmed,jose.ahmed.995@example.com,2026-01-24,1,32.46,32.46,paid,PKR
+ORD-00996,Bilal Khan,bilal.khan.996@acme.co,2026-02-06,10,177.30,1773.00,delivered,CAD
+ORD-00997,Zainab Patel,zainab.patel.997@example.com,2026-01-18,3,124.16,372.48,cancelled,PKR
+ORD-00998,Maya Malik,maya.malik.998@example.com,2026-03-26,12,243.15,2917.80,paid,GBP
+ORD-00999,Priya Khan,priya.khan.999@shopmail.org,2026-02-08,14,438.27,6135.78,shipped,CAD
+ORD-01000,Noah García,noah.garcia.1000@acme.co,2026-01-10,14,344.97,4829.58,shipped,AED

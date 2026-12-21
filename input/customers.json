@@ -1,0 +1,2502 @@
+[
+  {
+    "customer_id": "CUST-0001",
+    "full_name": "Noah Malik",
+    "email": "noah.malik.1@northstar.io",
+    "signup_date": "2025/07/17",
+    "credit_limit": "23776.24",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-4169550"
+  },
+  {
+    "customer_id": "CUST-0002",
+    "full_name": "Zainab Khan",
+    "email": "zainab.khan.2@shopmail.org",
+    "signup_date": "2025-10-13",
+    "credit_limit": "12021.06",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-8837188"
+  },
+  {
+    "customer_id": "CUST-0003",
+    "full_name": "Noah Ahmed",
+    "email": "noah.ahmed.3@example.com",
+    "signup_date": "15/01/2025",
+    "credit_limit": "9234.74",
+    "status": "vip",
+    "country": "AE",
+    "phone": "+92-300-9270975"
+  },
+  {
+    "customer_id": "CUST-0004",
+    "full_name": "Hamza Qureshi",
+    "email": "hamza.qureshi.4@shopmail.org",
+    "signup_date": "2024-05-29",
+    "credit_limit": "9065.31",
+    "status": "inactive",
+    "country": "GB",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0005",
+    "full_name": "Omar Qureshi",
+    "email": "omar.qureshi.5@corp.net",
+    "signup_date": "2025/12/15",
+    "credit_limit": "7183.39",
+    "status": "inactive",
+    "country": "de",
+    "phone": "+92-300-1069218"
+  },
+  {
+    "customer_id": "CUST-0006",
+    "full_name": "Omar O'Brien",
+    "email": "broken-email-0",
+    "signup_date": "2026/03/19",
+    "credit_limit": "12703.71",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-1435572"
+  },
+  {
+    "customer_id": "CUST-0007",
+    "full_name": "Lukas Sheikh",
+    "email": "LUKAS.SHEIKH.7@example.com",
+    "signup_date": "09/07/2024",
+    "credit_limit": "9652.18",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-3579924"
+  },
+  {
+    "customer_id": "CUST-0008",
+    "full_name": "Ayesha Ahmed",
+    "email": "ayesha.ahmed.8@northstar.io",
+    "signup_date": "19/02/2025",
+    "credit_limit": "15894.74",
+    "status": "SUSPENDED",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0009",
+    "full_name": "  Ayesha Müller ",
+    "email": "ayesha.muller.9@corp.net",
+    "signup_date": "22/04/2026",
+    "credit_limit": "8460.43",
+    "status": "inactive",
+    "country": "US",
+    "phone": "+92-300-1816752"
+  },
+  {
+    "customer_id": "CUST-0010",
+    "full_name": "Lukas Müller",
+    "email": "broken-email-1",
+    "signup_date": "10-Mar-2024",
+    "credit_limit": "2232.74",
+    "status": "vip",
+    "country": "pk",
+    "phone": "+92-300-7691735"
+  },
+  {
+    "customer_id": "CUST-0011",
+    "full_name": "José Malik",
+    "email": "jose.malik.11@northstar.io",
+    "signup_date": "2025-10-03",
+    "credit_limit": "1002.54",
+    "status": "inactive",
+    "country": "US",
+    "phone": "+92-300-7517997"
+  },
+  {
+    "customer_id": "CUST-0012",
+    "full_name": "Liam García",
+    "email": "liam.garcia.12@shopmail.org",
+    "signup_date": "2024-08-12",
+    "credit_limit": "7814.39",
+    "status": "vip",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0013",
+    "full_name": "Lukas Sheikh",
+    "email": "lukas.sheikh.13@shopmail.org",
+    "signup_date": "2024-09-26",
+    "credit_limit": "16805.25",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-4353283"
+  },
+  {
+    "customer_id": "CUST-0014",
+    "full_name": "Hira Al-Mansoor",
+    "email": "broken-email-2",
+    "signup_date": "2025-05-04",
+    "credit_limit": "14294.90",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-8088983"
+  },
+  {
+    "customer_id": "CUST-0015",
+    "full_name": "Elena Raza",
+    "email": "elena.raza.15@northstar.io",
+    "signup_date": "27-Nov-2025",
+    "credit_limit": "10937.42",
+    "status": "active",
+    "country": "de",
+    "phone": "+92-300-6733527"
+  },
+  {
+    "customer_id": "CUST-0016",
+    "full_name": "Maya Sheikh",
+    "email": "maya.sheikh.16@shopmail.org",
+    "signup_date": "19/10/2025",
+    "credit_limit": "13418.33",
+    "status": "ACTIVE",
+    "country": "GB",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0017",
+    "full_name": "Maya O'Brien",
+    "email": "maya.obrien.17@northstar.io",
+    "signup_date": "2026-03-16",
+    "credit_limit": "4140.86",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-6040020"
+  },
+  {
+    "customer_id": "CUST-0018",
+    "full_name": "  Usman Patel ",
+    "email": "broken-email-3",
+    "signup_date": "25-03-2025",
+    "credit_limit": "1669.34",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-9613666"
+  },
+  {
+    "customer_id": "CUST-0019",
+    "full_name": "Hamza Patel",
+    "email": "hamza.patel.19@northstar.io",
+    "signup_date": "2025-03-27",
+    "credit_limit": "11884.08",
+    "status": "suspended",
+    "country": "GB",
+    "phone": "+92-300-5275844"
+  },
+  {
+    "customer_id": "CUST-0020",
+    "full_name": "Fatima Bennett",
+    "email": "fatima.bennett.20@example.com",
+    "signup_date": "2025-01-06",
+    "credit_limit": "18642.65",
+    "status": "vip",
+    "country": "us",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0021",
+    "full_name": "Omar Qureshi",
+    "email": "OMAR.QURESHI.21@example.com",
+    "signup_date": "2025-04-29",
+    "credit_limit": "10698.16",
+    "status": "suspended",
+    "country": "GB",
+    "phone": "+92-300-8633602"
+  },
+  {
+    "customer_id": "CUST-0022",
+    "full_name": "Maya Raza",
+    "email": "broken-email-4",
+    "signup_date": "2024-02-29",
+    "credit_limit": "24184.63",
+    "status": "inactive",
+    "country": "US",
+    "phone": "+92-300-4105251"
+  },
+  {
+    "customer_id": "CUST-0023",
+    "full_name": "Fatima Hassan",
+    "email": "fatima.hassan.23@acme.co",
+    "signup_date": "2024/09/25",
+    "credit_limit": "16998.51",
+    "status": "vip",
+    "country": "DE",
+    "phone": "+92-300-1300567"
+  },
+  {
+    "customer_id": "CUST-0024",
+    "full_name": "Ayesha O'Brien",
+    "email": "ayesha.obrien.24@example.com",
+    "signup_date": "2026-02-06",
+    "credit_limit": "16567.12",
+    "status": "VIP",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0025",
+    "full_name": "Liam Qureshi",
+    "email": "liam.qureshi.25@corp.net",
+    "signup_date": "01-Aug-2024",
+    "credit_limit": "12424.70",
+    "status": "suspended",
+    "country": "ca",
+    "phone": "+92-300-7626953"
+  },
+  {
+    "customer_id": "CUST-0026",
+    "full_name": "Lukas Ahmed",
+    "email": "lukas.ahmed.26@shopmail.org",
+    "signup_date": "2026-01-28",
+    "credit_limit": "5174.65",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-4157826"
+  },
+  {
+    "customer_id": "CUST-0027",
+    "full_name": "  Ayesha Siddiqui ",
+    "email": "ayesha.siddiqui.27@shopmail.org",
+    "signup_date": "29-Jan-2025",
+    "credit_limit": "6423.62",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-6048564"
+  },
+  {
+    "customer_id": "CUST-0028",
+    "full_name": "Maya Malik",
+    "email": "MAYA.MALIK.28@northstar.io",
+    "signup_date": "2025-02-05",
+    "credit_limit": "3353.24",
+    "status": "inactive",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0029",
+    "full_name": "Maya Al-Mansoor",
+    "email": "maya.al-mansoor.29@example.com",
+    "signup_date": "2025/02/08",
+    "credit_limit": "11513.15",
+    "status": "inactive",
+    "country": "US",
+    "phone": "+92-300-5946450"
+  },
+  {
+    "customer_id": "CUST-0030",
+    "full_name": "Liam Khan",
+    "email": "liam.khan.30@example.com",
+    "signup_date": "2025-06-29",
+    "credit_limit": "15945.04",
+    "status": "vip",
+    "country": "ae",
+    "phone": "+92-300-9316519"
+  },
+  {
+    "customer_id": "CUST-0031",
+    "full_name": "Lukas Khan",
+    "email": "lukas.khan.31@northstar.io",
+    "signup_date": "22/01/2025",
+    "credit_limit": "13077.22",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-2018455"
+  },
+  {
+    "customer_id": "CUST-0032",
+    "full_name": "Ayesha O'Brien",
+    "email": "ayesha.obrien.32@acme.co",
+    "signup_date": "23-10-2024",
+    "credit_limit": "2056.01",
+    "status": "VIP",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0033",
+    "full_name": "Hamza Al-Mansoor",
+    "email": "hamza.al-mansoor.33@acme.co",
+    "signup_date": "06/09/2024",
+    "credit_limit": "17589.10",
+    "status": "active",
+    "country": "US",
+    "phone": "+92-300-5832019"
+  },
+  {
+    "customer_id": "CUST-0034",
+    "full_name": "Sana Al-Mansoor",
+    "email": "sana.al-mansoor.34@northstar.io",
+    "signup_date": "2025-06-18",
+    "credit_limit": "12937.08",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-8859576"
+  },
+  {
+    "customer_id": "CUST-0035",
+    "full_name": "Zainab García",
+    "email": "ZAINAB.GARCIA.35@northstar.io",
+    "signup_date": "26/05/2024",
+    "credit_limit": "20910.48",
+    "status": "suspended",
+    "country": "ae",
+    "phone": "+92-300-3718341"
+  },
+  {
+    "customer_id": "CUST-0036",
+    "full_name": "  Sana García ",
+    "email": "sana.garcia.36@example.com",
+    "signup_date": "28-Jun-2024",
+    "credit_limit": "-100",
+    "status": "inactive",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0037",
+    "full_name": "Omar Raza",
+    "email": "omar.raza.37@example.com",
+    "signup_date": "2025/01/18",
+    "credit_limit": "10691.62",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-4937929"
+  },
+  {
+    "customer_id": "CUST-0038",
+    "full_name": "Sana Patel",
+    "email": "sana.patel.38@example.com",
+    "signup_date": "2026-04-18",
+    "credit_limit": "22082.20",
+    "status": "suspended",
+    "country": "CA",
+    "phone": "+92-300-3660958"
+  },
+  {
+    "customer_id": "CUST-0039",
+    "full_name": "Omar Qureshi",
+    "email": "omar.qureshi.39@corp.net",
+    "signup_date": "2024-01-07",
+    "credit_limit": "20266.98",
+    "status": "suspended",
+    "country": "AE",
+    "phone": "+92-300-2912087"
+  },
+  {
+    "customer_id": "CUST-0040",
+    "full_name": "Usman Ahmed",
+    "email": "usman.ahmed.40@shopmail.org",
+    "signup_date": "07/11/2024",
+    "credit_limit": "6816.64",
+    "status": "SUSPENDED",
+    "country": "gb",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0041",
+    "full_name": "Bilal Bennett",
+    "email": "bilal.bennett.41@acme.co",
+    "signup_date": "2024-11-12",
+    "credit_limit": "-200",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-1845941"
+  },
+  {
+    "customer_id": "CUST-0042",
+    "full_name": "Maya Bennett",
+    "email": "MAYA.BENNETT.42@example.com",
+    "signup_date": "2025-02-22",
+    "credit_limit": "19650.48",
+    "status": "active",
+    "country": "DE",
+    "phone": "+92-300-1704130"
+  },
+  {
+    "customer_id": "CUST-0043",
+    "full_name": "Hamza Malik",
+    "email": "hamza.malik.43@example.com",
+    "signup_date": "2024/08/29",
+    "credit_limit": "5531.96",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-5901010"
+  },
+  {
+    "customer_id": "CUST-0044",
+    "full_name": "Maya Bennett",
+    "email": "maya.bennett.44@northstar.io",
+    "signup_date": "03-Jan-2025",
+    "credit_limit": "21827.07",
+    "status": "inactive",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0045",
+    "full_name": "  Elena Müller ",
+    "email": "elena.muller.45@shopmail.org",
+    "signup_date": "2024-02-18",
+    "credit_limit": "21290.58",
+    "status": "vip",
+    "country": "ae",
+    "phone": "+92-300-1110521"
+  },
+  {
+    "customer_id": "CUST-0046",
+    "full_name": "Usman Qureshi",
+    "email": "usman.qureshi.46@northstar.io",
+    "signup_date": "2024-02-28",
+    "credit_limit": "-300",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-5463001"
+  },
+  {
+    "customer_id": "CUST-0047",
+    "full_name": "Elena Hassan",
+    "email": "elena.hassan.47@northstar.io",
+    "signup_date": "2024-04-24",
+    "credit_limit": "15921.29",
+    "status": "inactive",
+    "country": "US",
+    "phone": "+92-300-9886057"
+  },
+  {
+    "customer_id": "CUST-0048",
+    "full_name": "Noah Bennett",
+    "email": "noah.bennett.48@shopmail.org",
+    "signup_date": "2025/10/15",
+    "credit_limit": "11006.16",
+    "status": "VIP",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0049",
+    "full_name": "Elena Khan",
+    "email": "ELENA.KHAN.49@shopmail.org",
+    "signup_date": "2025/03/09",
+    "credit_limit": "743.74",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-6675793"
+  },
+  {
+    "customer_id": "CUST-0050",
+    "full_name": "Priya O'Brien",
+    "email": "priya.obrien.50@shopmail.org",
+    "signup_date": "06/04/2024",
+    "credit_limit": "2005.97",
+    "status": "active",
+    "country": "ca",
+    "phone": "+92-300-3532555"
+  },
+  {
+    "customer_id": "CUST-0051",
+    "full_name": "Bilal Sheikh",
+    "email": "bilal.sheikh.51@corp.net",
+    "signup_date": "2024-06-05",
+    "credit_limit": "-400",
+    "status": "suspended",
+    "country": "CA",
+    "phone": "+92-300-6262932"
+  },
+  {
+    "customer_id": "CUST-0052",
+    "full_name": "Elena Khan",
+    "email": "elena.khan.52@acme.co",
+    "signup_date": "10-02-2024",
+    "credit_limit": "15454.83",
+    "status": "inactive",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0053",
+    "full_name": "Liam Al-Mansoor",
+    "email": "liam.al-mansoor.53@shopmail.org",
+    "signup_date": "15-08-2024",
+    "credit_limit": "15796.81",
+    "status": "vip",
+    "country": "CA",
+    "phone": "+92-300-6792344"
+  },
+  {
+    "customer_id": "CUST-0054",
+    "full_name": "  Liam Bennett ",
+    "email": "liam.bennett.54@acme.co",
+    "signup_date": "2025-11-15",
+    "credit_limit": "1405.77",
+    "status": "suspended",
+    "country": "AE",
+    "phone": "+92-300-3114023"
+  },
+  {
+    "customer_id": "CUST-0055",
+    "full_name": "Lukas Siddiqui",
+    "email": "lukas.siddiqui.55@corp.net",
+    "signup_date": "02-03-2026",
+    "credit_limit": "8150.18",
+    "status": "suspended",
+    "country": "ca",
+    "phone": "+92-300-3684813"
+  },
+  {
+    "customer_id": "CUST-0056",
+    "full_name": "Ayesha Khan",
+    "email": "AYESHA.KHAN.56@corp.net",
+    "signup_date": "12-03-2024",
+    "credit_limit": "6837.91",
+    "status": "SUSPENDED",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0057",
+    "full_name": "Noah Patel",
+    "email": "noah.patel.57@example.com",
+    "signup_date": "2026/02/12",
+    "credit_limit": "9637.98",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-1800824"
+  },
+  {
+    "customer_id": "CUST-0058",
+    "full_name": "Hamza Al-Mansoor",
+    "email": "hamza.al-mansoor.58@corp.net",
+    "signup_date": "04-Aug-2025",
+    "credit_limit": "627.73",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-9947098"
+  },
+  {
+    "customer_id": "CUST-0059",
+    "full_name": "Usman Müller",
+    "email": "usman.muller.59@acme.co",
+    "signup_date": "03-Aug-2025",
+    "credit_limit": "19727.34",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-7336179"
+  },
+  {
+    "customer_id": "CUST-0060",
+    "full_name": "Usman Ahmed",
+    "email": "usman.ahmed.60@corp.net",
+    "signup_date": "05-07-2025",
+    "credit_limit": "5217.60",
+    "status": "suspended",
+    "country": "ae",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0061",
+    "full_name": "Hamza Malik",
+    "email": "hamza.malik.61@northstar.io",
+    "signup_date": "2024/06/07",
+    "credit_limit": "10595.30",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-8128416"
+  },
+  {
+    "customer_id": "CUST-0062",
+    "full_name": "Zainab Al-Mansoor",
+    "email": "zainab.al-mansoor.62@northstar.io",
+    "signup_date": "2025-10-29",
+    "credit_limit": "9547.71",
+    "status": "vip",
+    "country": "DE",
+    "phone": "+92-300-9706452"
+  },
+  {
+    "customer_id": "CUST-0063",
+    "full_name": "  Liam Qureshi ",
+    "email": "LIAM.QURESHI.63@corp.net",
+    "signup_date": "08/09/2025",
+    "credit_limit": "16093.30",
+    "status": "vip",
+    "country": "CA",
+    "phone": "+92-300-9213136"
+  },
+  {
+    "customer_id": "CUST-0064",
+    "full_name": "Noah Qureshi",
+    "email": "noah.qureshi.64@shopmail.org",
+    "signup_date": "21-12-2025",
+    "credit_limit": "3614.54",
+    "status": "VIP",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0065",
+    "full_name": "Hamza Hassan",
+    "email": "hamza.hassan.65@northstar.io",
+    "signup_date": "31/10/2025",
+    "credit_limit": "1298.88",
+    "status": "inactive",
+    "country": "de",
+    "phone": "+92-300-7196363"
+  },
+  {
+    "customer_id": "CUST-0066",
+    "full_name": "Hamza Raza",
+    "email": "hamza.raza.66@northstar.io",
+    "signup_date": "2024-01-15",
+    "credit_limit": "3461.23",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-9770751"
+  },
+  {
+    "customer_id": "CUST-0067",
+    "full_name": "Zainab Ahmed",
+    "email": "zainab.ahmed.67@acme.co",
+    "signup_date": "2025-05-21",
+    "credit_limit": "7929.87",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-3396950"
+  },
+  {
+    "customer_id": "CUST-0068",
+    "full_name": "Zainab Bennett",
+    "email": "zainab.bennett.68@northstar.io",
+    "signup_date": "2024-10-10",
+    "credit_limit": "23452.11",
+    "status": "suspended",
+    "country": "GB",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0069",
+    "full_name": "Sana Malik",
+    "email": "sana.malik.69@northstar.io",
+    "signup_date": "2024-02-18",
+    "credit_limit": "3497.03",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-1749647"
+  },
+  {
+    "customer_id": "CUST-0070",
+    "full_name": "Noah Al-Mansoor",
+    "email": "NOAH.AL-MANSOOR.70@acme.co",
+    "signup_date": "27-10-2024",
+    "credit_limit": "11583.17",
+    "status": "suspended",
+    "country": "ae",
+    "phone": "+92-300-8972995"
+  },
+  {
+    "customer_id": "CUST-0071",
+    "full_name": "Zainab Bennett",
+    "email": "zainab.bennett.71@corp.net",
+    "signup_date": "2026-02-30",
+    "credit_limit": "11792.94",
+    "status": "vip",
+    "country": "CA",
+    "phone": "+92-300-8534223"
+  },
+  {
+    "customer_id": "CUST-0072",
+    "full_name": "  Zainab Qureshi ",
+    "email": "zainab.qureshi.72@acme.co",
+    "signup_date": "2024-05-21",
+    "credit_limit": "20095.38",
+    "status": "VIP",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0073",
+    "full_name": "Usman O'Brien",
+    "email": "usman.obrien.73@corp.net",
+    "signup_date": "2025-06-23",
+    "credit_limit": "23972.95",
+    "status": "vip",
+    "country": "CA",
+    "phone": "+92-300-5653581"
+  },
+  {
+    "customer_id": "CUST-0074",
+    "full_name": "Fatima Qureshi",
+    "email": "fatima.qureshi.74@example.com",
+    "signup_date": "18-12-2025",
+    "credit_limit": "15937.68",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-3076710"
+  },
+  {
+    "customer_id": "CUST-0075",
+    "full_name": "Fatima Siddiqui",
+    "email": "fatima.siddiqui.75@corp.net",
+    "signup_date": "10-09-2024",
+    "credit_limit": "19061.57",
+    "status": "inactive",
+    "country": "ae",
+    "phone": "+92-300-9432879"
+  },
+  {
+    "customer_id": "CUST-0076",
+    "full_name": "Ayesha Ahmed",
+    "email": "ayesha.ahmed.76@corp.net",
+    "signup_date": "2026-02-30",
+    "credit_limit": "24078.23",
+    "status": "suspended",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0077",
+    "full_name": "Usman Qureshi",
+    "email": "USMAN.QURESHI.77@corp.net",
+    "signup_date": "13/06/2024",
+    "credit_limit": "2573.87",
+    "status": "suspended",
+    "country": "AE",
+    "phone": "+92-300-1754700"
+  },
+  {
+    "customer_id": "CUST-0078",
+    "full_name": "Hira Qureshi",
+    "email": "hira.qureshi.78@acme.co",
+    "signup_date": "13/05/2026",
+    "credit_limit": "4922.45",
+    "status": "active",
+    "country": "DE",
+    "phone": "+92-300-6324793"
+  },
+  {
+    "customer_id": "CUST-0079",
+    "full_name": "Liam García",
+    "email": "liam.garcia.79@example.com",
+    "signup_date": "2026-03-04",
+    "credit_limit": "13773.59",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-4064676"
+  },
+  {
+    "customer_id": "CUST-0080",
+    "full_name": "José Bennett",
+    "email": "jose.bennett.80@shopmail.org",
+    "signup_date": "2026-03-06",
+    "credit_limit": "23828.04",
+    "status": "INACTIVE",
+    "country": "pk",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0081",
+    "full_name": "  Priya Malik ",
+    "email": "priya.malik.81@example.com",
+    "signup_date": "2026-02-30",
+    "credit_limit": "10053.52",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-7926017"
+  },
+  {
+    "customer_id": "CUST-0082",
+    "full_name": "Priya García",
+    "email": "priya.garcia.82@example.com",
+    "signup_date": "2025-05-17",
+    "credit_limit": "5462.71",
+    "status": "inactive",
+    "country": "AE",
+    "phone": "+92-300-9533248"
+  },
+  {
+    "customer_id": "CUST-0083",
+    "full_name": "Liam Ahmed",
+    "email": "liam.ahmed.83@example.com",
+    "signup_date": "2025-09-03",
+    "credit_limit": "11888.18",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-9123050"
+  },
+  {
+    "customer_id": "CUST-0084",
+    "full_name": "Ayesha O'Brien",
+    "email": "AYESHA.OBRIEN.84@shopmail.org",
+    "signup_date": "2024-08-26",
+    "credit_limit": "7094.41",
+    "status": "active",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0085",
+    "full_name": "Zainab García",
+    "email": "zainab.garcia.85@northstar.io",
+    "signup_date": "01/11/2024",
+    "credit_limit": "2555.75",
+    "status": "inactive",
+    "country": "us",
+    "phone": "+92-300-7263022"
+  },
+  {
+    "customer_id": "CUST-0086",
+    "full_name": "Omar Bennett",
+    "email": "omar.bennett.86@corp.net",
+    "signup_date": "2026-02-30",
+    "credit_limit": "24053.13",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-1016794"
+  },
+  {
+    "customer_id": "CUST-0087",
+    "full_name": "Maya Qureshi",
+    "email": "maya.qureshi.87@acme.co",
+    "signup_date": "08-Sep-2024",
+    "credit_limit": "24316.00",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-9089743"
+  },
+  {
+    "customer_id": "CUST-0088",
+    "full_name": "José Raza",
+    "email": "jose.raza.88@northstar.io",
+    "signup_date": "2025-09-22",
+    "credit_limit": "21139.75",
+    "status": "INACTIVE",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0089",
+    "full_name": "Lukas Khan",
+    "email": "lukas.khan.89@corp.net",
+    "signup_date": "22-12-2025",
+    "credit_limit": "2213.41",
+    "status": "active",
+    "country": "AE",
+    "phone": "+92-300-3063211"
+  },
+  {
+    "customer_id": "CUST-0090",
+    "full_name": "  Zainab Hassan ",
+    "email": "zainab.hassan.90@acme.co",
+    "signup_date": "13/11/2024",
+    "credit_limit": "5665.83",
+    "status": "suspended",
+    "country": "ca",
+    "phone": "+92-300-6748465"
+  },
+  {
+    "customer_id": "CUST-0091",
+    "full_name": "José Bennett",
+    "email": "JOSE.BENNETT.91@northstar.io",
+    "signup_date": "2024-06-11",
+    "credit_limit": "6525.24",
+    "status": "suspended",
+    "country": "GB",
+    "phone": "+92-300-4533682"
+  },
+  {
+    "customer_id": "CUST-0092",
+    "full_name": "Maya Raza",
+    "email": "maya.raza.92@example.com",
+    "signup_date": "04-Jul-2025",
+    "credit_limit": "3776.28",
+    "status": "active",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0093",
+    "full_name": "Hira Khan",
+    "email": "hira.khan.93@shopmail.org",
+    "signup_date": "27/05/2026",
+    "credit_limit": "14116.87",
+    "status": "vip",
+    "country": "AE",
+    "phone": "+92-300-2361450"
+  },
+  {
+    "customer_id": "CUST-0094",
+    "full_name": "Fatima Patel",
+    "email": "fatima.patel.94@northstar.io",
+    "signup_date": "05-May-2026",
+    "credit_limit": "3523.68",
+    "status": "vip",
+    "country": "DE",
+    "phone": "+92-300-7005668"
+  },
+  {
+    "customer_id": "CUST-0095",
+    "full_name": "Liam Malik",
+    "email": "liam.malik.95@example.com",
+    "signup_date": "2024-01-28",
+    "credit_limit": "11835.97",
+    "status": "inactive",
+    "country": "ae",
+    "phone": "+92-300-1157090"
+  },
+  {
+    "customer_id": "CUST-0096",
+    "full_name": "Usman Hassan",
+    "email": "usman.hassan.96@acme.co",
+    "signup_date": "16-May-2026",
+    "credit_limit": "23074.27",
+    "status": "SUSPENDED",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0097",
+    "full_name": "Fatima Qureshi",
+    "email": "fatima.qureshi.97@acme.co",
+    "signup_date": "2024/09/15",
+    "credit_limit": "18086.33",
+    "status": "inactive",
+    "country": "AE",
+    "phone": "+92-300-7090115"
+  },
+  {
+    "customer_id": "CUST-0098",
+    "full_name": "Bilal García",
+    "email": "BILAL.GARCIA.98@corp.net",
+    "signup_date": "2025-01-17",
+    "credit_limit": "674.82",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-5653119"
+  },
+  {
+    "customer_id": "CUST-0099",
+    "full_name": "  Hira Malik ",
+    "email": "hira.malik.99@shopmail.org",
+    "signup_date": "17-Nov-2024",
+    "credit_limit": "18600.96",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-3151617"
+  },
+  {
+    "customer_id": "CUST-0100",
+    "full_name": "Fatima Malik",
+    "email": "fatima.malik.100@corp.net",
+    "signup_date": "2025/09/13",
+    "credit_limit": "6085.15",
+    "status": "suspended",
+    "country": "us",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0101",
+    "full_name": "Ayesha Hassan",
+    "email": "ayesha.hassan.101@corp.net",
+    "signup_date": "11-07-2024",
+    "credit_limit": "6696.57",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-8165791"
+  },
+  {
+    "customer_id": "CUST-0102",
+    "full_name": "Bilal Qureshi",
+    "email": "bilal.qureshi.102@northstar.io",
+    "signup_date": "2025/07/10",
+    "credit_limit": "24880.11",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-9695551"
+  },
+  {
+    "customer_id": "CUST-0103",
+    "full_name": "Maya Al-Mansoor",
+    "email": "maya.al-mansoor.103@corp.net",
+    "signup_date": "2025/05/31",
+    "credit_limit": "1564.88",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-5662942"
+  },
+  {
+    "customer_id": "CUST-0104",
+    "full_name": "Noah Patel",
+    "email": "noah.patel.104@acme.co",
+    "signup_date": "2025-03-03",
+    "credit_limit": "10100.54",
+    "status": "SUSPENDED",
+    "country": "PK",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0105",
+    "full_name": "Ayesha Hassan",
+    "email": "AYESHA.HASSAN.105@northstar.io",
+    "signup_date": "2025-10-17",
+    "credit_limit": "22966.38",
+    "status": "inactive",
+    "country": "us",
+    "phone": "+92-300-6523472"
+  },
+  {
+    "customer_id": "CUST-0106",
+    "full_name": "Lukas Ahmed",
+    "email": "lukas.ahmed.106@example.com",
+    "signup_date": "2031-08-20",
+    "credit_limit": "12259.18",
+    "status": "active",
+    "country": "DE",
+    "phone": "+92-300-6608665"
+  },
+  {
+    "customer_id": "CUST-0107",
+    "full_name": "José Siddiqui",
+    "email": "jose.siddiqui.107@northstar.io",
+    "signup_date": "2026-02-15",
+    "credit_limit": "23990.67",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-9718700"
+  },
+  {
+    "customer_id": "CUST-0108",
+    "full_name": "  Usman Ahmed ",
+    "email": "usman.ahmed.108@corp.net",
+    "signup_date": "02-04-2024",
+    "credit_limit": "11243.97",
+    "status": "active",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0109",
+    "full_name": "Maya Raza",
+    "email": "maya.raza.109@example.com",
+    "signup_date": "2026-01-29",
+    "credit_limit": "22959.50",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-2090992"
+  },
+  {
+    "customer_id": "CUST-0110",
+    "full_name": "Zainab Khan",
+    "email": "zainab.khan.110@northstar.io",
+    "signup_date": "2024-03-06",
+    "credit_limit": "7886.04",
+    "status": "vip",
+    "country": "pk",
+    "phone": "+92-300-2708383"
+  },
+  {
+    "customer_id": "CUST-0111",
+    "full_name": "Bilal Patel",
+    "email": "bilal.patel.111@acme.co",
+    "signup_date": "2031-08-20",
+    "credit_limit": "9845.66",
+    "status": "active",
+    "country": "DE",
+    "phone": "+92-300-7897247"
+  },
+  {
+    "customer_id": "CUST-0112",
+    "full_name": "Usman Qureshi",
+    "email": "USMAN.QURESHI.112@corp.net",
+    "signup_date": "2024-09-30",
+    "credit_limit": "11608.58",
+    "status": "VIP",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0113",
+    "full_name": "Hamza Müller",
+    "email": "hamza.muller.113@example.com",
+    "signup_date": "08/08/2024",
+    "credit_limit": "13171.72",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-2722846"
+  },
+  {
+    "customer_id": "CUST-0114",
+    "full_name": "Ayesha Raza",
+    "email": "ayesha.raza.114@example.com",
+    "signup_date": "05-06-2024",
+    "credit_limit": "19840.70",
+    "status": "inactive",
+    "country": "DE",
+    "phone": "+92-300-3113620"
+  },
+  {
+    "customer_id": "CUST-0115",
+    "full_name": "José Müller",
+    "email": "jose.muller.115@northstar.io",
+    "signup_date": "31-Mar-2025",
+    "credit_limit": "15710.85",
+    "status": "inactive",
+    "country": "us",
+    "phone": "+92-300-3309764"
+  },
+  {
+    "customer_id": "CUST-0116",
+    "full_name": "Bilal Khan",
+    "email": "bilal.khan.116@acme.co",
+    "signup_date": "2031-08-20",
+    "credit_limit": "11178.28",
+    "status": "suspended",
+    "country": "GB",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0117",
+    "full_name": "  Zainab Malik ",
+    "email": "zainab.malik.117@acme.co",
+    "signup_date": "10-02-2025",
+    "credit_limit": "8901.06",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-9685239"
+  },
+  {
+    "customer_id": "CUST-0118",
+    "full_name": "Zainab Khan",
+    "email": "zainab.khan.118@corp.net",
+    "signup_date": "2025/10/05",
+    "credit_limit": "20961.79",
+    "status": "active",
+    "country": "AE",
+    "phone": "+92-300-6768277"
+  },
+  {
+    "customer_id": "CUST-0119",
+    "full_name": "Sana Siddiqui",
+    "email": "SANA.SIDDIQUI.119@shopmail.org",
+    "signup_date": "2024/08/19",
+    "credit_limit": "2175.89",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-8981342"
+  },
+  {
+    "customer_id": "CUST-0120",
+    "full_name": "Maya Raza",
+    "email": "maya.raza.120@acme.co",
+    "signup_date": "2024/06/26",
+    "credit_limit": "14671.06",
+    "status": "SUSPENDED",
+    "country": "de",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0121",
+    "full_name": "Lukas O'Brien",
+    "email": "lukas.obrien.121@shopmail.org",
+    "signup_date": "2025-07-04",
+    "credit_limit": "11630.40",
+    "status": "active",
+    "country": "AE",
+    "phone": "+92-300-4681019"
+  },
+  {
+    "customer_id": "CUST-0122",
+    "full_name": "Ayesha Sheikh",
+    "email": "ayesha.sheikh.122@shopmail.org",
+    "signup_date": "20/10/2025",
+    "credit_limit": "15786.04",
+    "status": "inactive",
+    "country": "AE",
+    "phone": "+92-300-6561900"
+  },
+  {
+    "customer_id": "CUST-0123",
+    "full_name": "Liam Siddiqui",
+    "email": "liam.siddiqui.123@shopmail.org",
+    "signup_date": "2025/04/22",
+    "credit_limit": "24752.01",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-2237003"
+  },
+  {
+    "customer_id": "CUST-0124",
+    "full_name": "Elena Khan",
+    "email": "elena.khan.124@example.com",
+    "signup_date": "2024-11-14",
+    "credit_limit": "7619.12",
+    "status": "inactive",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0125",
+    "full_name": "Elena Khan",
+    "email": "elena.khan.125@shopmail.org",
+    "signup_date": "2026-05-06",
+    "credit_limit": "7460.47",
+    "status": "inactive",
+    "country": "gb",
+    "phone": "+92-300-3924009"
+  },
+  {
+    "customer_id": "CUST-0126",
+    "full_name": "  Priya Qureshi ",
+    "email": "PRIYA.QURESHI.126@shopmail.org",
+    "signup_date": "2024-11-15",
+    "credit_limit": "5301.70",
+    "status": "inactive",
+    "country": "GB",
+    "phone": "+92-300-2697690"
+  },
+  {
+    "customer_id": "CUST-0127",
+    "full_name": "Ayesha Qureshi",
+    "email": "ayesha.qureshi.127@shopmail.org",
+    "signup_date": "12/07/2024",
+    "credit_limit": "16544.30",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-4527197"
+  },
+  {
+    "customer_id": "CUST-0128",
+    "full_name": "Lukas Al-Mansoor",
+    "email": "lukas.al-mansoor.128@acme.co",
+    "signup_date": "2025/10/03",
+    "credit_limit": "9622.58",
+    "status": "INACTIVE",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0129",
+    "full_name": "Noah Hassan",
+    "email": "noah.hassan.129@example.com",
+    "signup_date": "2026-03-31",
+    "credit_limit": "22126.72",
+    "status": "inactive",
+    "country": "US",
+    "phone": "+92-300-4215878"
+  },
+  {
+    "customer_id": "CUST-0130",
+    "full_name": "Liam Hassan",
+    "email": "liam.hassan.130@acme.co",
+    "signup_date": "18-05-2025",
+    "credit_limit": "11023.73",
+    "status": "inactive",
+    "country": "pk",
+    "phone": "+92-300-4172607"
+  },
+  {
+    "customer_id": "CUST-0131",
+    "full_name": "Lukas Bennett",
+    "email": "lukas.bennett.131@acme.co",
+    "signup_date": "2026-01-04",
+    "credit_limit": "1804.84",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-9527346"
+  },
+  {
+    "customer_id": "CUST-0132",
+    "full_name": "Hira Siddiqui",
+    "email": "hira.siddiqui.132@example.com",
+    "signup_date": "2024/05/22",
+    "credit_limit": "12031.35",
+    "status": "active",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0133",
+    "full_name": "Liam Bennett",
+    "email": "LIAM.BENNETT.133@corp.net",
+    "signup_date": "2024-08-14",
+    "credit_limit": "12715.40",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-6399296"
+  },
+  {
+    "customer_id": "CUST-0134",
+    "full_name": "Elena Patel",
+    "email": "elena.patel.134@northstar.io",
+    "signup_date": "24-Jun-2024",
+    "credit_limit": "23915.92",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-7726758"
+  },
+  {
+    "customer_id": "CUST-0135",
+    "full_name": "  Bilal Siddiqui ",
+    "email": "bilal.siddiqui.135@shopmail.org",
+    "signup_date": "24/10/2025",
+    "credit_limit": "21647.62",
+    "status": "vip",
+    "country": "us",
+    "phone": "+92-300-6133811"
+  },
+  {
+    "customer_id": "CUST-0136",
+    "full_name": "Noah O'Brien",
+    "email": "noah.obrien.136@shopmail.org",
+    "signup_date": "2024/10/28",
+    "credit_limit": "9665.63",
+    "status": "ACTIVE",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0137",
+    "full_name": "Fatima García",
+    "email": "fatima.garcia.137@corp.net",
+    "signup_date": "2025-03-07",
+    "credit_limit": "6139.35",
+    "status": "active",
+    "country": "AE",
+    "phone": "+92-300-9594331"
+  },
+  {
+    "customer_id": "CUST-0138",
+    "full_name": "Priya O'Brien",
+    "email": "priya.obrien.138@northstar.io",
+    "signup_date": "01/03/2025",
+    "credit_limit": "10519.34",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-5580506"
+  },
+  {
+    "customer_id": "CUST-0139",
+    "full_name": "Liam Khan",
+    "email": "liam.khan.139@northstar.io",
+    "signup_date": "2025-12-04",
+    "credit_limit": "7007.81",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-2382753"
+  },
+  {
+    "customer_id": "CUST-0140",
+    "full_name": "Lukas Qureshi",
+    "email": "LUKAS.QURESHI.140@corp.net",
+    "signup_date": "08-01-2025",
+    "credit_limit": "16269.53",
+    "status": "suspended",
+    "country": "us",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0141",
+    "full_name": "Hamza Ahmed",
+    "email": "hamza.ahmed.141@acme.co",
+    "signup_date": "2026-03-24",
+    "credit_limit": "13877.64",
+    "status": "archived_unknown",
+    "country": "US",
+    "phone": "+92-300-6523752"
+  },
+  {
+    "customer_id": "CUST-0142",
+    "full_name": "José García",
+    "email": "jose.garcia.142@acme.co",
+    "signup_date": "2024-05-03",
+    "credit_limit": "17788.24",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-5381125"
+  },
+  {
+    "customer_id": "CUST-0143",
+    "full_name": "Ayesha Bennett",
+    "email": "ayesha.bennett.143@acme.co",
+    "signup_date": "2025/08/03",
+    "credit_limit": "8992.49",
+    "status": "vip",
+    "country": "AE",
+    "phone": "+92-300-1199493"
+  },
+  {
+    "customer_id": "CUST-0144",
+    "full_name": "  Hira Sheikh ",
+    "email": "hira.sheikh.144@shopmail.org",
+    "signup_date": "2024/12/28",
+    "credit_limit": "10238.88",
+    "status": "INACTIVE",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0145",
+    "full_name": "Sana Al-Mansoor",
+    "email": "sana.al-mansoor.145@corp.net",
+    "signup_date": "09-10-2025",
+    "credit_limit": "19756.38",
+    "status": "vip",
+    "country": "ca",
+    "phone": "+92-300-8741026"
+  },
+  {
+    "customer_id": "CUST-0146",
+    "full_name": "Priya Bennett",
+    "email": "priya.bennett.146@acme.co",
+    "signup_date": "2026/03/10",
+    "credit_limit": "5102.24",
+    "status": "archived_unknown",
+    "country": "US",
+    "phone": "+92-300-8359842"
+  },
+  {
+    "customer_id": "CUST-0147",
+    "full_name": "Maya Qureshi",
+    "email": "MAYA.QURESHI.147@example.com",
+    "signup_date": "2024-11-11",
+    "credit_limit": "3904.28",
+    "status": "inactive",
+    "country": "GB",
+    "phone": "+92-300-1162422"
+  },
+  {
+    "customer_id": "CUST-0148",
+    "full_name": "Hira Bennett",
+    "email": "hira.bennett.148@acme.co",
+    "signup_date": "2024-07-31",
+    "credit_limit": "6024.52",
+    "status": "vip",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0149",
+    "full_name": "Liam Bennett",
+    "email": "liam.bennett.149@corp.net",
+    "signup_date": "2024-03-30",
+    "credit_limit": "8488.95",
+    "status": "active",
+    "country": "DE",
+    "phone": "+92-300-1540377"
+  },
+  {
+    "customer_id": "CUST-0150",
+    "full_name": "Zainab Malik",
+    "email": "zainab.malik.150@corp.net",
+    "signup_date": "02-Jul-2025",
+    "credit_limit": "20079.07",
+    "status": "vip",
+    "country": "ae",
+    "phone": "+92-300-4425984"
+  },
+  {
+    "customer_id": "CUST-0151",
+    "full_name": "Liam Ahmed",
+    "email": "liam.ahmed.151@northstar.io",
+    "signup_date": "2024-12-05",
+    "credit_limit": "12132.05",
+    "status": "archived_unknown",
+    "country": "DE",
+    "phone": "+92-300-8575505"
+  },
+  {
+    "customer_id": "CUST-0152",
+    "full_name": "Lukas Ahmed",
+    "email": "lukas.ahmed.152@example.com",
+    "signup_date": "12-Dec-2025",
+    "credit_limit": "14046.22",
+    "status": "ACTIVE",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0153",
+    "full_name": "  Hira Khan ",
+    "email": "hira.khan.153@shopmail.org",
+    "signup_date": "2025-11-26",
+    "credit_limit": "22827.96",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-4454299"
+  },
+  {
+    "customer_id": "CUST-0154",
+    "full_name": "Usman García",
+    "email": "USMAN.GARCIA.154@corp.net",
+    "signup_date": "2024-07-30",
+    "credit_limit": "11639.26",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-1185339"
+  },
+  {
+    "customer_id": "CUST-0155",
+    "full_name": "Omar Müller",
+    "email": "omar.muller.155@northstar.io",
+    "signup_date": "07/01/2024",
+    "credit_limit": "4347.37",
+    "status": "active",
+    "country": "us",
+    "phone": "+92-300-8019808"
+  },
+  {
+    "customer_id": "CUST-0156",
+    "full_name": "Hira Hassan",
+    "email": "hira.hassan.156@northstar.io",
+    "signup_date": "2026/03/27",
+    "credit_limit": "5558.75",
+    "status": "inactive",
+    "country": "GB",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0157",
+    "full_name": "Noah Qureshi",
+    "email": "noah.qureshi.157@northstar.io",
+    "signup_date": "2024-06-09",
+    "credit_limit": "15290.88",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-4405319"
+  },
+  {
+    "customer_id": "CUST-0158",
+    "full_name": "Maya García",
+    "email": "maya.garcia.158@example.com",
+    "signup_date": "2025-11-11",
+    "credit_limit": "11420.42",
+    "status": "vip",
+    "country": "DE",
+    "phone": "+92-300-5141290"
+  },
+  {
+    "customer_id": "CUST-0159",
+    "full_name": "Priya Raza",
+    "email": "priya.raza.159@northstar.io",
+    "signup_date": "19/01/2025",
+    "credit_limit": "14615.25",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-8655554"
+  },
+  {
+    "customer_id": "CUST-0160",
+    "full_name": "Elena Hassan",
+    "email": "elena.hassan.160@acme.co",
+    "signup_date": "25/01/2024",
+    "credit_limit": "15519.17",
+    "status": "INACTIVE",
+    "country": "ae",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0161",
+    "full_name": "Usman Malik",
+    "email": "USMAN.MALIK.161@northstar.io",
+    "signup_date": "11/09/2024",
+    "credit_limit": "9924.29",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-2602797"
+  },
+  {
+    "customer_id": "CUST-0162",
+    "full_name": "  Liam Hassan ",
+    "email": "liam.hassan.162@shopmail.org",
+    "signup_date": "2026/04/22",
+    "credit_limit": "4369.34",
+    "status": "suspended",
+    "country": "CA",
+    "phone": "+92-300-2119776"
+  },
+  {
+    "customer_id": "CUST-0163",
+    "full_name": "Sana Al-Mansoor",
+    "email": "sana.al-mansoor.163@corp.net",
+    "signup_date": "2025-04-10",
+    "credit_limit": "24885.25",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-9462341"
+  },
+  {
+    "customer_id": "CUST-0164",
+    "full_name": "Priya O'Brien",
+    "email": "priya.obrien.164@shopmail.org",
+    "signup_date": "2025-03-01",
+    "credit_limit": "5580.62",
+    "status": "active",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0165",
+    "full_name": "Ayesha Ahmed",
+    "email": "ayesha.ahmed.165@northstar.io",
+    "signup_date": "20/08/2024",
+    "credit_limit": "8919.61",
+    "status": "vip",
+    "country": "us",
+    "phone": "+92-300-7655090"
+  },
+  {
+    "customer_id": "CUST-0166",
+    "full_name": "Bilal Khan",
+    "email": "bilal.khan.166@example.com",
+    "signup_date": "22-Sep-2025",
+    "credit_limit": "22969.86",
+    "status": "suspended",
+    "country": "CA",
+    "phone": "+92-300-8788747"
+  },
+  {
+    "customer_id": "CUST-0167",
+    "full_name": "Hira Al-Mansoor",
+    "email": "hira.al-mansoor.167@example.com",
+    "signup_date": "28-03-2026",
+    "credit_limit": "16597.05",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-8898507"
+  },
+  {
+    "customer_id": "CUST-0168",
+    "full_name": "José Qureshi",
+    "email": "JOSE.QURESHI.168@shopmail.org",
+    "signup_date": "2025/12/22",
+    "credit_limit": "942.62",
+    "status": "ACTIVE",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0169",
+    "full_name": "Lukas Ahmed",
+    "email": "lukas.ahmed.169@northstar.io",
+    "signup_date": "2024-12-05",
+    "credit_limit": "2400.84",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-5584412"
+  },
+  {
+    "customer_id": "CUST-0170",
+    "full_name": "Zainab Al-Mansoor",
+    "email": "zainab.al-mansoor.170@shopmail.org",
+    "signup_date": "2025-06-04",
+    "credit_limit": "18003.10",
+    "status": "inactive",
+    "country": "ae",
+    "phone": "+92-300-1801213"
+  },
+  {
+    "customer_id": "CUST-0171",
+    "full_name": "  Hamza O'Brien ",
+    "email": "hamza.obrien.171@acme.co",
+    "signup_date": "29/06/2024",
+    "credit_limit": "1784.17",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-7331646"
+  },
+  {
+    "customer_id": "CUST-0172",
+    "full_name": "Sana Siddiqui",
+    "email": "sana.siddiqui.172@shopmail.org",
+    "signup_date": "2025-05-18",
+    "credit_limit": "2738.97",
+    "status": "vip",
+    "country": "PK",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0173",
+    "full_name": "Ayesha Müller",
+    "email": "ayesha.muller.173@shopmail.org",
+    "signup_date": "16-Feb-2024",
+    "credit_limit": "16889.26",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-3816607"
+  },
+  {
+    "customer_id": "CUST-0174",
+    "full_name": "Omar Khan",
+    "email": "omar.khan.174@corp.net",
+    "signup_date": "2025-04-06",
+    "credit_limit": "20482.80",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-4180079"
+  },
+  {
+    "customer_id": "CUST-0175",
+    "full_name": "Sana Patel",
+    "email": "SANA.PATEL.175@northstar.io",
+    "signup_date": "2025-04-27",
+    "credit_limit": "6194.00",
+    "status": "active",
+    "country": "gb",
+    "phone": "+92-300-6425211"
+  },
+  {
+    "customer_id": "CUST-0001",
+    "full_name": "Omar Khan",
+    "email": "omar.khan.176@acme.co",
+    "signup_date": "2025-04-20",
+    "credit_limit": "10035.07",
+    "status": "VIP",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0177",
+    "full_name": "Fatima Sheikh",
+    "email": "fatima.sheikh.177@acme.co",
+    "signup_date": "22-Feb-2024",
+    "credit_limit": "15785.78",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-4666842"
+  },
+  {
+    "customer_id": "CUST-0178",
+    "full_name": "Noah García",
+    "email": "noah.garcia.178@corp.net",
+    "signup_date": "11/04/2024",
+    "credit_limit": "24586.01",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-9995633"
+  },
+  {
+    "customer_id": "CUST-0179",
+    "full_name": "Omar García",
+    "email": "omar.garcia.179@corp.net",
+    "signup_date": "2026-02-28",
+    "credit_limit": "24544.69",
+    "status": "vip",
+    "country": "CA",
+    "phone": "+92-300-3230219"
+  },
+  {
+    "customer_id": "CUST-0180",
+    "full_name": "  Priya Malik ",
+    "email": "priya.malik.180@acme.co",
+    "signup_date": "2024/08/24",
+    "credit_limit": "16826.08",
+    "status": "active",
+    "country": "gb",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0002",
+    "full_name": "Ayesha Raza",
+    "email": "ayesha.raza.181@northstar.io",
+    "signup_date": "14/10/2024",
+    "credit_limit": "13020.14",
+    "status": "inactive",
+    "country": "DE",
+    "phone": "+92-300-1222997"
+  },
+  {
+    "customer_id": "CUST-0182",
+    "full_name": "Usman Khan",
+    "email": "USMAN.KHAN.182@example.com",
+    "signup_date": "2024-09-12",
+    "credit_limit": "6291.71",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-2331937"
+  },
+  {
+    "customer_id": "CUST-0183",
+    "full_name": "Bilal Malik",
+    "email": "bilal.malik.183@northstar.io",
+    "signup_date": "2025-05-18",
+    "credit_limit": "5449.29",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-1635969"
+  },
+  {
+    "customer_id": "CUST-0184",
+    "full_name": "Usman Hassan",
+    "email": "usman.hassan.184@northstar.io",
+    "signup_date": "01-Oct-2024",
+    "credit_limit": "21994.63",
+    "status": "INACTIVE",
+    "country": "GB",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0185",
+    "full_name": "Priya Sheikh",
+    "email": "priya.sheikh.185@example.com",
+    "signup_date": "22-03-2024",
+    "credit_limit": "19898.60",
+    "status": "vip",
+    "country": "ca",
+    "phone": "+92-300-5839473"
+  },
+  {
+    "customer_id": "CUST-0186",
+    "full_name": "Ayesha Siddiqui",
+    "email": "ayesha.siddiqui.186@acme.co",
+    "signup_date": "2024-01-20",
+    "credit_limit": "6435.10",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-5166421"
+  },
+  {
+    "customer_id": "CUST-0187",
+    "full_name": "Usman Raza",
+    "email": "usman.raza.187@corp.net",
+    "signup_date": "2025-05-11",
+    "credit_limit": "4996.86",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-9248388"
+  },
+  {
+    "customer_id": "CUST-0188",
+    "full_name": "Fatima Siddiqui",
+    "email": "fatima.siddiqui.188@shopmail.org",
+    "signup_date": "2026-04-13",
+    "credit_limit": "3576.24",
+    "status": "inactive",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0189",
+    "full_name": "  Sana Siddiqui ",
+    "email": "SANA.SIDDIQUI.189@example.com",
+    "signup_date": "02/01/2025",
+    "credit_limit": "18262.23",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-4314108"
+  },
+  {
+    "customer_id": "CUST-0190",
+    "full_name": "Usman O'Brien",
+    "email": "usman.obrien.190@corp.net",
+    "signup_date": "2025-12-07",
+    "credit_limit": "7925.97",
+    "status": "vip",
+    "country": "ca",
+    "phone": "+92-300-4378948"
+  },
+  {
+    "customer_id": "CUST-0191",
+    "full_name": "José Qureshi",
+    "email": "jose.qureshi.191@northstar.io",
+    "signup_date": "2024-03-27",
+    "credit_limit": "23799.82",
+    "status": "suspended",
+    "country": "AE",
+    "phone": "+92-300-7337047"
+  },
+  {
+    "customer_id": "CUST-0192",
+    "full_name": "Omar Al-Mansoor",
+    "email": "omar.al-mansoor.192@northstar.io",
+    "signup_date": "11-03-2025",
+    "credit_limit": "15430.16",
+    "status": "VIP",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0193",
+    "full_name": "Hira Khan",
+    "email": "hira.khan.193@northstar.io",
+    "signup_date": "16/04/2024",
+    "credit_limit": "21424.03",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-3563536"
+  },
+  {
+    "customer_id": "CUST-0194",
+    "full_name": "Omar García",
+    "email": "omar.garcia.194@northstar.io",
+    "signup_date": "2025-05-12",
+    "credit_limit": "11613.28",
+    "status": "vip",
+    "country": "DE",
+    "phone": "+92-300-9067229"
+  },
+  {
+    "customer_id": "CUST-0195",
+    "full_name": "Fatima Müller",
+    "email": "fatima.muller.195@northstar.io",
+    "signup_date": "2026-01-17",
+    "credit_limit": "4290.75",
+    "status": "inactive",
+    "country": "pk",
+    "phone": "+92-300-1215323"
+  },
+  {
+    "customer_id": "CUST-0196",
+    "full_name": "Elena Al-Mansoor",
+    "email": "ELENA.AL-MANSOOR.196@northstar.io",
+    "signup_date": "17/04/2025",
+    "credit_limit": "24277.07",
+    "status": "suspended",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0197",
+    "full_name": "Hira García",
+    "email": "hira.garcia.197@corp.net",
+    "signup_date": "2024-08-18",
+    "credit_limit": "10515.30",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-7456309"
+  },
+  {
+    "customer_id": "CUST-0198",
+    "full_name": "  Omar Siddiqui ",
+    "email": "omar.siddiqui.198@northstar.io",
+    "signup_date": "2024-04-15",
+    "credit_limit": "19396.12",
+    "status": "suspended",
+    "country": "DE",
+    "phone": "+92-300-9197714"
+  },
+  {
+    "customer_id": "CUST-0199",
+    "full_name": "Elena Hassan",
+    "email": "elena.hassan.199@northstar.io",
+    "signup_date": "07/04/2026",
+    "credit_limit": "18523.77",
+    "status": "inactive",
+    "country": "AE",
+    "phone": "+92-300-1578940"
+  },
+  {
+    "customer_id": "CUST-0200",
+    "full_name": "Elena Sheikh",
+    "email": "elena.sheikh.200@example.com",
+    "signup_date": "12-Jun-2024",
+    "credit_limit": "16809.05",
+    "status": "INACTIVE",
+    "country": "gb",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0201",
+    "full_name": "Maya Sheikh",
+    "email": "maya.sheikh.201@acme.co",
+    "signup_date": "2026-01-06",
+    "credit_limit": "15252.66",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "123"
+  },
+  {
+    "customer_id": "CUST-0202",
+    "full_name": "Fatima Sheikh",
+    "email": "fatima.sheikh.202@northstar.io",
+    "signup_date": "07/06/2024",
+    "credit_limit": "17798.71",
+    "status": "active",
+    "country": "DE",
+    "phone": "+92-300-4167928"
+  },
+  {
+    "customer_id": "CUST-0203",
+    "full_name": "Noah Malik",
+    "email": "NOAH.MALIK.203@northstar.io",
+    "signup_date": "2024-02-07",
+    "credit_limit": "17450.00",
+    "status": "vip",
+    "country": "DE",
+    "phone": "+92-300-6167027"
+  },
+  {
+    "customer_id": "CUST-0204",
+    "full_name": "Noah Bennett",
+    "email": "noah.bennett.204@example.com",
+    "signup_date": "2024-05-21",
+    "credit_limit": "16086.42",
+    "status": "suspended",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0205",
+    "full_name": "José Hassan",
+    "email": "jose.hassan.205@northstar.io",
+    "signup_date": "03-Nov-2025",
+    "credit_limit": "8048.46",
+    "status": "inactive",
+    "country": "ae",
+    "phone": "+92-300-1026484"
+  },
+  {
+    "customer_id": "CUST-0206",
+    "full_name": "Hamza Ahmed",
+    "email": "hamza.ahmed.206@northstar.io",
+    "signup_date": "04-04-2024",
+    "credit_limit": "10712.64",
+    "status": "suspended",
+    "country": "CA",
+    "phone": "123"
+  },
+  {
+    "customer_id": "CUST-0207",
+    "full_name": "  Omar Malik ",
+    "email": "omar.malik.207@shopmail.org",
+    "signup_date": "18-May-2025",
+    "credit_limit": "3791.14",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-9432459"
+  },
+  {
+    "customer_id": "CUST-0208",
+    "full_name": "Hamza Al-Mansoor",
+    "email": "hamza.al-mansoor.208@shopmail.org",
+    "signup_date": "2024-11-02",
+    "credit_limit": "5423.05",
+    "status": "INACTIVE",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0209",
+    "full_name": "José Qureshi",
+    "email": "jose.qureshi.209@northstar.io",
+    "signup_date": "13-Apr-2025",
+    "credit_limit": "22867.80",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-3787134"
+  },
+  {
+    "customer_id": "CUST-0210",
+    "full_name": "Fatima García",
+    "email": "FATIMA.GARCIA.210@northstar.io",
+    "signup_date": "2026-03-10",
+    "credit_limit": "7280.67",
+    "status": "suspended",
+    "country": "pk",
+    "phone": "+92-300-4938956"
+  },
+  {
+    "customer_id": "CUST-0211",
+    "full_name": "Hira Al-Mansoor",
+    "email": "hira.al-mansoor.211@example.com",
+    "signup_date": "2024-07-17",
+    "credit_limit": "1995.88",
+    "status": "active",
+    "country": "CA",
+    "phone": "+92-300-1702283"
+  },
+  {
+    "customer_id": "CUST-0212",
+    "full_name": "Hamza Siddiqui",
+    "email": "hamza.siddiqui.212@example.com",
+    "signup_date": "18/12/2024",
+    "credit_limit": "15273.13",
+    "status": "suspended",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0213",
+    "full_name": "Hira Bennett",
+    "email": "hira.bennett.213@corp.net",
+    "signup_date": "25/06/2025",
+    "credit_limit": "8745.48",
+    "status": "suspended",
+    "country": "GB",
+    "phone": "+92-300-5019771"
+  },
+  {
+    "customer_id": "CUST-0214",
+    "full_name": "Elena Sheikh",
+    "email": "elena.sheikh.214@northstar.io",
+    "signup_date": "23-04-2025",
+    "credit_limit": "1902.42",
+    "status": "suspended",
+    "country": "GB",
+    "phone": "+92-300-2680697"
+  },
+  {
+    "customer_id": "CUST-0215",
+    "full_name": "Ayesha Al-Mansoor",
+    "email": "ayesha.al-mansoor.215@northstar.io",
+    "signup_date": "20-Jun-2024",
+    "credit_limit": "20967.82",
+    "status": "inactive",
+    "country": "pk",
+    "phone": "+92-300-3061828"
+  },
+  {
+    "customer_id": "CUST-0216",
+    "full_name": "  José Hassan ",
+    "email": "jose.hassan.216@shopmail.org",
+    "signup_date": "2024-04-27",
+    "credit_limit": "11571.99",
+    "status": "VIP",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0217",
+    "full_name": "Noah Sheikh",
+    "email": "NOAH.SHEIKH.217@example.com",
+    "signup_date": "25-Nov-2025",
+    "credit_limit": "23959.90",
+    "status": "suspended",
+    "country": "PK",
+    "phone": "+92-300-7043247"
+  },
+  {
+    "customer_id": "CUST-0218",
+    "full_name": "Bilal Bennett",
+    "email": "bilal.bennett.218@acme.co",
+    "signup_date": "13-May-2024",
+    "credit_limit": "11385.50",
+    "status": "vip",
+    "country": "AE",
+    "phone": "+92-300-2365149"
+  },
+  {
+    "customer_id": "CUST-0219",
+    "full_name": "Elena O'Brien",
+    "email": "elena.obrien.219@example.com",
+    "signup_date": "03-Feb-2025",
+    "credit_limit": "9929.03",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-3401850"
+  },
+  {
+    "customer_id": "CUST-0220",
+    "full_name": "Bilal Malik",
+    "email": "bilal.malik.220@example.com",
+    "signup_date": "2025-01-12",
+    "credit_limit": "20892.68",
+    "status": "vip",
+    "country": "us",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0221",
+    "full_name": "Maya Ahmed",
+    "email": "maya.ahmed.221@corp.net",
+    "signup_date": "2025-01-28",
+    "credit_limit": "6462.22",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-2500416"
+  },
+  {
+    "customer_id": "CUST-0222",
+    "full_name": "Hamza O'Brien",
+    "email": "hamza.obrien.222@example.com",
+    "signup_date": "2024-06-03",
+    "credit_limit": "23260.59",
+    "status": "suspended",
+    "country": "AE",
+    "phone": "+92-300-5703624"
+  },
+  {
+    "customer_id": "CUST-0223",
+    "full_name": "Usman Hassan",
+    "email": "usman.hassan.223@northstar.io",
+    "signup_date": "15-Sep-2025",
+    "credit_limit": "3515.90",
+    "status": "inactive",
+    "country": "DE",
+    "phone": "+92-300-9253698"
+  },
+  {
+    "customer_id": "CUST-0224",
+    "full_name": "Fatima Bennett",
+    "email": "FATIMA.BENNETT.224@acme.co",
+    "signup_date": "2024/06/27",
+    "credit_limit": "5983.25",
+    "status": "ACTIVE",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0225",
+    "full_name": "  Priya O'Brien ",
+    "email": "priya.obrien.225@northstar.io",
+    "signup_date": "01-Jun-2024",
+    "credit_limit": "16231.50",
+    "status": "vip",
+    "country": "us",
+    "phone": "+92-300-4750560"
+  },
+  {
+    "customer_id": "CUST-0226",
+    "full_name": "",
+    "email": "jose.ahmed.226@example.com",
+    "signup_date": "2025-08-12",
+    "credit_limit": "2683.92",
+    "status": "inactive",
+    "country": "CA",
+    "phone": "+92-300-2947939"
+  },
+  {
+    "customer_id": "CUST-0227",
+    "full_name": "Elena Malik",
+    "email": "elena.malik.227@acme.co",
+    "signup_date": "14/01/2024",
+    "credit_limit": "14634.46",
+    "status": "active",
+    "country": "GB",
+    "phone": "+92-300-2038256"
+  },
+  {
+    "customer_id": "CUST-0228",
+    "full_name": "Sana Qureshi",
+    "email": "sana.qureshi.228@northstar.io",
+    "signup_date": "2025-05-04",
+    "credit_limit": "19396.38",
+    "status": "inactive",
+    "country": "DE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0229",
+    "full_name": "Usman Ahmed",
+    "email": "usman.ahmed.229@example.com",
+    "signup_date": "27-04-2025",
+    "credit_limit": "21382.87",
+    "status": "suspended",
+    "country": "US",
+    "phone": "+92-300-5979872"
+  },
+  {
+    "customer_id": "CUST-0230",
+    "full_name": "Usman Al-Mansoor",
+    "email": "usman.al-mansoor.230@northstar.io",
+    "signup_date": "2024-07-09",
+    "credit_limit": "15235.90",
+    "status": "inactive",
+    "country": "ca",
+    "phone": "+92-300-1576194"
+  },
+  {
+    "customer_id": "CUST-0231",
+    "full_name": "Priya García",
+    "email": "PRIYA.GARCIA.231@example.com",
+    "signup_date": "2025-01-07",
+    "credit_limit": "24922.79",
+    "status": "vip",
+    "country": "CA",
+    "phone": "+92-300-4618930"
+  },
+  {
+    "customer_id": "CUST-0232",
+    "full_name": "Hira García",
+    "email": "hira.garcia.232@northstar.io",
+    "signup_date": "2024-06-14",
+    "credit_limit": "24538.00",
+    "status": "SUSPENDED",
+    "country": "US",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0233",
+    "full_name": "Sana Qureshi",
+    "email": "sana.qureshi.233@shopmail.org",
+    "signup_date": "16-May-2024",
+    "credit_limit": "18525.28",
+    "status": "inactive",
+    "country": "AE",
+    "phone": "+92-300-7573445"
+  },
+  {
+    "customer_id": "CUST-0234",
+    "full_name": "  Lukas Qureshi ",
+    "email": "lukas.qureshi.234@shopmail.org",
+    "signup_date": "2024-07-30",
+    "credit_limit": "13924.60",
+    "status": "suspended",
+    "country": "AE",
+    "phone": "+92-300-8942696"
+  },
+  {
+    "customer_id": "CUST-0235",
+    "full_name": "Elena Bennett",
+    "email": "elena.bennett.235@northstar.io",
+    "signup_date": "2025-05-01",
+    "credit_limit": "13432.19",
+    "status": "suspended",
+    "country": "gb",
+    "phone": "+92-300-4273103"
+  },
+  {
+    "customer_id": "CUST-0236",
+    "full_name": "Liam Ahmed",
+    "email": "liam.ahmed.236@acme.co",
+    "signup_date": "2026/01/22",
+    "credit_limit": "19886.30",
+    "status": "active",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0237",
+    "full_name": "Lukas Al-Mansoor",
+    "email": "lukas.al-mansoor.237@shopmail.org",
+    "signup_date": "04-08-2024",
+    "credit_limit": "3870.24",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-3429724"
+  },
+  {
+    "customer_id": "CUST-0238",
+    "full_name": "Sana Siddiqui",
+    "email": "SANA.SIDDIQUI.238@shopmail.org",
+    "signup_date": "04-Mar-2024",
+    "credit_limit": "16455.33",
+    "status": "suspended",
+    "country": "CA",
+    "phone": "+92-300-2710400"
+  },
+  {
+    "customer_id": "CUST-0239",
+    "full_name": "Zainab O'Brien",
+    "email": "zainab.obrien.239@shopmail.org",
+    "signup_date": "2025-03-25",
+    "credit_limit": "2853.17",
+    "status": "vip",
+    "country": "US",
+    "phone": "+92-300-1880336"
+  },
+  {
+    "customer_id": "CUST-0240",
+    "full_name": "Hamza Patel",
+    "email": "hamza.patel.240@acme.co",
+    "signup_date": "09-08-2024",
+    "credit_limit": "11128.63",
+    "status": "INACTIVE",
+    "country": "ca",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0241",
+    "full_name": "Liam Siddiqui",
+    "email": "bad@@x.com",
+    "signup_date": "2026-05-02",
+    "credit_limit": "-50",
+    "status": "ghost",
+    "country": "CA",
+    "phone": "+92-300-3893851"
+  },
+  {
+    "customer_id": "CUST-0242",
+    "full_name": "Liam Bennett",
+    "email": "liam.bennett.242@example.com",
+    "signup_date": "2024/06/27",
+    "credit_limit": "11860.01",
+    "status": "vip",
+    "country": "GB",
+    "phone": "+92-300-8467845"
+  },
+  {
+    "customer_id": "CUST-0243",
+    "full_name": "  Elena Khan ",
+    "email": "elena.khan.243@example.com",
+    "signup_date": "2026-02-03",
+    "credit_limit": "3490.26",
+    "status": "inactive",
+    "country": "PK",
+    "phone": "+92-300-9044647"
+  },
+  {
+    "customer_id": "CUST-0244",
+    "full_name": "José Hassan",
+    "email": "jose.hassan.244@example.com",
+    "signup_date": "2024/05/03",
+    "credit_limit": "15025.54",
+    "status": "vip",
+    "country": "AE",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0245",
+    "full_name": "Noah García",
+    "email": "NOAH.GARCIA.245@shopmail.org",
+    "signup_date": "2024-10-28",
+    "credit_limit": "8468.11",
+    "status": "inactive",
+    "country": "ae",
+    "phone": "+92-300-1331289"
+  },
+  {
+    "customer_id": "CUST-0246",
+    "full_name": "Liam Patel",
+    "email": "liam.patel.246@corp.net",
+    "signup_date": "2024/02/19",
+    "credit_limit": "20398.81",
+    "status": "vip",
+    "country": "PK",
+    "phone": "+92-300-9705716"
+  },
+  {
+    "customer_id": "CUST-0247",
+    "full_name": "Hamza Bennett",
+    "email": "hamza.bennett.247@shopmail.org",
+    "signup_date": "25-Apr-2024",
+    "credit_limit": "22491.26",
+    "status": "inactive",
+    "country": "DE",
+    "phone": "+92-300-4018851"
+  },
+  {
+    "customer_id": "CUST-0248",
+    "full_name": "Ayesha Patel",
+    "email": "ayesha.patel.248@acme.co",
+    "signup_date": "2025-03-05",
+    "credit_limit": "1459.01",
+    "status": "INACTIVE",
+    "country": "CA",
+    "phone": ""
+  },
+  {
+    "customer_id": "CUST-0249",
+    "full_name": "Omar Ahmed",
+    "email": "omar.ahmed.249@acme.co",
+    "signup_date": "2024/11/07",
+    "credit_limit": "18950.18",
+    "status": "active",
+    "country": "PK",
+    "phone": "+92-300-9491759"
+  },
+  {
+    "customer_id": "CUST-0250",
+    "full_name": "Lukas Müller",
+    "email": "lukas.muller.250@shopmail.org",
+    "signup_date": "25/11/2024",
+    "credit_limit": "24439.03",
+    "status": "active",
+    "country": "us",
+    "phone": "+92-300-6043230"
+  }
+]

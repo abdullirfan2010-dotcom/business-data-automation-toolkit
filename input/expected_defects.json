@@ -1,0 +1,764 @@
+{
+  "seed": 42,
+  "orders": {
+    "file": "orders.csv",
+    "total_rows": 1000,
+    "expected_failed_rows": 80,
+    "expected_passed_rows": 920,
+    "defects": [
+      {
+        "row_number": 12,
+        "order_id": "ORD-00011",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 19,
+        "order_id": "ORD-00018",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 26,
+        "order_id": "<row:26>",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 33,
+        "order_id": "ORD-00032",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 40,
+        "order_id": "ORD-00039",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 47,
+        "order_id": "<row:47>",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 54,
+        "order_id": "ORD-00053",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 61,
+        "order_id": "ORD-00060",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 68,
+        "order_id": "<row:68>",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 75,
+        "order_id": "ORD-00074",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 122,
+        "order_id": "ORD-00121",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 127,
+        "order_id": "ORD-00126",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 132,
+        "order_id": "ORD-00131",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 137,
+        "order_id": "ORD-00136",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 142,
+        "order_id": "ORD-00141",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 147,
+        "order_id": "ORD-00146",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 152,
+        "order_id": "ORD-00151",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 157,
+        "order_id": "ORD-00156",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 162,
+        "order_id": "ORD-00161",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 167,
+        "order_id": "ORD-00166",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 212,
+        "order_id": "ORD-00211",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 218,
+        "order_id": "ORD-00217",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 224,
+        "order_id": "ORD-00223",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 230,
+        "order_id": "ORD-00229",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 236,
+        "order_id": "ORD-00235",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 242,
+        "order_id": "ORD-00241",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 248,
+        "order_id": "ORD-00247",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 254,
+        "order_id": "ORD-00253",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 260,
+        "order_id": "ORD-00259",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 266,
+        "order_id": "ORD-00265",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 312,
+        "order_id": "ORD-00311",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 317,
+        "order_id": "ORD-00316",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 322,
+        "order_id": "ORD-00321",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 327,
+        "order_id": "ORD-00326",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 332,
+        "order_id": "ORD-00331",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 337,
+        "order_id": "ORD-00336",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 342,
+        "order_id": "ORD-00341",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 347,
+        "order_id": "ORD-00346",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 402,
+        "order_id": "ORD-00401",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 408,
+        "order_id": "ORD-00407",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 414,
+        "order_id": "ORD-00413",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 420,
+        "order_id": "ORD-00419",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 426,
+        "order_id": "ORD-00425",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 432,
+        "order_id": "ORD-00431",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 438,
+        "order_id": "ORD-00437",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 444,
+        "order_id": "ORD-00443",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 450,
+        "order_id": "ORD-00449",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 456,
+        "order_id": "ORD-00455",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 512,
+        "order_id": "ORD-00511",
+        "expected_codes": [
+          "INVALID_RANGE"
+        ]
+      },
+      {
+        "row_number": 519,
+        "order_id": "ORD-00518",
+        "expected_codes": [
+          "INVALID_TYPE"
+        ]
+      },
+      {
+        "row_number": 526,
+        "order_id": "ORD-00525",
+        "expected_codes": [
+          "INVALID_TYPE"
+        ]
+      },
+      {
+        "row_number": 533,
+        "order_id": "ORD-00532",
+        "expected_codes": [
+          "INVALID_TYPE"
+        ]
+      },
+      {
+        "row_number": 540,
+        "order_id": "ORD-00539",
+        "expected_codes": [
+          "INVALID_RANGE"
+        ]
+      },
+      {
+        "row_number": 547,
+        "order_id": "ORD-00546",
+        "expected_codes": [
+          "INVALID_TYPE"
+        ]
+      },
+      {
+        "row_number": 554,
+        "order_id": "ORD-00553",
+        "expected_codes": [
+          "INVALID_TYPE"
+        ]
+      },
+      {
+        "row_number": 561,
+        "order_id": "ORD-00560",
+        "expected_codes": [
+          "INVALID_TYPE"
+        ]
+      },
+      {
+        "row_number": 612,
+        "order_id": "ORD-00611",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 618,
+        "order_id": "ORD-00617",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 624,
+        "order_id": "ORD-00623",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 630,
+        "order_id": "ORD-00629",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 636,
+        "order_id": "ORD-00635",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 642,
+        "order_id": "ORD-00641",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 648,
+        "order_id": "ORD-00647",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 654,
+        "order_id": "ORD-00653",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 712,
+        "order_id": "ORD-00001",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 717,
+        "order_id": "ORD-00002",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 722,
+        "order_id": "ORD-00003",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 727,
+        "order_id": "ORD-00004",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 732,
+        "order_id": "ORD-00005",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 737,
+        "order_id": "ORD-00006",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 812,
+        "order_id": "ORD-00811",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 818,
+        "order_id": "ORD-00817",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 824,
+        "order_id": "ORD-00823",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 830,
+        "order_id": "ORD-00829",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 836,
+        "order_id": "ORD-00835",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 842,
+        "order_id": "ORD-00841",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 922,
+        "order_id": "ORD-00921",
+        "expected_codes": [
+          "INVALID_EMAIL",
+          "INVALID_ENUM",
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 942,
+        "order_id": "ORD-00941",
+        "expected_codes": [
+          "INVALID_DATE",
+          "INVALID_ENUM",
+          "INVALID_RANGE"
+        ]
+      },
+      {
+        "row_number": 962,
+        "order_id": "ORD-00961",
+        "expected_codes": [
+          "FUTURE_DATE",
+          "INVALID_EMAIL",
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 982,
+        "order_id": "ORD-00001",
+        "expected_codes": [
+          "DUPLICATE_ID",
+          "INVALID_EMAIL",
+          "INVALID_ENUM"
+        ]
+      }
+    ]
+  },
+  "customers": {
+    "file": "customers.json",
+    "total_rows": 250,
+    "expected_failed_rows": 25,
+    "expected_passed_rows": 225,
+    "defects": [
+      {
+        "row_number": 6,
+        "customer_id": "CUST-0006",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 10,
+        "customer_id": "CUST-0010",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 14,
+        "customer_id": "CUST-0014",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 18,
+        "customer_id": "CUST-0018",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 22,
+        "customer_id": "CUST-0022",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 36,
+        "customer_id": "CUST-0036",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 41,
+        "customer_id": "CUST-0041",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 46,
+        "customer_id": "CUST-0046",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 51,
+        "customer_id": "CUST-0051",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 71,
+        "customer_id": "CUST-0071",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 76,
+        "customer_id": "CUST-0076",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 81,
+        "customer_id": "CUST-0081",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 86,
+        "customer_id": "CUST-0086",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 106,
+        "customer_id": "CUST-0106",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 111,
+        "customer_id": "CUST-0111",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 116,
+        "customer_id": "CUST-0116",
+        "expected_codes": [
+          "FUTURE_DATE"
+        ]
+      },
+      {
+        "row_number": 141,
+        "customer_id": "CUST-0141",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 146,
+        "customer_id": "CUST-0146",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 151,
+        "customer_id": "CUST-0151",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 176,
+        "customer_id": "CUST-0001",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 181,
+        "customer_id": "CUST-0002",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 201,
+        "customer_id": "CUST-0201",
+        "expected_codes": [
+          "INVALID_PHONE"
+        ]
+      },
+      {
+        "row_number": 206,
+        "customer_id": "CUST-0206",
+        "expected_codes": [
+          "INVALID_PHONE"
+        ]
+      },
+      {
+        "row_number": 226,
+        "customer_id": "CUST-0226",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      },
+      {
+        "row_number": 241,
+        "customer_id": "CUST-0241",
+        "expected_codes": [
+          "INVALID_EMAIL",
+          "INVALID_ENUM",
+          "NEGATIVE_AMOUNT"
+        ]
+      }
+    ]
+  }
+}
