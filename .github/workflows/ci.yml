@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Run pytest with coverage
+        run: pytest --cov=datakit --cov-report=term-missing
+
+      - name: Smoke-test CLI on sample orders dataset
+        run: |
+          python -m datakit input/orders.csv --out output/ci_smoke --html-report --md-summary
+          test -f output/ci_smoke/clean.csv
+          test -f output/ci_smoke/exceptions.csv
+          test -f output/ci_smoke/summary.json
+          test -f output/ci_smoke/summary.md
+          test -f output/ci_smoke/report.html
