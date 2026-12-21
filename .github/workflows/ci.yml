@@ -29,11 +29,18 @@ jobs:
       - name: Run pytest with coverage
         run: pytest --cov=datakit --cov-report=term-missing
 
-      - name: Smoke-test CLI on sample orders dataset
+      - name: Smoke-test CLI across orders, customers, and invoices schemas
         run: |
-          python -m datakit input/orders.csv --out output/ci_smoke --html-report --md-summary
+          python -m datakit input/orders.csv --out output/ci_smoke --format both --html-report --md-summary --skip-if-unchanged
+          python -m datakit input/customers.json --out output/ci_smoke --prefix customers --format both --html-report
+          python -m datakit input/invoices.csv --out output/ci_smoke --prefix invoices --chunk-size 100 --format both
+          test -f output/ci_smoke/run_manifest.json
           test -f output/ci_smoke/clean.csv
           test -f output/ci_smoke/exceptions.csv
           test -f output/ci_smoke/summary.json
           test -f output/ci_smoke/summary.md
           test -f output/ci_smoke/report.html
+          test -f output/ci_smoke/clean_customers.json
+          test -f output/ci_smoke/customers_errors.json
+          test -f output/ci_smoke/clean_invoices.csv
+          test -f output/ci_smoke/invoices_errors.json

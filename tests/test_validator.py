@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import date
+from pathlib import Path
 
 import pandas as pd
 import pytest
@@ -56,6 +57,29 @@ def test_schema_resolution_and_missing_columns() -> None:
 
     with pytest.raises(SchemaValidationError, match="Missing required column"):
         validate_dataset(pd.DataFrame([{"order_id": "1"}]), ORDERS_SCHEMA)
+
+
+def test_custom_schema_json_loaded_dynamically(tmp_path: Path) -> None:
+    import json
+
+    custom_schema = {
+        "name": "shipments",
+        "version": "2.0.0",
+        "primary_key": "shipment_id",
+        "fields": [
+            {"name": "shipment_id", "type": "string", "required": True},
+            {"name": "weight_kg", "type": "float", "required": True, "min_value": 0.1},
+        ],
+    }
+    (tmp_path / "shipments.json").write_text(json.dumps(custom_schema), encoding="utf-8")
+    loaded = resolve_schema(["shipment_id", "weight_kg"], requested="auto", schema_dir=tmp_path)
+    assert loaded.name == "shipments"
+    assert loaded.version == "2.0.0"
+
+    df = pd.DataFrame([{"shipment_id": "SHP-1", "weight_kg": "2.5"}, {"shipment_id": "SHP-2", "weight_kg": "0"}])
+    res = validate_dataset(df, loaded, reference_date=REF_DATE)
+    assert res.passed_rows == 1
+    assert res.failed_rows == 1
 
 
 def test_flexible_date_parsing() -> None:

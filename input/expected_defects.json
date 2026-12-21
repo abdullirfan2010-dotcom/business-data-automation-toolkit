@@ -760,5 +760,153 @@
         ]
       }
     ]
+  },
+  "invoices": {
+    "file": "invoices.csv",
+    "total_rows": 200,
+    "expected_failed_rows": 20,
+    "expected_passed_rows": 180,
+    "defects": [
+      {
+        "row_number": 12,
+        "invoice_id": "INV-0011",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 18,
+        "invoice_id": "INV-0017",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 24,
+        "invoice_id": "INV-0023",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 30,
+        "invoice_id": "INV-0029",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 36,
+        "invoice_id": "INV-0035",
+        "expected_codes": [
+          "AMOUNT_MISMATCH"
+        ]
+      },
+      {
+        "row_number": 52,
+        "invoice_id": "INV-0051",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 57,
+        "invoice_id": "INV-0056",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 62,
+        "invoice_id": "INV-0061",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 67,
+        "invoice_id": "INV-0066",
+        "expected_codes": [
+          "INVALID_EMAIL"
+        ]
+      },
+      {
+        "row_number": 87,
+        "invoice_id": "INV-0086",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 92,
+        "invoice_id": "INV-0091",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 97,
+        "invoice_id": "INV-0096",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 102,
+        "invoice_id": "INV-0101",
+        "expected_codes": [
+          "INVALID_DATE"
+        ]
+      },
+      {
+        "row_number": 122,
+        "invoice_id": "INV-0121",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 127,
+        "invoice_id": "INV-0126",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 132,
+        "invoice_id": "INV-0131",
+        "expected_codes": [
+          "NEGATIVE_AMOUNT"
+        ]
+      },
+      {
+        "row_number": 152,
+        "invoice_id": "INV-0151",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 157,
+        "invoice_id": "INV-0156",
+        "expected_codes": [
+          "INVALID_ENUM"
+        ]
+      },
+      {
+        "row_number": 177,
+        "invoice_id": "INV-0001",
+        "expected_codes": [
+          "DUPLICATE_ID"
+        ]
+      },
+      {
+        "row_number": 192,
+        "invoice_id": "INV-0191",
+        "expected_codes": [
+          "MISSING_REQUIRED"
+        ]
+      }
+    ]
   }
 }

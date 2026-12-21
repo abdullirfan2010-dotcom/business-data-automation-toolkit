@@ -53,6 +53,7 @@ DOMAINS = ["example.com", "shopmail.org", "acme.co", "northstar.io", "corp.net"]
 ORDER_STATUSES = ["pending", "paid", "shipped", "delivered", "cancelled", "refunded"]
 CURRENCIES = ["USD", "EUR", "GBP", "PKR", "AED", "CAD"]
 CUSTOMER_STATUSES = ["active", "inactive", "suspended", "vip"]
+INVOICE_STATUSES = ["draft", "sent", "paid", "overdue", "void"]
 COUNTRIES = ["PK", "US", "GB", "AE", "DE", "CA"]
 
 # Fixed reference date for deterministic date generation (must be <= current date).
@@ -324,12 +325,91 @@ def generate_customers_json(rng: random.Random, path: Path) -> dict:
     }
 
 
+def generate_invoices_csv(rng: random.Random, path: Path) -> dict:
+    total = 200
+    rows: list[dict[str, str]] = []
+    for i in range(1, total + 1):
+        vendor = f"{rng.choice(FIRST_NAMES)} {rng.choice(LAST_NAMES)} Supplies"
+        slug = _ascii_slug(vendor).replace(" ", ".").replace("..", ".")
+        domain_label = slug[:12].strip(".")
+        issue_dt = BASE_DATE - timedelta(days=rng.randint(1, 200))
+        subtotal = round(rng.uniform(100.0, 5000.0), 2)
+        tax = round(subtotal * 0.15, 2)
+        total_amt = round(subtotal + tax, 2)
+        rows.append(
+            {
+                "invoice_id": f"INV-{i:04d}",
+                "vendor_name": vendor,
+                "billing_email": f"billing@{domain_label}.example.com",
+                "issue_date": _format_messy_date(rng, issue_dt),
+                "subtotal": f"{subtotal:.2f}",
+                "tax_amount": f"{tax:.2f}",
+                "total_amount": f"{total_amt:.2f}",
+                "status": rng.choice(INVOICE_STATUSES),
+                "currency": rng.choice(["USD", "EUR", "GBP", "PKR", "AED"]),
+            }
+        )
+
+    expected_defects: list[dict] = []
+
+    def inject(idx_zero: int, mutation: dict[str, str], codes: list[str]) -> None:
+        rows[idx_zero].update(mutation)
+        expected_defects.append(
+            {
+                "row_number": idx_zero + 2,
+                "invoice_id": rows[idx_zero]["invoice_id"] or f"<row:{idx_zero + 2}>",
+                "expected_codes": sorted(codes),
+            }
+        )
+
+    # 20 realistic invoice defects across single + cross-field rules
+    for i in range(5):
+        idx = 10 + i * 6
+        wrong = round(float(rows[idx]["total_amount"]) + 25.00, 2)
+        inject(idx, {"total_amount": f"{wrong:.2f}"}, ["AMOUNT_MISMATCH"])
+    for i in range(4):
+        inject(50 + i * 5, {"billing_email": "bad-invoice-email"}, ["INVALID_EMAIL"])
+    for i in range(4):
+        inject(85 + i * 5, {"issue_date": "2026-02-30"}, ["INVALID_DATE"])
+    for i in range(3):
+        inject(120 + i * 5, {"tax_amount": "-15.00"}, ["NEGATIVE_AMOUNT"])
+    for i in range(2):
+        inject(150 + i * 5, {"status": "archived"}, ["INVALID_ENUM"])
+    inject(175, {"invoice_id": rows[0]["invoice_id"]}, ["DUPLICATE_ID"])
+    inject(190, {"vendor_name": ""}, ["MISSING_REQUIRED"])
+
+    fieldnames = [
+        "invoice_id",
+        "vendor_name",
+        "billing_email",
+        "issue_date",
+        "subtotal",
+        "tax_amount",
+        "total_amount",
+        "status",
+        "currency",
+    ]
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
+    return {
+        "file": str(path.name),
+        "total_rows": total,
+        "expected_failed_rows": len(expected_defects),
+        "expected_passed_rows": total - len(expected_defects),
+        "defects": expected_defects,
+    }
+
+
 def main() -> None:
     INPUT_DIR.mkdir(parents=True, exist_ok=True)
     rng = random.Random(42)
 
     orders_manifest = generate_orders_csv(rng, INPUT_DIR / "orders.csv")
     customers_manifest = generate_customers_json(rng, INPUT_DIR / "customers.json")
+    invoices_manifest = generate_invoices_csv(rng, INPUT_DIR / "invoices.csv")
 
     # Edge-case demo fixtures
     (INPUT_DIR / "empty_sample.csv").write_text("", encoding="utf-8")
@@ -346,6 +426,7 @@ def main() -> None:
         "seed": 42,
         "orders": orders_manifest,
         "customers": customers_manifest,
+        "invoices": invoices_manifest,
     }
     manifest_path = INPUT_DIR / "expected_defects.json"
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
@@ -354,6 +435,8 @@ def main() -> None:
           f"({orders_manifest['expected_passed_rows']} clean, {orders_manifest['expected_failed_rows']} defective)")
     print(f"Generated {customers_manifest['file']}: {customers_manifest['total_rows']} rows "
           f"({customers_manifest['expected_passed_rows']} clean, {customers_manifest['expected_failed_rows']} defective)")
+    print(f"Generated {invoices_manifest['file']}: {invoices_manifest['total_rows']} rows "
+          f"({invoices_manifest['expected_passed_rows']} clean, {invoices_manifest['expected_failed_rows']} defective)")
     print("Generated edge-case fixtures: empty_sample.csv, corrupt_sample.json, missing_columns.csv")
     print(f"Saved ground truth manifest: {manifest_path}")
 

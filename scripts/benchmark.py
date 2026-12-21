@@ -1,4 +1,4 @@
-"""Throughput benchmark to evaluate datakit performance across 1x–100x dataset sizes."""
+"""Throughput benchmark comparing in-memory vs chunked CSV processing across 1k–50k rows."""
 
 from __future__ import annotations
 
@@ -39,19 +39,32 @@ def _write_synthetic_orders(path: Path, n_rows: int) -> None:
 
 
 def main() -> None:
-    sizes = (1_000, 10_000, 50_000)
-    print(f"{'Rows':>10} | {'Duration (ms)':>14} | {'Rows/sec':>12} | {'Passed':>8} | {'Failed':>8}")
-    print("-" * 64)
+    configs = (
+        (1_000, 0),
+        (10_000, 0),
+        (10_000, 2_500),
+        (50_000, 0),
+        (50_000, 5_000),
+    )
+    print(
+        f"{'Rows':>10} | {'Mode':>10} | {'Chunk':>6} | {'Duration (ms)':>14} | {'Rows/sec':>11} | {'Passed':>7} | {'Failed':>6}"
+    )
+    print("-" * 80)
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        for size in sizes:
-            input_csv = tmp_dir / f"orders_{size}.csv"
-            _write_synthetic_orders(input_csv, size)
+        cached_files: dict[int, Path] = {}
+        for size, chunk_size in configs:
+            if size not in cached_files:
+                csv_path = tmp_dir / f"orders_{size}.csv"
+                _write_synthetic_orders(csv_path, size)
+                cached_files[size] = csv_path
+            input_csv = cached_files[size]
             settings = Settings(
-                output_dir=tmp_dir / f"out_{size}",
-                log_dir=tmp_dir / f"logs_{size}",
+                output_dir=tmp_dir / f"out_{size}_{chunk_size}",
+                log_dir=tmp_dir / f"logs_{size}_{chunk_size}",
                 log_level="WARNING",
+                chunk_size=chunk_size,
             )
             start = time.perf_counter()
             result = run_pipeline(
@@ -62,9 +75,10 @@ def main() -> None:
             )
             elapsed_ms = (time.perf_counter() - start) * 1000.0
             rps = size / (elapsed_ms / 1000.0)
+            mode = "chunked" if chunk_size > 0 else "in_memory"
             print(
-                f"{size:>10,} | {elapsed_ms:>14.2f} | {rps:>12,.0f} | "
-                f"{result.validation.passed_rows:>8,} | {result.validation.failed_rows:>8,}"
+                f"{size:>10,} | {mode:>10} | {chunk_size:>6,} | {elapsed_ms:>14.2f} | "
+                f"{rps:>11,.0f} | {result.validation.passed_rows:>7,} | {result.validation.failed_rows:>6,}"
             )
 
 

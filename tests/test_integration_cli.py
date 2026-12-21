@@ -181,12 +181,139 @@ def test_clean_file_and_html_xss_escaping(tmp_path: Path) -> None:
     assert exc_df.empty
     assert list(exc_df.columns) == [
         "row_number",
+        "row_index",
         "record_id",
         "column",
         "error_code",
         "reason",
         "original_value",
+        "raw_payload",
     ]
 
     html_content = (out_dir / "report.html").read_text(encoding="utf-8")
     assert "<script>alert(1)</script>" not in html_content
+    assert "EST. ROI" in html_content
+
+
+def test_invoices_schema_as_config_100_percent_recall(tmp_path: Path) -> None:
+    invoices_csv = INPUT_DIR / "invoices.csv"
+    manifest = json.loads((INPUT_DIR / "expected_defects.json").read_text(encoding="utf-8"))[
+        "invoices"
+    ]
+    out_dir = tmp_path / "inv_out"
+
+    exit_code = main(
+        [
+            str(invoices_csv),
+            "--out",
+            str(out_dir),
+            "--prefix",
+            "invoices",
+            "--format",
+            "both",
+            "--sla-min-pass-rate",
+            "95.0",
+            "--log-dir",
+            str(tmp_path / "logs"),
+            "--md-summary",
+            "--html-report",
+        ]
+    )
+    assert exit_code == 0
+
+    summary = json.loads((out_dir / "invoices_summary.json").read_text(encoding="utf-8"))
+    assert summary["schema"] == "invoices"
+    assert summary["schema_version"] == "1.0.0"
+    assert summary["total_rows"] == manifest["total_rows"]
+    assert summary["passed_rows"] == manifest["expected_passed_rows"]
+    assert summary["failed_rows"] == manifest["expected_failed_rows"]
+    # 90% pass rate vs 95% SLA target -> BREACH
+    assert summary["sla_calibration"]["sla_status"] == "BREACH"
+    assert summary["productivity_estimate"]["is_estimate"] is True
+
+    actual_exc = json.loads((out_dir / "invoices_errors.json").read_text(encoding="utf-8"))
+    assert "row_index" in actual_exc[0]
+    assert isinstance(actual_exc[0]["raw_payload"], dict)
+    assert "invoice_id" in actual_exc[0]["raw_payload"]
+
+    actual_by_row: dict[int, set[str]] = {}
+    for rec in actual_exc:
+        actual_by_row.setdefault(int(rec["row_number"]), set()).add(str(rec["error_code"]))
+    expected_by_row = {
+        int(d["row_number"]): set(d["expected_codes"]) for d in manifest["defects"]
+    }
+    assert actual_by_row == expected_by_row
+
+
+def test_chunked_csv_matches_in_memory_and_detects_cross_chunk_duplicates(tmp_path: Path) -> None:
+    orders_csv = INPUT_DIR / "orders.csv"
+    mem_out = tmp_path / "mem_out"
+    chunk_out = tmp_path / "chunk_out"
+    logs_dir = str(tmp_path / "logs")
+
+    assert main([str(orders_csv), "--out", str(mem_out), "--log-dir", logs_dir]) == 0
+    assert (
+        main([str(orders_csv), "--out", str(chunk_out), "--chunk-size", "150", "--log-dir", logs_dir])
+        == 0
+    )
+
+    mem_sum = json.loads((mem_out / "summary.json").read_text(encoding="utf-8"))
+    chunk_sum = json.loads((chunk_out / "summary.json").read_text(encoding="utf-8"))
+    assert chunk_sum["processing_mode"] == "chunked"
+    assert chunk_sum["chunks_processed"] == 7  # 1000 rows / 150
+    assert chunk_sum["total_rows"] == mem_sum["total_rows"]
+    assert chunk_sum["passed_rows"] == mem_sum["passed_rows"]
+    assert chunk_sum["failed_rows"] == mem_sum["failed_rows"]
+    assert chunk_sum["error_breakdown_by_code"] == mem_sum["error_breakdown_by_code"]
+
+    # Confirm exact row_index and cross-chunk duplicate ID parity
+    mem_exc = pd.read_csv(mem_out / "exceptions.csv", dtype=str)
+    chunk_exc = pd.read_csv(chunk_out / "exceptions.csv", dtype=str)
+    assert mem_exc[["row_number", "row_index", "error_code"]].equals(
+        chunk_exc[["row_number", "row_index", "error_code"]]
+    )
+
+
+def test_run_manifest_and_idempotent_skip_if_unchanged(tmp_path: Path) -> None:
+    orders_csv = INPUT_DIR / "orders.csv"
+    out_dir = tmp_path / "idem_out"
+    logs_dir = str(tmp_path / "logs")
+
+    assert (
+        main([str(orders_csv), "--out", str(out_dir), "--log-dir", logs_dir, "--skip-if-unchanged"])
+        == 0
+    )
+    manifest_path = out_dir / "run_manifest.json"
+    assert manifest_path.exists()
+    first = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert len(first["input_sha256"]) == 64
+    assert len(first["config_sha256"]) == 64
+    assert first["invariants_ok"] is True
+
+    # Re-run unchanged -> must keep the exact same run_id (skipped cleanly)
+    assert (
+        main([str(orders_csv), "--out", str(out_dir), "--log-dir", logs_dir, "--skip-if-unchanged"])
+        == 0
+    )
+    second = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert second["run_id"] == first["run_id"]
+
+    # Change config (SLA threshold) -> must trigger fresh run with new run_id
+    assert (
+        main(
+            [
+                str(orders_csv),
+                "--out",
+                str(out_dir),
+                "--log-dir",
+                logs_dir,
+                "--sla-min-pass-rate",
+                "95.0",
+                "--skip-if-unchanged",
+            ]
+        )
+        == 0
+    )
+    third = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert third["run_id"] != first["run_id"]
+    assert third["sla_status"] == "BREACH"

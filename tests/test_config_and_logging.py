@@ -67,6 +67,20 @@ def test_load_settings_rejects_invalid_values(monkeypatch: pytest.MonkeyPatch) -
     with pytest.raises(DataKitError, match="Invalid numeric"):
         load_settings()
 
+    monkeypatch.setenv("DATAKIT_HIGH_VALUE_THRESHOLD", "1000")
+    monkeypatch.setenv("DATAKIT_SLA_MIN_PASS_RATE", "150")
+    with pytest.raises(DataKitError, match="cannot exceed 100"):
+        load_settings()
+
+    monkeypatch.setenv("DATAKIT_SLA_MIN_PASS_RATE", "90")
+    monkeypatch.setenv("DATAKIT_CHUNK_SIZE", "-5")
+    with pytest.raises(DataKitError, match="cannot be negative"):
+        load_settings()
+
+    monkeypatch.setenv("DATAKIT_CHUNK_SIZE", "abc")
+    with pytest.raises(DataKitError, match="Invalid integer"):
+        load_settings()
+
 
 def test_redact_emails_and_log_file_output(tmp_path: Path) -> None:
     assert redact_emails("User alice.smith@example.com failed") == "User a***@example.com failed"
