@@ -1,11 +1,18 @@
 {
-  "run_id": "20261221-163555-80ddae",
-  "timestamp_utc": "2026-12-21T16:35:55+00:00",
+  "run_id": "20261221-172739-08f48c",
+  "toolkit_version": "1.1.0",
+  "timestamp_utc": "2026-12-21T17:27:40+00:00",
   "input_file": "input\\orders.csv",
+  "input_sha256": "dafa6abae6f118144b7ddc7e45a127fd7020ce824c9c3ae0e5b27f1b9c96a8a0",
+  "config_sha256": "4631b07f5dfa30f87752108ead9edb42171032611bdaa4623162e3eebd54c349",
   "file_format": "csv",
   "encoding": "utf-8-sig",
   "schema": "orders",
-  "duration_ms": 215.02,
+  "schema_version": "1.0.0",
+  "processing_mode": "in_memory",
+  "chunk_size": 0,
+  "chunks_processed": 1,
+  "duration_ms": 394.14,
   "total_rows": 1000,
   "passed_rows": 920,
   "failed_rows": 80,
@@ -13,6 +20,11 @@
   "pass_rate_pct": 92.0,
   "quality_score_before_pct": 92.0,
   "quality_score_after_pct": 100.0,
+  "sla_calibration": {
+    "min_pass_rate_pct": 90.0,
+    "actual_pass_rate_pct": 92.0,
+    "sla_status": "PASS"
+  },
   "error_breakdown_by_code": {
     "INVALID_EMAIL": 13,
     "MISSING_REQUIRED": 11,
@@ -37,11 +49,13 @@
     "customer_name": 4
   },
   "productivity_estimate": {
+    "is_estimate": true,
+    "methodology_note": "Estimated ROI based on configurable manual review baseline (20 s/row). Not measured human timing.",
     "assumed_manual_seconds_per_row": 20.0,
     "estimated_manual_minutes": 333.33,
-    "automated_seconds": 0.215,
-    "estimated_time_saved_pct": 99.9989,
-    "estimated_speedup_factor": 93014.0
+    "automated_seconds": 0.3941,
+    "estimated_time_saved_pct": 99.998,
+    "estimated_speedup_factor": 50743.4
   },
   "invariants_verified": {
     "total_eq_passed_plus_failed": true

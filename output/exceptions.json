@@ -1,706 +1,1762 @@
 [
   {
     "row_number": 12,
+    "row_index": 10,
     "record_id": "ORD-00011",
     "column": "customer_email",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_email' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "ORD-00011",
+      "customer_name": "Priya Qureshi",
+      "customer_email": "",
+      "order_date": "2026-04-18",
+      "quantity": "14",
+      "unit_price": "23.64",
+      "amount": "330.96",
+      "status": "SHIPPED",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 19,
+    "row_index": 17,
     "record_id": "ORD-00018",
     "column": "customer_name",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_name' is missing or blank",
-    "original_value": "   "
+    "original_value": "   ",
+    "raw_payload": {
+      "order_id": "ORD-00018",
+      "customer_name": "   ",
+      "customer_email": "omar.al-mansoor.18@example.com",
+      "order_date": "2026/04/09",
+      "quantity": "9",
+      "unit_price": "345.14",
+      "amount": "3106.26",
+      "status": "cancelled",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 26,
+    "row_index": 24,
     "record_id": "<row:26>",
     "column": "order_id",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'order_id' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "",
+      "customer_name": "Usman Khan",
+      "customer_email": "usman.khan.25@example.com",
+      "order_date": "2026-05-31",
+      "quantity": "4",
+      "unit_price": "39.19",
+      "amount": "156.76",
+      "status": "pending",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 33,
+    "row_index": 31,
     "record_id": "ORD-00032",
     "column": "customer_email",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_email' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "ORD-00032",
+      "customer_name": "Hira Al-Mansoor",
+      "customer_email": "",
+      "order_date": "05/03/2026",
+      "quantity": "15",
+      "unit_price": "35.33",
+      "amount": "529.95",
+      "status": "delivered",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 40,
+    "row_index": 38,
     "record_id": "ORD-00039",
     "column": "customer_name",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_name' is missing or blank",
-    "original_value": "   "
+    "original_value": "   ",
+    "raw_payload": {
+      "order_id": "ORD-00039",
+      "customer_name": "   ",
+      "customer_email": "  LUKAS.AL-MANSOOR.39@acme.co  ",
+      "order_date": "2026-05-28",
+      "quantity": "1",
+      "unit_price": "211.37",
+      "amount": "211.37",
+      "status": "cancelled",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 47,
+    "row_index": 45,
     "record_id": "<row:47>",
     "column": "order_id",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'order_id' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "",
+      "customer_name": "Omar Hassan",
+      "customer_email": "omar.hassan.46@northstar.io",
+      "order_date": "2026-01-25",
+      "quantity": "12",
+      "unit_price": "197.90",
+      "amount": "2374.80",
+      "status": "pending",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 54,
+    "row_index": 52,
     "record_id": "ORD-00053",
     "column": "customer_email",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_email' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "ORD-00053",
+      "customer_name": "José Qureshi",
+      "customer_email": "",
+      "order_date": "2026/04/05",
+      "quantity": "6",
+      "unit_price": "292.07",
+      "amount": "1752.42",
+      "status": "delivered",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 61,
+    "row_index": 59,
     "record_id": "ORD-00060",
     "column": "customer_name",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_name' is missing or blank",
-    "original_value": "   "
+    "original_value": "   ",
+    "raw_payload": {
+      "order_id": "ORD-00060",
+      "customer_name": "   ",
+      "customer_email": "omar.raza.60@corp.net",
+      "order_date": "2026-03-30",
+      "quantity": "7",
+      "unit_price": "250.87",
+      "amount": "1756.09",
+      "status": "pending",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 68,
+    "row_index": 66,
     "record_id": "<row:68>",
     "column": "order_id",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'order_id' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "",
+      "customer_name": "Zainab Bennett",
+      "customer_email": "zainab.bennett.67@northstar.io",
+      "order_date": "2026/01/31",
+      "quantity": "9",
+      "unit_price": "271.80",
+      "amount": "2446.20",
+      "status": "delivered",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 75,
+    "row_index": 73,
     "record_id": "ORD-00074",
     "column": "customer_email",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_email' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "ORD-00074",
+      "customer_name": "Usman Al-Mansoor",
+      "customer_email": "",
+      "order_date": "07-Apr-2026",
+      "quantity": "7",
+      "unit_price": "223.43",
+      "amount": "1564.01",
+      "status": "delivered",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 122,
+    "row_index": 120,
     "record_id": "ORD-00121",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "not-an-email"
+    "original_value": "not-an-email",
+    "raw_payload": {
+      "order_id": "ORD-00121",
+      "customer_name": "Fatima García",
+      "customer_email": "not-an-email",
+      "order_date": "2026-03-20",
+      "quantity": "15",
+      "unit_price": "356.49",
+      "amount": "5347.35",
+      "status": "SHIPPED",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 127,
+    "row_index": 125,
     "record_id": "ORD-00126",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "alice@missingtld"
+    "original_value": "alice@missingtld",
+    "raw_payload": {
+      "order_id": "ORD-00126",
+      "customer_name": "Bilal Malik",
+      "customer_email": "alice@missingtld",
+      "order_date": "15-01-2026",
+      "quantity": "6",
+      "unit_price": "392.60",
+      "amount": "2355.60",
+      "status": "delivered",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 132,
+    "row_index": 130,
     "record_id": "ORD-00131",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email contains whitespace or consecutive dots",
-    "original_value": "bob..smith@example.com"
+    "original_value": "bob..smith@example.com",
+    "raw_payload": {
+      "order_id": "ORD-00131",
+      "customer_name": "Omar Hassan",
+      "customer_email": "bob..smith@example.com",
+      "order_date": "2026-06-08",
+      "quantity": "1",
+      "unit_price": "152.39",
+      "amount": "152.39",
+      "status": "pending",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 137,
+    "row_index": 135,
     "record_id": "ORD-00136",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "@example.com"
+    "original_value": "@example.com",
+    "raw_payload": {
+      "order_id": "ORD-00136",
+      "customer_name": "  maya  QURESHI ",
+      "customer_email": "@example.com",
+      "order_date": "26/04/2026",
+      "quantity": "7",
+      "unit_price": "385.39",
+      "amount": "2697.73",
+      "status": "pending",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 142,
+    "row_index": 140,
     "record_id": "ORD-00141",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email contains whitespace or consecutive dots",
-    "original_value": "alice smith@example.com"
+    "original_value": "alice smith@example.com",
+    "raw_payload": {
+      "order_id": "ORD-00141",
+      "customer_name": "Elena Hassan",
+      "customer_email": "alice smith@example.com",
+      "order_date": "2026-05-23",
+      "quantity": "15",
+      "unit_price": "139.50",
+      "amount": "2092.50",
+      "status": "refunded",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 147,
+    "row_index": 145,
     "record_id": "ORD-00146",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "user@.example.com"
+    "original_value": "user@.example.com",
+    "raw_payload": {
+      "order_id": "ORD-00146",
+      "customer_name": "Usman Al-Mansoor",
+      "customer_email": "user@.example.com",
+      "order_date": "2026-01-08",
+      "quantity": "15",
+      "unit_price": "424.97",
+      "amount": "6374.55",
+      "status": "shipped",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 152,
+    "row_index": 150,
     "record_id": "ORD-00151",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "user@domain."
+    "original_value": "user@domain.",
+    "raw_payload": {
+      "order_id": "ORD-00151",
+      "customer_name": "Elena Siddiqui",
+      "customer_email": "user@domain.",
+      "order_date": "2026-02-22",
+      "quantity": "4",
+      "unit_price": "386.33",
+      "amount": "1545.32",
+      "status": "pending",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 157,
+    "row_index": 155,
     "record_id": "ORD-00156",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "plainaddress"
+    "original_value": "plainaddress",
+    "raw_payload": {
+      "order_id": "ORD-00156",
+      "customer_name": "José Bennett",
+      "customer_email": "plainaddress",
+      "order_date": "2026-05-18",
+      "quantity": "11",
+      "unit_price": "391.17",
+      "amount": "4302.87",
+      "status": "paid",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 162,
+    "row_index": 160,
     "record_id": "ORD-00161",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "double@@example.com"
+    "original_value": "double@@example.com",
+    "raw_payload": {
+      "order_id": "ORD-00161",
+      "customer_name": "Hira Hassan",
+      "customer_email": "double@@example.com",
+      "order_date": "2026-05-28",
+      "quantity": "15",
+      "unit_price": "45.09",
+      "amount": "676.35",
+      "status": "cancelled",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 167,
+    "row_index": 165,
     "record_id": "ORD-00166",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email contains whitespace or consecutive dots",
-    "original_value": "bad@host..com"
+    "original_value": "bad@host..com",
+    "raw_payload": {
+      "order_id": "ORD-00166",
+      "customer_name": "Fatima Ahmed",
+      "customer_email": "bad@host..com",
+      "order_date": "2026/05/23",
+      "quantity": "7",
+      "unit_price": "52.04",
+      "amount": "364.28",
+      "status": "refunded",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 212,
+    "row_index": 210,
     "record_id": "ORD-00211",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "2026-02-30"
+    "original_value": "2026-02-30",
+    "raw_payload": {
+      "order_id": "ORD-00211",
+      "customer_name": "Sana Qureshi",
+      "customer_email": "sana.qureshi.211@shopmail.org",
+      "order_date": "2026-02-30",
+      "quantity": "12",
+      "unit_price": "277.71",
+      "amount": "3332.52",
+      "status": "delivered",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 218,
+    "row_index": 216,
     "record_id": "ORD-00217",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "2026-13-01"
+    "original_value": "2026-13-01",
+    "raw_payload": {
+      "order_id": "ORD-00217",
+      "customer_name": "Ayesha Müller",
+      "customer_email": "ayesha.muller.217@example.com",
+      "order_date": "2026-13-01",
+      "quantity": "4",
+      "unit_price": "332.36",
+      "amount": "1329.44",
+      "status": "refunded",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 224,
+    "row_index": 222,
     "record_id": "ORD-00223",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "32/01/2026"
+    "original_value": "32/01/2026",
+    "raw_payload": {
+      "order_id": "ORD-00223",
+      "customer_name": "Omar Al-Mansoor",
+      "customer_email": "omar.al-mansoor.223@northstar.io",
+      "order_date": "32/01/2026",
+      "quantity": "15",
+      "unit_price": "360.71",
+      "amount": "5410.65",
+      "status": "shipped",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 230,
+    "row_index": 228,
     "record_id": "ORD-00229",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "not-a-date"
+    "original_value": "not-a-date",
+    "raw_payload": {
+      "order_id": "ORD-00229",
+      "customer_name": "Usman Bennett",
+      "customer_email": "usman.bennett.229@acme.co",
+      "order_date": "not-a-date",
+      "quantity": "7",
+      "unit_price": "427.74",
+      "amount": "2994.18",
+      "status": "pending",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 236,
+    "row_index": 234,
     "record_id": "ORD-00235",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "2026/00/10"
+    "original_value": "2026/00/10",
+    "raw_payload": {
+      "order_id": "ORD-00235",
+      "customer_name": "Omar Hassan",
+      "customer_email": "omar.hassan.235@shopmail.org",
+      "order_date": "2026/00/10",
+      "quantity": "9",
+      "unit_price": "108.28",
+      "amount": "974.52",
+      "status": "paid",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 242,
+    "row_index": 240,
     "record_id": "ORD-00241",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "99-99-9999"
+    "original_value": "99-99-9999",
+    "raw_payload": {
+      "order_id": "ORD-00241",
+      "customer_name": "Zainab García",
+      "customer_email": "zainab.garcia.241@shopmail.org",
+      "order_date": "99-99-9999",
+      "quantity": "6",
+      "unit_price": "421.25",
+      "amount": "2527.50",
+      "status": "paid",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 248,
+    "row_index": 246,
     "record_id": "ORD-00247",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "2025-04-31"
+    "original_value": "2025-04-31",
+    "raw_payload": {
+      "order_id": "ORD-00247",
+      "customer_name": "Liam García",
+      "customer_email": "  LIAM.GARCIA.247@northstar.io  ",
+      "order_date": "2025-04-31",
+      "quantity": "12",
+      "unit_price": "35.89",
+      "amount": "430.68",
+      "status": "delivered",
+      "currency": "pkr"
+    }
   },
   {
     "row_number": 254,
+    "row_index": 252,
     "record_id": "ORD-00253",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "yesterday"
+    "original_value": "yesterday",
+    "raw_payload": {
+      "order_id": "ORD-00253",
+      "customer_name": "Liam Patel",
+      "customer_email": "liam.patel.253@northstar.io",
+      "order_date": "yesterday",
+      "quantity": "4",
+      "unit_price": "266.46",
+      "amount": "1065.84",
+      "status": "PENDING",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 260,
+    "row_index": 258,
     "record_id": "ORD-00259",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "2026-02-29"
+    "original_value": "2026-02-29",
+    "raw_payload": {
+      "order_id": "ORD-00259",
+      "customer_name": "Priya Bennett",
+      "customer_email": "priya.bennett.259@northstar.io",
+      "order_date": "2026-02-29",
+      "quantity": "8",
+      "unit_price": "75.11",
+      "amount": "600.88",
+      "status": "cancelled",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 266,
+    "row_index": 264,
     "record_id": "ORD-00265",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "13/13/2026"
+    "original_value": "13/13/2026",
+    "raw_payload": {
+      "order_id": "ORD-00265",
+      "customer_name": "Maya Müller",
+      "customer_email": "maya.muller.265@northstar.io",
+      "order_date": "13/13/2026",
+      "quantity": "7",
+      "unit_price": "313.67",
+      "amount": "2195.69",
+      "status": "delivered",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 312,
+    "row_index": 310,
     "record_id": "ORD-00311",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-01-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-01-15"
+    "original_value": "2029-01-15",
+    "raw_payload": {
+      "order_id": "ORD-00311",
+      "customer_name": "Hamza Hassan",
+      "customer_email": "hamza.hassan.311@northstar.io",
+      "order_date": "2029-01-15",
+      "quantity": "12",
+      "unit_price": "275.74",
+      "amount": "3308.88",
+      "status": "paid",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 317,
+    "row_index": 315,
     "record_id": "ORD-00316",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-02-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-02-15"
+    "original_value": "2029-02-15",
+    "raw_payload": {
+      "order_id": "ORD-00316",
+      "customer_name": "Priya Siddiqui",
+      "customer_email": "priya.siddiqui.316@northstar.io",
+      "order_date": "2029-02-15",
+      "quantity": "14",
+      "unit_price": "117.74",
+      "amount": "1648.36",
+      "status": "cancelled",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 322,
+    "row_index": 320,
     "record_id": "ORD-00321",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-03-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-03-15"
+    "original_value": "2029-03-15",
+    "raw_payload": {
+      "order_id": "ORD-00321",
+      "customer_name": "Hira Khan",
+      "customer_email": "hira.khan.321@example.com",
+      "order_date": "2029-03-15",
+      "quantity": "9",
+      "unit_price": "190.69",
+      "amount": "1716.21",
+      "status": "pending",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 327,
+    "row_index": 325,
     "record_id": "ORD-00326",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-04-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-04-15"
+    "original_value": "2029-04-15",
+    "raw_payload": {
+      "order_id": "ORD-00326",
+      "customer_name": "Bilal Sheikh",
+      "customer_email": "bilal.sheikh.326@example.com",
+      "order_date": "2029-04-15",
+      "quantity": "2",
+      "unit_price": "229.69",
+      "amount": "459.38",
+      "status": "delivered",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 332,
+    "row_index": 330,
     "record_id": "ORD-00331",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-05-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-05-15"
+    "original_value": "2029-05-15",
+    "raw_payload": {
+      "order_id": "ORD-00331",
+      "customer_name": "Priya O'Brien",
+      "customer_email": "priya.obrien.331@shopmail.org",
+      "order_date": "2029-05-15",
+      "quantity": "9",
+      "unit_price": "337.87",
+      "amount": "3040.83",
+      "status": "shipped",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 337,
+    "row_index": 335,
     "record_id": "ORD-00336",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-06-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-06-15"
+    "original_value": "2029-06-15",
+    "raw_payload": {
+      "order_id": "ORD-00336",
+      "customer_name": "Liam Müller",
+      "customer_email": "liam.muller.336@acme.co",
+      "order_date": "2029-06-15",
+      "quantity": "2",
+      "unit_price": "11.79",
+      "amount": "23.58",
+      "status": "shipped",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 342,
+    "row_index": 340,
     "record_id": "ORD-00341",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-07-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-07-15"
+    "original_value": "2029-07-15",
+    "raw_payload": {
+      "order_id": "ORD-00341",
+      "customer_name": "José Al-Mansoor",
+      "customer_email": "jose.al-mansoor.341@shopmail.org",
+      "order_date": "2029-07-15",
+      "quantity": "3",
+      "unit_price": "200.97",
+      "amount": "602.91",
+      "status": "DELIVERED",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 347,
+    "row_index": 345,
     "record_id": "ORD-00346",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2029-08-15 is in the future (reference date: 2026-12-21)",
-    "original_value": "2029-08-15"
+    "original_value": "2029-08-15",
+    "raw_payload": {
+      "order_id": "ORD-00346",
+      "customer_name": "Hira Raza",
+      "customer_email": "hira.raza.346@shopmail.org",
+      "order_date": "2029-08-15",
+      "quantity": "7",
+      "unit_price": "132.97",
+      "amount": "930.79",
+      "status": "delivered",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 402,
+    "row_index": 400,
     "record_id": "ORD-00401",
     "column": "amount",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'amount' must be >= 0 (got -10.5)",
-    "original_value": "-10.50"
+    "original_value": "-10.50",
+    "raw_payload": {
+      "order_id": "ORD-00401",
+      "customer_name": "José Siddiqui",
+      "customer_email": "jose.siddiqui.401@example.com",
+      "order_date": "31-May-2026",
+      "quantity": "13",
+      "unit_price": "184.81",
+      "amount": "-10.50",
+      "status": "shipped",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 408,
+    "row_index": 406,
     "record_id": "ORD-00407",
     "column": "unit_price",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'unit_price' must be >= 0 (got -5.0)",
-    "original_value": "-5.00"
+    "original_value": "-5.00",
+    "raw_payload": {
+      "order_id": "ORD-00407",
+      "customer_name": "José Malik",
+      "customer_email": "jose.malik.407@acme.co",
+      "order_date": "2026-05-14",
+      "quantity": "12",
+      "unit_price": "-5.00",
+      "amount": "4243.08",
+      "status": "SHIPPED",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 414,
+    "row_index": 412,
     "record_id": "ORD-00413",
     "column": "amount",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'amount' must be >= 0 (got -12.5)",
-    "original_value": "-12.50"
+    "original_value": "-12.50",
+    "raw_payload": {
+      "order_id": "ORD-00413",
+      "customer_name": "Fatima Raza",
+      "customer_email": "fatima.raza.413@acme.co",
+      "order_date": "2026-05-16",
+      "quantity": "9",
+      "unit_price": "306.10",
+      "amount": "-12.50",
+      "status": "pending",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 420,
+    "row_index": 418,
     "record_id": "ORD-00419",
     "column": "unit_price",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'unit_price' must be >= 0 (got -5.0)",
-    "original_value": "-5.00"
+    "original_value": "-5.00",
+    "raw_payload": {
+      "order_id": "ORD-00419",
+      "customer_name": "Usman O'Brien",
+      "customer_email": "usman.obrien.419@northstar.io",
+      "order_date": "2026-05-31",
+      "quantity": "3",
+      "unit_price": "-5.00",
+      "amount": "968.94",
+      "status": "pending",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 426,
+    "row_index": 424,
     "record_id": "ORD-00425",
     "column": "amount",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'amount' must be >= 0 (got -14.5)",
-    "original_value": "-14.50"
+    "original_value": "-14.50",
+    "raw_payload": {
+      "order_id": "ORD-00425",
+      "customer_name": "  sana  AL-MANSOOR ",
+      "customer_email": "sana.al-mansoor.425@acme.co",
+      "order_date": "2026/02/17",
+      "quantity": "5",
+      "unit_price": "385.02",
+      "amount": "-14.50",
+      "status": "pending",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 432,
+    "row_index": 430,
     "record_id": "ORD-00431",
     "column": "unit_price",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'unit_price' must be >= 0 (got -5.0)",
-    "original_value": "-5.00"
+    "original_value": "-5.00",
+    "raw_payload": {
+      "order_id": "ORD-00431",
+      "customer_name": "Sana Sheikh",
+      "customer_email": "sana.sheikh.431@northstar.io",
+      "order_date": "2026-05-14",
+      "quantity": "2",
+      "unit_price": "-5.00",
+      "amount": "816.38",
+      "status": "shipped",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 438,
+    "row_index": 436,
     "record_id": "ORD-00437",
     "column": "amount",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'amount' must be >= 0 (got -16.5)",
-    "original_value": "-16.50"
+    "original_value": "-16.50",
+    "raw_payload": {
+      "order_id": "ORD-00437",
+      "customer_name": "Hira Müller",
+      "customer_email": "hira.muller.437@corp.net",
+      "order_date": "2026-02-07",
+      "quantity": "6",
+      "unit_price": "180.58",
+      "amount": "-16.50",
+      "status": "paid",
+      "currency": "usd"
+    }
   },
   {
     "row_number": 444,
+    "row_index": 442,
     "record_id": "ORD-00443",
     "column": "unit_price",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'unit_price' must be >= 0 (got -5.0)",
-    "original_value": "-5.00"
+    "original_value": "-5.00",
+    "raw_payload": {
+      "order_id": "ORD-00443",
+      "customer_name": "Bilal Siddiqui",
+      "customer_email": "bilal.siddiqui.443@corp.net",
+      "order_date": "20-04-2026",
+      "quantity": "1",
+      "unit_price": "-5.00",
+      "amount": "241.40",
+      "status": "pending",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 450,
+    "row_index": 448,
     "record_id": "ORD-00449",
     "column": "amount",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'amount' must be >= 0 (got -18.5)",
-    "original_value": "-18.50"
+    "original_value": "-18.50",
+    "raw_payload": {
+      "order_id": "ORD-00449",
+      "customer_name": "Omar Hassan",
+      "customer_email": "omar.hassan.449@example.com",
+      "order_date": "2026-01-20",
+      "quantity": "7",
+      "unit_price": "384.26",
+      "amount": "-18.50",
+      "status": "cancelled",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 456,
+    "row_index": 454,
     "record_id": "ORD-00455",
     "column": "unit_price",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'unit_price' must be >= 0 (got -5.0)",
-    "original_value": "-5.00"
+    "original_value": "-5.00",
+    "raw_payload": {
+      "order_id": "ORD-00455",
+      "customer_name": "Usman Malik",
+      "customer_email": "  USMAN.MALIK.455@northstar.io  ",
+      "order_date": "2026-05-28",
+      "quantity": "13",
+      "unit_price": "-5.00",
+      "amount": "4966.78",
+      "status": "shipped",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 512,
+    "row_index": 510,
     "record_id": "ORD-00511",
     "column": "quantity",
     "error_code": "INVALID_RANGE",
     "reason": "'quantity' must be >= 1 (got 0)",
-    "original_value": "0"
+    "original_value": "0",
+    "raw_payload": {
+      "order_id": "ORD-00511",
+      "customer_name": "Hamza Patel",
+      "customer_email": "hamza.patel.511@acme.co",
+      "order_date": "14-Feb-2026",
+      "quantity": "0",
+      "unit_price": "76.95",
+      "amount": "923.40",
+      "status": "refunded",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 519,
+    "row_index": 517,
     "record_id": "ORD-00518",
     "column": "quantity",
     "error_code": "INVALID_TYPE",
     "reason": "Expected a numeric value for 'quantity'",
-    "original_value": "two"
+    "original_value": "two",
+    "raw_payload": {
+      "order_id": "ORD-00518",
+      "customer_name": "Usman Al-Mansoor",
+      "customer_email": "usman.al-mansoor.518@acme.co",
+      "order_date": "2026/04/09",
+      "quantity": "two",
+      "unit_price": "31.56",
+      "amount": "252.48",
+      "status": "paid",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 526,
+    "row_index": 524,
     "record_id": "ORD-00525",
     "column": "quantity",
     "error_code": "INVALID_TYPE",
     "reason": "Expected a whole integer for 'quantity'",
-    "original_value": "2.5"
+    "original_value": "2.5",
+    "raw_payload": {
+      "order_id": "ORD-00525",
+      "customer_name": "Zainab Al-Mansoor",
+      "customer_email": "zainab.al-mansoor.525@northstar.io",
+      "order_date": "2026-05-18",
+      "quantity": "2.5",
+      "unit_price": "190.67",
+      "amount": "2860.05",
+      "status": "pending",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 533,
+    "row_index": 531,
     "record_id": "ORD-00532",
     "column": "amount",
     "error_code": "INVALID_TYPE",
     "reason": "Expected a numeric value for 'amount'",
-    "original_value": "ABC"
+    "original_value": "ABC",
+    "raw_payload": {
+      "order_id": "ORD-00532",
+      "customer_name": "Noah Khan",
+      "customer_email": "noah.khan.532@corp.net",
+      "order_date": "26-Jan-2026",
+      "quantity": "1",
+      "unit_price": "373.31",
+      "amount": "ABC",
+      "status": "cancelled",
+      "currency": "aed"
+    }
   },
   {
     "row_number": 540,
+    "row_index": 538,
     "record_id": "ORD-00539",
     "column": "quantity",
     "error_code": "INVALID_RANGE",
     "reason": "'quantity' must be >= 1 (got 0)",
-    "original_value": "0"
+    "original_value": "0",
+    "raw_payload": {
+      "order_id": "ORD-00539",
+      "customer_name": "Hamza Bennett",
+      "customer_email": "hamza.bennett.539@northstar.io",
+      "order_date": "18/02/2026",
+      "quantity": "0",
+      "unit_price": "269.09",
+      "amount": "2959.99",
+      "status": "CANCELLED",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 547,
+    "row_index": 545,
     "record_id": "ORD-00546",
     "column": "quantity",
     "error_code": "INVALID_TYPE",
     "reason": "Expected a numeric value for 'quantity'",
-    "original_value": "two"
+    "original_value": "two",
+    "raw_payload": {
+      "order_id": "ORD-00546",
+      "customer_name": "Omar Patel",
+      "customer_email": "  OMAR.PATEL.546@corp.net  ",
+      "order_date": "25/03/2026",
+      "quantity": "two",
+      "unit_price": "60.34",
+      "amount": "724.08",
+      "status": "shipped",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 554,
+    "row_index": 552,
     "record_id": "ORD-00553",
     "column": "quantity",
     "error_code": "INVALID_TYPE",
     "reason": "Expected a whole integer for 'quantity'",
-    "original_value": "2.5"
+    "original_value": "2.5",
+    "raw_payload": {
+      "order_id": "ORD-00553",
+      "customer_name": "Elena Bennett",
+      "customer_email": "elena.bennett.553@corp.net",
+      "order_date": "2026-01-27",
+      "quantity": "2.5",
+      "unit_price": "275.29",
+      "amount": "3303.48",
+      "status": "refunded",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 561,
+    "row_index": 559,
     "record_id": "ORD-00560",
     "column": "amount",
     "error_code": "INVALID_TYPE",
     "reason": "Expected a numeric value for 'amount'",
-    "original_value": "ABC"
+    "original_value": "ABC",
+    "raw_payload": {
+      "order_id": "ORD-00560",
+      "customer_name": "Lukas Siddiqui",
+      "customer_email": "lukas.siddiqui.560@corp.net",
+      "order_date": "2026-01-31",
+      "quantity": "8",
+      "unit_price": "448.52",
+      "amount": "ABC",
+      "status": "refunded",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 612,
+    "row_index": 610,
     "record_id": "ORD-00611",
     "column": "status",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
-    "original_value": "unknown_state"
+    "original_value": "unknown_state",
+    "raw_payload": {
+      "order_id": "ORD-00611",
+      "customer_name": "Hamza Malik",
+      "customer_email": "  HAMZA.MALIK.611@northstar.io  ",
+      "order_date": "17-01-2026",
+      "quantity": "5",
+      "unit_price": "124.60",
+      "amount": "623.00",
+      "status": "unknown_state",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 618,
+    "row_index": 616,
     "record_id": "ORD-00617",
     "column": "currency",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
-    "original_value": "XYZ"
+    "original_value": "XYZ",
+    "raw_payload": {
+      "order_id": "ORD-00617",
+      "customer_name": "Noah Ahmed",
+      "customer_email": "noah.ahmed.617@example.com",
+      "order_date": "09-Apr-2026",
+      "quantity": "4",
+      "unit_price": "172.85",
+      "amount": "691.40",
+      "status": "cancelled",
+      "currency": "XYZ"
+    }
   },
   {
     "row_number": 624,
+    "row_index": 622,
     "record_id": "ORD-00623",
     "column": "status",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
-    "original_value": "unknown_state"
+    "original_value": "unknown_state",
+    "raw_payload": {
+      "order_id": "ORD-00623",
+      "customer_name": "Lukas Hassan",
+      "customer_email": "lukas.hassan.623@corp.net",
+      "order_date": "17-01-2026",
+      "quantity": "6",
+      "unit_price": "162.56",
+      "amount": "975.36",
+      "status": "unknown_state",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 630,
+    "row_index": 628,
     "record_id": "ORD-00629",
     "column": "currency",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
-    "original_value": "XYZ"
+    "original_value": "XYZ",
+    "raw_payload": {
+      "order_id": "ORD-00629",
+      "customer_name": "  ayesha  HASSAN ",
+      "customer_email": "ayesha.hassan.629@acme.co",
+      "order_date": "2026/04/13",
+      "quantity": "5",
+      "unit_price": "50.47",
+      "amount": "252.35",
+      "status": "refunded",
+      "currency": "XYZ"
+    }
   },
   {
     "row_number": 636,
+    "row_index": 634,
     "record_id": "ORD-00635",
     "column": "status",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
-    "original_value": "unknown_state"
+    "original_value": "unknown_state",
+    "raw_payload": {
+      "order_id": "ORD-00635",
+      "customer_name": "Omar Bennett",
+      "customer_email": "omar.bennett.635@corp.net",
+      "order_date": "2026-04-05",
+      "quantity": "7",
+      "unit_price": "107.33",
+      "amount": "751.31",
+      "status": "unknown_state",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 642,
+    "row_index": 640,
     "record_id": "ORD-00641",
     "column": "currency",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
-    "original_value": "XYZ"
+    "original_value": "XYZ",
+    "raw_payload": {
+      "order_id": "ORD-00641",
+      "customer_name": "Zainab Raza",
+      "customer_email": "zainab.raza.641@shopmail.org",
+      "order_date": "21/05/2026",
+      "quantity": "12",
+      "unit_price": "128.41",
+      "amount": "1540.92",
+      "status": "paid",
+      "currency": "XYZ"
+    }
   },
   {
     "row_number": 648,
+    "row_index": 646,
     "record_id": "ORD-00647",
     "column": "status",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
-    "original_value": "unknown_state"
+    "original_value": "unknown_state",
+    "raw_payload": {
+      "order_id": "ORD-00647",
+      "customer_name": "Omar Bennett",
+      "customer_email": "omar.bennett.647@acme.co",
+      "order_date": "17/03/2026",
+      "quantity": "6",
+      "unit_price": "306.04",
+      "amount": "1836.24",
+      "status": "unknown_state",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 654,
+    "row_index": 652,
     "record_id": "ORD-00653",
     "column": "currency",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
-    "original_value": "XYZ"
+    "original_value": "XYZ",
+    "raw_payload": {
+      "order_id": "ORD-00653",
+      "customer_name": "Fatima Siddiqui",
+      "customer_email": "fatima.siddiqui.653@shopmail.org",
+      "order_date": "2026-03-06",
+      "quantity": "2",
+      "unit_price": "51.59",
+      "amount": "103.18",
+      "status": "delivered",
+      "currency": "XYZ"
+    }
   },
   {
     "row_number": 712,
+    "row_index": 710,
     "record_id": "ORD-00001",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 2)",
-    "original_value": "ORD-00001"
+    "original_value": "ORD-00001",
+    "raw_payload": {
+      "order_id": "ORD-00001",
+      "customer_name": "Zainab Al-Mansoor",
+      "customer_email": "zainab.al-mansoor.711@corp.net",
+      "order_date": "26-04-2026",
+      "quantity": "8",
+      "unit_price": "183.64",
+      "amount": "1469.12",
+      "status": "cancelled",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 717,
+    "row_index": 715,
     "record_id": "ORD-00002",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 3)",
-    "original_value": "ORD-00002"
+    "original_value": "ORD-00002",
+    "raw_payload": {
+      "order_id": "ORD-00002",
+      "customer_name": "Bilal Siddiqui",
+      "customer_email": "bilal.siddiqui.716@corp.net",
+      "order_date": "2026-05-09",
+      "quantity": "14",
+      "unit_price": "376.19",
+      "amount": "5266.66",
+      "status": "shipped",
+      "currency": "USD"
+    }
   },
   {
     "row_number": 722,
+    "row_index": 720,
     "record_id": "ORD-00003",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 4)",
-    "original_value": "ORD-00003"
+    "original_value": "ORD-00003",
+    "raw_payload": {
+      "order_id": "ORD-00003",
+      "customer_name": "Elena Qureshi",
+      "customer_email": "elena.qureshi.721@example.com",
+      "order_date": "2026-06-11",
+      "quantity": "5",
+      "unit_price": "391.59",
+      "amount": "1957.95",
+      "status": "refunded",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 727,
+    "row_index": 725,
     "record_id": "ORD-00004",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 5)",
-    "original_value": "ORD-00004"
+    "original_value": "ORD-00004",
+    "raw_payload": {
+      "order_id": "ORD-00004",
+      "customer_name": "Liam Qureshi",
+      "customer_email": "liam.qureshi.726@example.com",
+      "order_date": "24-Jan-2026",
+      "quantity": "5",
+      "unit_price": "108.87",
+      "amount": "544.35",
+      "status": "SHIPPED",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 732,
+    "row_index": 730,
     "record_id": "ORD-00005",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 6)",
-    "original_value": "ORD-00005"
+    "original_value": "ORD-00005",
+    "raw_payload": {
+      "order_id": "ORD-00005",
+      "customer_name": "  hamza  MALIK ",
+      "customer_email": "hamza.malik.731@acme.co",
+      "order_date": "09/05/2026",
+      "quantity": "12",
+      "unit_price": "22.49",
+      "amount": "269.88",
+      "status": "shipped",
+      "currency": "PKR"
+    }
   },
   {
     "row_number": 737,
+    "row_index": 735,
     "record_id": "ORD-00006",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 7)",
-    "original_value": "ORD-00006"
+    "original_value": "ORD-00006",
+    "raw_payload": {
+      "order_id": "ORD-00006",
+      "customer_name": "Noah Bennett",
+      "customer_email": "noah.bennett.736@example.com",
+      "order_date": "2026/04/07",
+      "quantity": "7",
+      "unit_price": "107.54",
+      "amount": "752.78",
+      "status": "refunded",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 812,
+    "row_index": 810,
     "record_id": "ORD-00811",
     "column": "amount",
     "error_code": "AMOUNT_MISMATCH",
     "reason": "amount (3258.00) does not match quantity * unit_price (3243.00)",
-    "original_value": "3258.00"
+    "original_value": "3258.00",
+    "raw_payload": {
+      "order_id": "ORD-00811",
+      "customer_name": "Ayesha Al-Mansoor",
+      "customer_email": "ayesha.al-mansoor.811@northstar.io",
+      "order_date": "04/02/2026",
+      "quantity": "15",
+      "unit_price": "216.20",
+      "amount": "3258.00",
+      "status": "refunded",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 818,
+    "row_index": 816,
     "record_id": "ORD-00817",
     "column": "amount",
     "error_code": "AMOUNT_MISMATCH",
     "reason": "amount (2672.88) does not match quantity * unit_price (2657.88)",
-    "original_value": "2672.88"
+    "original_value": "2672.88",
+    "raw_payload": {
+      "order_id": "ORD-00817",
+      "customer_name": "Omar Bennett",
+      "customer_email": "omar.bennett.817@corp.net",
+      "order_date": "2026/06/07",
+      "quantity": "6",
+      "unit_price": "442.98",
+      "amount": "2672.88",
+      "status": "paid",
+      "currency": "aed"
+    }
   },
   {
     "row_number": 824,
+    "row_index": 822,
     "record_id": "ORD-00823",
     "column": "amount",
     "error_code": "AMOUNT_MISMATCH",
     "reason": "amount (4466.10) does not match quantity * unit_price (4451.10)",
-    "original_value": "4466.10"
+    "original_value": "4466.10",
+    "raw_payload": {
+      "order_id": "ORD-00823",
+      "customer_name": "Elena Qureshi",
+      "customer_email": "elena.qureshi.823@northstar.io",
+      "order_date": "2026-01-10",
+      "quantity": "15",
+      "unit_price": "296.74",
+      "amount": "4466.10",
+      "status": "shipped",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 830,
+    "row_index": 828,
     "record_id": "ORD-00829",
     "column": "amount",
     "error_code": "AMOUNT_MISMATCH",
     "reason": "amount (889.95) does not match quantity * unit_price (874.95)",
-    "original_value": "889.95"
+    "original_value": "889.95",
+    "raw_payload": {
+      "order_id": "ORD-00829",
+      "customer_name": "Zainab O'Brien",
+      "customer_email": "zainab.obrien.829@corp.net",
+      "order_date": "2026-04-29",
+      "quantity": "15",
+      "unit_price": "58.33",
+      "amount": "889.95",
+      "status": "paid",
+      "currency": "GBP"
+    }
   },
   {
     "row_number": 836,
+    "row_index": 834,
     "record_id": "ORD-00835",
     "column": "amount",
     "error_code": "AMOUNT_MISMATCH",
     "reason": "amount (3222.27) does not match quantity * unit_price (3207.27)",
-    "original_value": "3222.27"
+    "original_value": "3222.27",
+    "raw_payload": {
+      "order_id": "ORD-00835",
+      "customer_name": "Maya Khan",
+      "customer_email": "maya.khan.835@northstar.io",
+      "order_date": "08/05/2026",
+      "quantity": "11",
+      "unit_price": "291.57",
+      "amount": "3222.27",
+      "status": "pending",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 842,
+    "row_index": 840,
     "record_id": "ORD-00841",
     "column": "amount",
     "error_code": "AMOUNT_MISMATCH",
     "reason": "amount (109.56) does not match quantity * unit_price (94.56)",
-    "original_value": "109.56"
+    "original_value": "109.56",
+    "raw_payload": {
+      "order_id": "ORD-00841",
+      "customer_name": "Maya Hassan",
+      "customer_email": "maya.hassan.841@shopmail.org",
+      "order_date": "2026-05-11",
+      "quantity": "1",
+      "unit_price": "94.56",
+      "amount": "109.56",
+      "status": "refunded",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 922,
+    "row_index": 920,
     "record_id": "ORD-00921",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "bad-email"
+    "original_value": "bad-email",
+    "raw_payload": {
+      "order_id": "ORD-00921",
+      "customer_name": "Priya Malik",
+      "customer_email": "bad-email",
+      "order_date": "2026/06/08",
+      "quantity": "12",
+      "unit_price": "368.32",
+      "amount": "-25.00",
+      "status": "bogus",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 922,
+    "row_index": 920,
     "record_id": "ORD-00921",
     "column": "amount",
     "error_code": "NEGATIVE_AMOUNT",
     "reason": "'amount' must be >= 0 (got -25.0)",
-    "original_value": "-25.00"
+    "original_value": "-25.00",
+    "raw_payload": {
+      "order_id": "ORD-00921",
+      "customer_name": "Priya Malik",
+      "customer_email": "bad-email",
+      "order_date": "2026/06/08",
+      "quantity": "12",
+      "unit_price": "368.32",
+      "amount": "-25.00",
+      "status": "bogus",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 922,
+    "row_index": 920,
     "record_id": "ORD-00921",
     "column": "status",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
-    "original_value": "bogus"
+    "original_value": "bogus",
+    "raw_payload": {
+      "order_id": "ORD-00921",
+      "customer_name": "Priya Malik",
+      "customer_email": "bad-email",
+      "order_date": "2026/06/08",
+      "quantity": "12",
+      "unit_price": "368.32",
+      "amount": "-25.00",
+      "status": "bogus",
+      "currency": "EUR"
+    }
   },
   {
     "row_number": 942,
+    "row_index": 940,
     "record_id": "ORD-00941",
     "column": "order_date",
     "error_code": "INVALID_DATE",
     "reason": "Unrecognized or impossible calendar date in 'order_date'",
-    "original_value": "2026-02-30"
+    "original_value": "2026-02-30",
+    "raw_payload": {
+      "order_id": "ORD-00941",
+      "customer_name": "Hamza Hassan",
+      "customer_email": "hamza.hassan.941@example.com",
+      "order_date": "2026-02-30",
+      "quantity": "0",
+      "unit_price": "308.21",
+      "amount": "2465.68",
+      "status": "paid",
+      "currency": "ZZZ"
+    }
   },
   {
     "row_number": 942,
+    "row_index": 940,
     "record_id": "ORD-00941",
     "column": "quantity",
     "error_code": "INVALID_RANGE",
     "reason": "'quantity' must be >= 1 (got 0)",
-    "original_value": "0"
+    "original_value": "0",
+    "raw_payload": {
+      "order_id": "ORD-00941",
+      "customer_name": "Hamza Hassan",
+      "customer_email": "hamza.hassan.941@example.com",
+      "order_date": "2026-02-30",
+      "quantity": "0",
+      "unit_price": "308.21",
+      "amount": "2465.68",
+      "status": "paid",
+      "currency": "ZZZ"
+    }
   },
   {
     "row_number": 942,
+    "row_index": 940,
     "record_id": "ORD-00941",
     "column": "currency",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
-    "original_value": "ZZZ"
+    "original_value": "ZZZ",
+    "raw_payload": {
+      "order_id": "ORD-00941",
+      "customer_name": "Hamza Hassan",
+      "customer_email": "hamza.hassan.941@example.com",
+      "order_date": "2026-02-30",
+      "quantity": "0",
+      "unit_price": "308.21",
+      "amount": "2465.68",
+      "status": "paid",
+      "currency": "ZZZ"
+    }
   },
   {
     "row_number": 962,
+    "row_index": 960,
     "record_id": "ORD-00961",
     "column": "customer_name",
     "error_code": "MISSING_REQUIRED",
     "reason": "Required field 'customer_name' is missing or blank",
-    "original_value": ""
+    "original_value": "",
+    "raw_payload": {
+      "order_id": "ORD-00961",
+      "customer_name": "",
+      "customer_email": "x@y",
+      "order_date": "2030-01-01",
+      "quantity": "15",
+      "unit_price": "17.69",
+      "amount": "265.35",
+      "status": "refunded",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 962,
+    "row_index": 960,
     "record_id": "ORD-00961",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "x@y"
+    "original_value": "x@y",
+    "raw_payload": {
+      "order_id": "ORD-00961",
+      "customer_name": "",
+      "customer_email": "x@y",
+      "order_date": "2030-01-01",
+      "quantity": "15",
+      "unit_price": "17.69",
+      "amount": "265.35",
+      "status": "refunded",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 962,
+    "row_index": 960,
     "record_id": "ORD-00961",
     "column": "order_date",
     "error_code": "FUTURE_DATE",
     "reason": "Date 2030-01-01 is in the future (reference date: 2026-12-21)",
-    "original_value": "2030-01-01"
+    "original_value": "2030-01-01",
+    "raw_payload": {
+      "order_id": "ORD-00961",
+      "customer_name": "",
+      "customer_email": "x@y",
+      "order_date": "2030-01-01",
+      "quantity": "15",
+      "unit_price": "17.69",
+      "amount": "265.35",
+      "status": "refunded",
+      "currency": "AED"
+    }
   },
   {
     "row_number": 982,
+    "row_index": 980,
     "record_id": "ORD-00001",
     "column": "customer_email",
     "error_code": "INVALID_EMAIL",
     "reason": "Email format is invalid (expected user@domain.tld)",
-    "original_value": "no_at_sign"
+    "original_value": "no_at_sign",
+    "raw_payload": {
+      "order_id": "ORD-00001",
+      "customer_name": "José Patel",
+      "customer_email": "no_at_sign",
+      "order_date": "2026-03-17",
+      "quantity": "7",
+      "unit_price": "274.73",
+      "amount": "1923.11",
+      "status": "nope",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 982,
+    "row_index": 980,
     "record_id": "ORD-00001",
     "column": "status",
     "error_code": "INVALID_ENUM",
     "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
-    "original_value": "nope"
+    "original_value": "nope",
+    "raw_payload": {
+      "order_id": "ORD-00001",
+      "customer_name": "José Patel",
+      "customer_email": "no_at_sign",
+      "order_date": "2026-03-17",
+      "quantity": "7",
+      "unit_price": "274.73",
+      "amount": "1923.11",
+      "status": "nope",
+      "currency": "CAD"
+    }
   },
   {
     "row_number": 982,
+    "row_index": 980,
     "record_id": "ORD-00001",
     "column": "order_id",
     "error_code": "DUPLICATE_ID",
     "reason": "Duplicate order_id (first seen at row 2)",
-    "original_value": "ORD-00001"
+    "original_value": "ORD-00001",
+    "raw_payload": {
+      "order_id": "ORD-00001",
+      "customer_name": "José Patel",
+      "customer_email": "no_at_sign",
+      "order_date": "2026-03-17",
+      "quantity": "7",
+      "unit_price": "274.73",
+      "amount": "1923.11",
+      "status": "nope",
+      "currency": "CAD"
+    }
   }
 ]

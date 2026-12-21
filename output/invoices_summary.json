@@ -1,0 +1,69 @@
+{
+  "run_id": "20261221-172750-a3630c",
+  "toolkit_version": "1.1.0",
+  "timestamp_utc": "2026-12-21T17:27:50+00:00",
+  "input_file": "input\\invoices.csv",
+  "input_sha256": "e4dc75dd5662d01b600da58193d6554486e729fda3140c75b8c54c2a44b82aa7",
+  "config_sha256": "4631b07f5dfa30f87752108ead9edb42171032611bdaa4623162e3eebd54c349",
+  "file_format": "csv",
+  "encoding": "utf-8-sig",
+  "schema": "invoices",
+  "schema_version": "1.0.0",
+  "processing_mode": "in_memory",
+  "chunk_size": 0,
+  "chunks_processed": 1,
+  "duration_ms": 478.96,
+  "total_rows": 200,
+  "passed_rows": 180,
+  "failed_rows": 20,
+  "total_errors": 20,
+  "pass_rate_pct": 90.0,
+  "quality_score_before_pct": 90.0,
+  "quality_score_after_pct": 100.0,
+  "sla_calibration": {
+    "min_pass_rate_pct": 90.0,
+    "actual_pass_rate_pct": 90.0,
+    "sla_status": "PASS"
+  },
+  "error_breakdown_by_code": {
+    "AMOUNT_MISMATCH": 5,
+    "INVALID_EMAIL": 4,
+    "INVALID_DATE": 4,
+    "NEGATIVE_AMOUNT": 3,
+    "INVALID_ENUM": 2,
+    "DUPLICATE_ID": 1,
+    "MISSING_REQUIRED": 1
+  },
+  "error_breakdown_by_column": {
+    "total_amount": 5,
+    "billing_email": 4,
+    "issue_date": 4,
+    "tax_amount": 3,
+    "status": 2,
+    "invoice_id": 1,
+    "vendor_name": 1
+  },
+  "productivity_estimate": {
+    "is_estimate": true,
+    "methodology_note": "Estimated ROI based on configurable manual review baseline (20 s/row). Not measured human timing.",
+    "assumed_manual_seconds_per_row": 20.0,
+    "estimated_manual_minutes": 66.67,
+    "automated_seconds": 0.479,
+    "estimated_time_saved_pct": 99.988,
+    "estimated_speedup_factor": 8351.4
+  },
+  "invariants_verified": {
+    "total_eq_passed_plus_failed": true
+  },
+  "output_files": {
+    "clean": [
+      "output\\clean_invoices.csv",
+      "output\\clean_invoices.json"
+    ],
+    "exceptions": [
+      "exceptions\\invoices_errors.csv",
+      "exceptions\\invoices_errors.json"
+    ],
+    "log": "logs\\application.log"
+  }
+}

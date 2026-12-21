@@ -1,0 +1,34 @@
+{
+  "manifest_version": "1.0.0",
+  "run_id": "20261221-172746-2496f6",
+  "toolkit_version": "1.1.0",
+  "timestamp_utc": "2026-12-21T17:27:46+00:00",
+  "input_file": "input\\customers.json",
+  "input_sha256": "cdf28ca3c744b7c95e93812b2d03d8ef366350ca01a345abcaf050ceddf3086a",
+  "config_sha256": "4631b07f5dfa30f87752108ead9edb42171032611bdaa4623162e3eebd54c349",
+  "schema_name": "customers",
+  "schema_version": "1.0.0",
+  "processing_mode": "in_memory",
+  "chunk_size": 0,
+  "chunks_processed": 1,
+  "total_rows": 250,
+  "passed_rows": 225,
+  "failed_rows": 25,
+  "total_errors": 27,
+  "sla_status": "PASS",
+  "invariants_ok": true,
+  "artifacts": {
+    "clean": [
+      "output\\clean_customers.csv",
+      "output\\clean_customers.json"
+    ],
+    "exceptions": [
+      "exceptions\\customers_errors.csv",
+      "exceptions\\customers_errors.json"
+    ],
+    "summary_json": "output\\customers_summary.json",
+    "summary_md": "output\\customers_summary.md",
+    "html_report": "output\\customers_report.html",
+    "log": "logs\\application.log"
+  }
+}

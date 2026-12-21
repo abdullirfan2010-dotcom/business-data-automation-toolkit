@@ -1,0 +1,34 @@
+{
+  "manifest_version": "1.0.0",
+  "run_id": "20261221-172739-08f48c",
+  "toolkit_version": "1.1.0",
+  "timestamp_utc": "2026-12-21T17:27:40+00:00",
+  "input_file": "input\\orders.csv",
+  "input_sha256": "dafa6abae6f118144b7ddc7e45a127fd7020ce824c9c3ae0e5b27f1b9c96a8a0",
+  "config_sha256": "4631b07f5dfa30f87752108ead9edb42171032611bdaa4623162e3eebd54c349",
+  "schema_name": "orders",
+  "schema_version": "1.0.0",
+  "processing_mode": "in_memory",
+  "chunk_size": 0,
+  "chunks_processed": 1,
+  "total_rows": 1000,
+  "passed_rows": 920,
+  "failed_rows": 80,
+  "total_errors": 88,
+  "sla_status": "PASS",
+  "invariants_ok": true,
+  "artifacts": {
+    "clean": [
+      "output\\clean.csv",
+      "output\\clean.json"
+    ],
+    "exceptions": [
+      "output\\exceptions.csv",
+      "output\\exceptions.json"
+    ],
+    "summary_json": "output\\summary.json",
+    "summary_md": "output\\summary.md",
+    "html_report": "output\\report.html",
+    "log": "logs\\application.log"
+  }
+}

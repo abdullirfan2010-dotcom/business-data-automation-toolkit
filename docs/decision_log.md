@@ -38,3 +38,23 @@ This log records the key technical and design decisions made during the developm
 - **Context:** Operations managers prefer a visual summary instead of reading raw JSON, but corporate laptops or offline review environments may block external CDNs.
 - **Decision:** Render `--html-report` as a single standalone HTML file with inline CSS, HTML-escaped values (`html.escape()` to prevent XSS from malicious CSV cell payloads), and pure CSS bar charts.
 - **Consequences:** Opens instantly offline in any browser and safely handles untrusted cell contents such as `<script>` strings.
+
+## ADR-008: Declarative Schema-as-Config (`schemas/*.json`)
+- **Context:** Hardcoding `orders` and `customers` rules in Python forces code edits and redeployment whenever a team adds a new dataset (e.g., `invoices` or `shipments`).
+- **Decision:** Externalize field definitions, cross-field checks (`product_equals`, `sum_equals`), and derived analytics columns into versioned JSON files under `schemas/` (`DATAKIT_SCHEMA_DIR`). Prove extensibility by adding `schemas/invoices.json` with zero core Python modifications.
+- **Consequences:** Non-breaking rule changes and new datasets require only config review, and every run records the exact `schema_version`.
+
+## ADR-009: Idempotent Runs via SHA-256 Run Manifest (`run_manifest.json`)
+- **Context:** Re-running batch automation on unchanged files wastes compute and muddies audit trails.
+- **Decision:** Stream-hash every input file (`input_sha256`), fingerprint validation/transform settings (`config_sha256`), and persist a machine-readable `run_manifest.json`. With `--skip-if-unchanged`, matching hashes + existing artifacts skip reprocessing cleanly while returning exit code `0`.
+- **Consequences:** Enables reproducible audits and safe scheduled retries.
+
+## ADR-010: Honest ROI Labeling & SLA Calibration
+- **Context:** Claiming "333 minutes saved" without qualification can look overstated in a mentor review or viva.
+- **Decision:** Add a configurable SLA pass-rate target (`DATAKIT_SLA_MIN_PASS_RATE` → `PASS`/`BREACH`) and explicitly label productivity savings as **`EST. ROI`** with `is_estimate: true` and the assumed baseline (`20s/row`) inside JSON, Markdown, and HTML outputs.
+- **Consequences:** Keeps executive reporting credible and defensible during technical interviews.
+
+## ADR-011: Bounded-Memory Chunked CSV Processing with Cross-Chunk PK Tracking
+- **Context:** Loading very large CSV files fully into RAM can fail at 10×–100× scale, yet naive chunking breaks row numbers and misses duplicate IDs across chunk boundaries.
+- **Decision:** Implement `iter_csv_chunks()` with `--chunk-size` and thread a shared `seen_ids` dictionary + cumulative `row_number_offset` and `row_index_offset` across chunks.
+- **Consequences:** Chunked runs match in-memory results row-for-row (verified by automated parity test) while keeping per-chunk DataFrame memory bounded.

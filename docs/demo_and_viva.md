@@ -1,5 +1,25 @@
 # 5–7 Minute Demo Script, Viva Q&A & Portfolio Assets
 
+## Part 0: Ultra-Crisp 2-Minute Live Demo Flow (Mentor Quick Check)
+1. **0:00–0:30 — Run 3-schema pipeline (`orders`, `customers`, `invoices`):**
+   Show how one command handles CSV & JSON with zero code changes for `invoices`.
+2. **0:30–1:00 — Open `output/report.html` & `output/run_manifest.json`:**
+   Point out `SLA` badge, `Row Invariant: VERIFIED`, **`EST. ROI`** transparency badge, and SHA-256 manifest hashes.
+3. **1:00–1:30 — Show Exception Traceability & Chunked Idempotency:**
+   Open `exceptions/invoices_errors.json` (`row_index` + `raw_payload`), then run `--chunk-size 250 --skip-if-unchanged` twice to show instant idempotent skip.
+4. **1:30–2:00 — Run `pytest -v`:**
+   Highlight 23/23 passing tests, 100% defect recall across all 3 seeded datasets, and clean exit codes on empty/corrupt files.
+
+---
+
+## Problem → Action → Evidence → Result (PAER Interview Story)
+- **Problem:** Operations, Finance, and Analytics teams manually inspected messy CSV/JSON exports containing missing fields, bad emails, impossible dates, duplicate keys, and billing mismatches — slow, error-prone, and unauditable.
+- **Action:** Designed `datakit` (`v1.1.0`), a modular config-driven Python toolkit with declarative JSON Schema-as-Config (`orders`, `customers`, `invoices`), 12 validation codes, cross-field math checks, `raw_payload` exception capture, PII-redacted run-ID logging, SHA-256 idempotent run manifests, SLA calibration, chunked CSV streaming, and offline HTML dashboards.
+- **Evidence:** Verified 23 automated `pytest` tests (>91% coverage), exact 100% defect recall against seeded ground truth (`input/expected_defects.json` across 1,450 total rows), deterministic CLI exit codes (0/2/3/4/5), GitHub Actions CI, and in-memory vs chunked benchmarks (1k–50k rows).
+- **Result:** Clean datasets reach 100% rule compliance in milliseconds with auditable manifests and honest ROI estimates ready for production handoff.
+
+---
+
 ## Part 1: Live Demo Walkthrough (5–7 Minutes)
 
 ### Minute 0:00–1:00 — Problem & Business Value

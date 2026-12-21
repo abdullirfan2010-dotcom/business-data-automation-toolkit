@@ -1,0 +1,34 @@
+{
+  "manifest_version": "1.0.0",
+  "run_id": "20261221-172750-a3630c",
+  "toolkit_version": "1.1.0",
+  "timestamp_utc": "2026-12-21T17:27:50+00:00",
+  "input_file": "input\\invoices.csv",
+  "input_sha256": "e4dc75dd5662d01b600da58193d6554486e729fda3140c75b8c54c2a44b82aa7",
+  "config_sha256": "4631b07f5dfa30f87752108ead9edb42171032611bdaa4623162e3eebd54c349",
+  "schema_name": "invoices",
+  "schema_version": "1.0.0",
+  "processing_mode": "in_memory",
+  "chunk_size": 0,
+  "chunks_processed": 1,
+  "total_rows": 200,
+  "passed_rows": 180,
+  "failed_rows": 20,
+  "total_errors": 20,
+  "sla_status": "PASS",
+  "invariants_ok": true,
+  "artifacts": {
+    "clean": [
+      "output\\clean_invoices.csv",
+      "output\\clean_invoices.json"
+    ],
+    "exceptions": [
+      "exceptions\\invoices_errors.csv",
+      "exceptions\\invoices_errors.json"
+    ],
+    "summary_json": "output\\invoices_summary.json",
+    "summary_md": "output\\invoices_summary.md",
+    "html_report": "output\\invoices_report.html",
+    "log": "logs\\application.log"
+  }
+}

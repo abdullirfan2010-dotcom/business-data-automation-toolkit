@@ -1,0 +1,402 @@
+[
+  {
+    "row_number": 12,
+    "row_index": 10,
+    "record_id": "INV-0011",
+    "column": "total_amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "total_amount (3747.40) does not match subtotal + tax_amount (3722.40)",
+    "original_value": "3747.40",
+    "raw_payload": {
+      "invoice_id": "INV-0011",
+      "vendor_name": "Noah Ahmed Supplies",
+      "billing_email": "billing@noah.ahmed.s.example.com",
+      "issue_date": "2026-03-22",
+      "subtotal": "3236.87",
+      "tax_amount": "485.53",
+      "total_amount": "3747.40",
+      "status": "paid",
+      "currency": "GBP"
+    }
+  },
+  {
+    "row_number": 18,
+    "row_index": 16,
+    "record_id": "INV-0017",
+    "column": "total_amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "total_amount (858.87) does not match subtotal + tax_amount (833.87)",
+    "original_value": "858.87",
+    "raw_payload": {
+      "invoice_id": "INV-0017",
+      "vendor_name": "Liam Al-Mansoor Supplies",
+      "billing_email": "billing@liam.al-mans.example.com",
+      "issue_date": "2026-01-14",
+      "subtotal": "725.10",
+      "tax_amount": "108.77",
+      "total_amount": "858.87",
+      "status": "void",
+      "currency": "EUR"
+    }
+  },
+  {
+    "row_number": 24,
+    "row_index": 22,
+    "record_id": "INV-0023",
+    "column": "total_amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "total_amount (1750.77) does not match subtotal + tax_amount (1725.77)",
+    "original_value": "1750.77",
+    "raw_payload": {
+      "invoice_id": "INV-0023",
+      "vendor_name": "Bilal Ahmed Supplies",
+      "billing_email": "billing@bilal.ahmed.example.com",
+      "issue_date": "06/12/2025",
+      "subtotal": "1500.67",
+      "tax_amount": "225.10",
+      "total_amount": "1750.77",
+      "status": "draft",
+      "currency": "PKR"
+    }
+  },
+  {
+    "row_number": 30,
+    "row_index": 28,
+    "record_id": "INV-0029",
+    "column": "total_amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "total_amount (1100.68) does not match subtotal + tax_amount (1075.68)",
+    "original_value": "1100.68",
+    "raw_payload": {
+      "invoice_id": "INV-0029",
+      "vendor_name": "Noah Al-Mansoor Supplies",
+      "billing_email": "billing@noah.al-mans.example.com",
+      "issue_date": "2026-03-09",
+      "subtotal": "935.37",
+      "tax_amount": "140.31",
+      "total_amount": "1100.68",
+      "status": "paid",
+      "currency": "EUR"
+    }
+  },
+  {
+    "row_number": 36,
+    "row_index": 34,
+    "record_id": "INV-0035",
+    "column": "total_amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "total_amount (5285.36) does not match subtotal + tax_amount (5260.36)",
+    "original_value": "5285.36",
+    "raw_payload": {
+      "invoice_id": "INV-0035",
+      "vendor_name": "Zainab O'Brien Supplies",
+      "billing_email": "billing@zainab.obrie.example.com",
+      "issue_date": "2026-05-14",
+      "subtotal": "4574.23",
+      "tax_amount": "686.13",
+      "total_amount": "5285.36",
+      "status": "sent",
+      "currency": "GBP"
+    }
+  },
+  {
+    "row_number": 52,
+    "row_index": 50,
+    "record_id": "INV-0051",
+    "column": "billing_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "bad-invoice-email",
+    "raw_payload": {
+      "invoice_id": "INV-0051",
+      "vendor_name": "Lukas Hassan Supplies",
+      "billing_email": "bad-invoice-email",
+      "issue_date": "2026-01-03",
+      "subtotal": "4902.61",
+      "tax_amount": "735.39",
+      "total_amount": "5638.00",
+      "status": "paid",
+      "currency": "PKR"
+    }
+  },
+  {
+    "row_number": 57,
+    "row_index": 55,
+    "record_id": "INV-0056",
+    "column": "billing_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "bad-invoice-email",
+    "raw_payload": {
+      "invoice_id": "INV-0056",
+      "vendor_name": "José Al-Mansoor Supplies",
+      "billing_email": "bad-invoice-email",
+      "issue_date": "2026-03-13",
+      "subtotal": "1737.98",
+      "tax_amount": "260.70",
+      "total_amount": "1998.68",
+      "status": "draft",
+      "currency": "USD"
+    }
+  },
+  {
+    "row_number": 62,
+    "row_index": 60,
+    "record_id": "INV-0061",
+    "column": "billing_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "bad-invoice-email",
+    "raw_payload": {
+      "invoice_id": "INV-0061",
+      "vendor_name": "Priya García Supplies",
+      "billing_email": "bad-invoice-email",
+      "issue_date": "2025/12/11",
+      "subtotal": "2423.57",
+      "tax_amount": "363.54",
+      "total_amount": "2787.11",
+      "status": "sent",
+      "currency": "AED"
+    }
+  },
+  {
+    "row_number": 67,
+    "row_index": 65,
+    "record_id": "INV-0066",
+    "column": "billing_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "bad-invoice-email",
+    "raw_payload": {
+      "invoice_id": "INV-0066",
+      "vendor_name": "Liam Al-Mansoor Supplies",
+      "billing_email": "bad-invoice-email",
+      "issue_date": "21-12-2025",
+      "subtotal": "2709.10",
+      "tax_amount": "406.36",
+      "total_amount": "3115.46",
+      "status": "draft",
+      "currency": "EUR"
+    }
+  },
+  {
+    "row_number": 87,
+    "row_index": 85,
+    "record_id": "INV-0086",
+    "column": "issue_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'issue_date'",
+    "original_value": "2026-02-30",
+    "raw_payload": {
+      "invoice_id": "INV-0086",
+      "vendor_name": "Usman Bennett Supplies",
+      "billing_email": "billing@usman.bennet.example.com",
+      "issue_date": "2026-02-30",
+      "subtotal": "1411.52",
+      "tax_amount": "211.73",
+      "total_amount": "1623.25",
+      "status": "void",
+      "currency": "USD"
+    }
+  },
+  {
+    "row_number": 92,
+    "row_index": 90,
+    "record_id": "INV-0091",
+    "column": "issue_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'issue_date'",
+    "original_value": "2026-02-30",
+    "raw_payload": {
+      "invoice_id": "INV-0091",
+      "vendor_name": "Noah Malik Supplies",
+      "billing_email": "billing@noah.malik.s.example.com",
+      "issue_date": "2026-02-30",
+      "subtotal": "4569.62",
+      "tax_amount": "685.44",
+      "total_amount": "5255.06",
+      "status": "sent",
+      "currency": "PKR"
+    }
+  },
+  {
+    "row_number": 97,
+    "row_index": 95,
+    "record_id": "INV-0096",
+    "column": "issue_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'issue_date'",
+    "original_value": "2026-02-30",
+    "raw_payload": {
+      "invoice_id": "INV-0096",
+      "vendor_name": "Zainab Sheikh Supplies",
+      "billing_email": "billing@zainab.sheik.example.com",
+      "issue_date": "2026-02-30",
+      "subtotal": "1577.66",
+      "tax_amount": "236.65",
+      "total_amount": "1814.31",
+      "status": "paid",
+      "currency": "GBP"
+    }
+  },
+  {
+    "row_number": 102,
+    "row_index": 100,
+    "record_id": "INV-0101",
+    "column": "issue_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'issue_date'",
+    "original_value": "2026-02-30",
+    "raw_payload": {
+      "invoice_id": "INV-0101",
+      "vendor_name": "Hira O'Brien Supplies",
+      "billing_email": "billing@hira.obrien.example.com",
+      "issue_date": "2026-02-30",
+      "subtotal": "3497.76",
+      "tax_amount": "524.66",
+      "total_amount": "4022.42",
+      "status": "void",
+      "currency": "GBP"
+    }
+  },
+  {
+    "row_number": 122,
+    "row_index": 120,
+    "record_id": "INV-0121",
+    "column": "tax_amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'tax_amount' must be >= 0 (got -15.0)",
+    "original_value": "-15.00",
+    "raw_payload": {
+      "invoice_id": "INV-0121",
+      "vendor_name": "Hamza Ahmed Supplies",
+      "billing_email": "billing@hamza.ahmed.example.com",
+      "issue_date": "2026/03/14",
+      "subtotal": "3055.63",
+      "tax_amount": "-15.00",
+      "total_amount": "3513.97",
+      "status": "paid",
+      "currency": "USD"
+    }
+  },
+  {
+    "row_number": 127,
+    "row_index": 125,
+    "record_id": "INV-0126",
+    "column": "tax_amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'tax_amount' must be >= 0 (got -15.0)",
+    "original_value": "-15.00",
+    "raw_payload": {
+      "invoice_id": "INV-0126",
+      "vendor_name": "Liam Patel Supplies",
+      "billing_email": "billing@liam.patel.s.example.com",
+      "issue_date": "26/04/2026",
+      "subtotal": "1640.91",
+      "tax_amount": "-15.00",
+      "total_amount": "1887.05",
+      "status": "paid",
+      "currency": "EUR"
+    }
+  },
+  {
+    "row_number": 132,
+    "row_index": 130,
+    "record_id": "INV-0131",
+    "column": "tax_amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'tax_amount' must be >= 0 (got -15.0)",
+    "original_value": "-15.00",
+    "raw_payload": {
+      "invoice_id": "INV-0131",
+      "vendor_name": "Priya Al-Mansoor Supplies",
+      "billing_email": "billing@priya.al-man.example.com",
+      "issue_date": "2026-05-12",
+      "subtotal": "1761.20",
+      "tax_amount": "-15.00",
+      "total_amount": "2025.38",
+      "status": "void",
+      "currency": "PKR"
+    }
+  },
+  {
+    "row_number": 152,
+    "row_index": 150,
+    "record_id": "INV-0151",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: draft, overdue, paid, sent, void)",
+    "original_value": "archived",
+    "raw_payload": {
+      "invoice_id": "INV-0151",
+      "vendor_name": "Fatima García Supplies",
+      "billing_email": "billing@fatima.garci.example.com",
+      "issue_date": "14/12/2025",
+      "subtotal": "2311.96",
+      "tax_amount": "346.79",
+      "total_amount": "2658.75",
+      "status": "archived",
+      "currency": "EUR"
+    }
+  },
+  {
+    "row_number": 157,
+    "row_index": 155,
+    "record_id": "INV-0156",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: draft, overdue, paid, sent, void)",
+    "original_value": "archived",
+    "raw_payload": {
+      "invoice_id": "INV-0156",
+      "vendor_name": "Zainab Müller Supplies",
+      "billing_email": "billing@zainab.mulle.example.com",
+      "issue_date": "26-Dec-2025",
+      "subtotal": "4933.20",
+      "tax_amount": "739.98",
+      "total_amount": "5673.18",
+      "status": "archived",
+      "currency": "USD"
+    }
+  },
+  {
+    "row_number": 177,
+    "row_index": 175,
+    "record_id": "INV-0001",
+    "column": "invoice_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate invoice_id (first seen at row 2)",
+    "original_value": "INV-0001",
+    "raw_payload": {
+      "invoice_id": "INV-0001",
+      "vendor_name": "Zainab Sheikh Supplies",
+      "billing_email": "billing@zainab.sheik.example.com",
+      "issue_date": "2026-03-07",
+      "subtotal": "4889.04",
+      "tax_amount": "733.36",
+      "total_amount": "5622.40",
+      "status": "overdue",
+      "currency": "GBP"
+    }
+  },
+  {
+    "row_number": 192,
+    "row_index": 190,
+    "record_id": "INV-0191",
+    "column": "vendor_name",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'vendor_name' is missing or blank",
+    "original_value": "",
+    "raw_payload": {
+      "invoice_id": "INV-0191",
+      "vendor_name": "",
+      "billing_email": "billing@ayesha.patel.example.com",
+      "issue_date": "2026/06/09",
+      "subtotal": "2638.18",
+      "tax_amount": "395.73",
+      "total_amount": "3033.91",
+      "status": "sent",
+      "currency": "EUR"
+    }
+  }
+]
