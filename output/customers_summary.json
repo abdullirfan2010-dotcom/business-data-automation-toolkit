@@ -1,0 +1,56 @@
+{
+  "run_id": "20261221-163557-7e8e41",
+  "timestamp_utc": "2026-12-21T16:35:57+00:00",
+  "input_file": "input\\customers.json",
+  "file_format": "json",
+  "encoding": "utf-8-sig",
+  "schema": "customers",
+  "duration_ms": 76.65,
+  "total_rows": 250,
+  "passed_rows": 225,
+  "failed_rows": 25,
+  "total_errors": 27,
+  "pass_rate_pct": 90.0,
+  "quality_score_before_pct": 90.0,
+  "quality_score_after_pct": 100.0,
+  "error_breakdown_by_code": {
+    "INVALID_EMAIL": 6,
+    "NEGATIVE_AMOUNT": 5,
+    "INVALID_DATE": 4,
+    "INVALID_ENUM": 4,
+    "FUTURE_DATE": 3,
+    "DUPLICATE_ID": 2,
+    "INVALID_PHONE": 2,
+    "MISSING_REQUIRED": 1
+  },
+  "error_breakdown_by_column": {
+    "signup_date": 7,
+    "email": 6,
+    "credit_limit": 5,
+    "status": 4,
+    "customer_id": 2,
+    "phone": 2,
+    "full_name": 1
+  },
+  "productivity_estimate": {
+    "assumed_manual_seconds_per_row": 20.0,
+    "estimated_manual_minutes": 83.33,
+    "automated_seconds": 0.0766,
+    "estimated_time_saved_pct": 99.9985,
+    "estimated_speedup_factor": 65234.8
+  },
+  "invariants_verified": {
+    "total_eq_passed_plus_failed": true
+  },
+  "output_files": {
+    "clean": [
+      "output\\clean_customers.csv",
+      "output\\clean_customers.json"
+    ],
+    "exceptions": [
+      "exceptions\\customers_errors.csv",
+      "exceptions\\customers_errors.json"
+    ],
+    "log": "logs\\application.log"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "run_id": "20261221-163555-80ddae",
+  "timestamp_utc": "2026-12-21T16:35:55+00:00",
+  "input_file": "input\\orders.csv",
+  "file_format": "csv",
+  "encoding": "utf-8-sig",
+  "schema": "orders",
+  "duration_ms": 215.02,
+  "total_rows": 1000,
+  "passed_rows": 920,
+  "failed_rows": 80,
+  "total_errors": 88,
+  "pass_rate_pct": 92.0,
+  "quality_score_before_pct": 92.0,
+  "quality_score_after_pct": 100.0,
+  "error_breakdown_by_code": {
+    "INVALID_EMAIL": 13,
+    "MISSING_REQUIRED": 11,
+    "INVALID_DATE": 11,
+    "NEGATIVE_AMOUNT": 11,
+    "INVALID_ENUM": 11,
+    "FUTURE_DATE": 9,
+    "DUPLICATE_ID": 7,
+    "INVALID_TYPE": 6,
+    "AMOUNT_MISMATCH": 6,
+    "INVALID_RANGE": 3
+  },
+  "error_breakdown_by_column": {
+    "order_date": 20,
+    "customer_email": 17,
+    "amount": 14,
+    "order_id": 10,
+    "quantity": 7,
+    "status": 6,
+    "unit_price": 5,
+    "currency": 5,
+    "customer_name": 4
+  },
+  "productivity_estimate": {
+    "assumed_manual_seconds_per_row": 20.0,
+    "estimated_manual_minutes": 333.33,
+    "automated_seconds": 0.215,
+    "estimated_time_saved_pct": 99.9989,
+    "estimated_speedup_factor": 93014.0
+  },
+  "invariants_verified": {
+    "total_eq_passed_plus_failed": true
+  },
+  "output_files": {
+    "clean": [
+      "output\\clean.csv",
+      "output\\clean.json"
+    ],
+    "exceptions": [
+      "output\\exceptions.csv",
+      "output\\exceptions.json"
+    ],
+    "log": "logs\\application.log"
+  }
+}

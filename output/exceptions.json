@@ -1,0 +1,706 @@
+[
+  {
+    "row_number": 12,
+    "record_id": "ORD-00011",
+    "column": "customer_email",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_email' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 19,
+    "record_id": "ORD-00018",
+    "column": "customer_name",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_name' is missing or blank",
+    "original_value": "   "
+  },
+  {
+    "row_number": 26,
+    "record_id": "<row:26>",
+    "column": "order_id",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'order_id' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 33,
+    "record_id": "ORD-00032",
+    "column": "customer_email",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_email' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 40,
+    "record_id": "ORD-00039",
+    "column": "customer_name",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_name' is missing or blank",
+    "original_value": "   "
+  },
+  {
+    "row_number": 47,
+    "record_id": "<row:47>",
+    "column": "order_id",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'order_id' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 54,
+    "record_id": "ORD-00053",
+    "column": "customer_email",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_email' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 61,
+    "record_id": "ORD-00060",
+    "column": "customer_name",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_name' is missing or blank",
+    "original_value": "   "
+  },
+  {
+    "row_number": 68,
+    "record_id": "<row:68>",
+    "column": "order_id",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'order_id' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 75,
+    "record_id": "ORD-00074",
+    "column": "customer_email",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_email' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 122,
+    "record_id": "ORD-00121",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "not-an-email"
+  },
+  {
+    "row_number": 127,
+    "record_id": "ORD-00126",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "alice@missingtld"
+  },
+  {
+    "row_number": 132,
+    "record_id": "ORD-00131",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email contains whitespace or consecutive dots",
+    "original_value": "bob..smith@example.com"
+  },
+  {
+    "row_number": 137,
+    "record_id": "ORD-00136",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "@example.com"
+  },
+  {
+    "row_number": 142,
+    "record_id": "ORD-00141",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email contains whitespace or consecutive dots",
+    "original_value": "alice smith@example.com"
+  },
+  {
+    "row_number": 147,
+    "record_id": "ORD-00146",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "user@.example.com"
+  },
+  {
+    "row_number": 152,
+    "record_id": "ORD-00151",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "user@domain."
+  },
+  {
+    "row_number": 157,
+    "record_id": "ORD-00156",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "plainaddress"
+  },
+  {
+    "row_number": 162,
+    "record_id": "ORD-00161",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "double@@example.com"
+  },
+  {
+    "row_number": 167,
+    "record_id": "ORD-00166",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email contains whitespace or consecutive dots",
+    "original_value": "bad@host..com"
+  },
+  {
+    "row_number": 212,
+    "record_id": "ORD-00211",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "2026-02-30"
+  },
+  {
+    "row_number": 218,
+    "record_id": "ORD-00217",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "2026-13-01"
+  },
+  {
+    "row_number": 224,
+    "record_id": "ORD-00223",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "32/01/2026"
+  },
+  {
+    "row_number": 230,
+    "record_id": "ORD-00229",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "not-a-date"
+  },
+  {
+    "row_number": 236,
+    "record_id": "ORD-00235",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "2026/00/10"
+  },
+  {
+    "row_number": 242,
+    "record_id": "ORD-00241",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "99-99-9999"
+  },
+  {
+    "row_number": 248,
+    "record_id": "ORD-00247",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "2025-04-31"
+  },
+  {
+    "row_number": 254,
+    "record_id": "ORD-00253",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "yesterday"
+  },
+  {
+    "row_number": 260,
+    "record_id": "ORD-00259",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "2026-02-29"
+  },
+  {
+    "row_number": 266,
+    "record_id": "ORD-00265",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "13/13/2026"
+  },
+  {
+    "row_number": 312,
+    "record_id": "ORD-00311",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-01-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-01-15"
+  },
+  {
+    "row_number": 317,
+    "record_id": "ORD-00316",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-02-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-02-15"
+  },
+  {
+    "row_number": 322,
+    "record_id": "ORD-00321",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-03-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-03-15"
+  },
+  {
+    "row_number": 327,
+    "record_id": "ORD-00326",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-04-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-04-15"
+  },
+  {
+    "row_number": 332,
+    "record_id": "ORD-00331",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-05-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-05-15"
+  },
+  {
+    "row_number": 337,
+    "record_id": "ORD-00336",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-06-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-06-15"
+  },
+  {
+    "row_number": 342,
+    "record_id": "ORD-00341",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-07-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-07-15"
+  },
+  {
+    "row_number": 347,
+    "record_id": "ORD-00346",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2029-08-15 is in the future (reference date: 2026-12-21)",
+    "original_value": "2029-08-15"
+  },
+  {
+    "row_number": 402,
+    "record_id": "ORD-00401",
+    "column": "amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'amount' must be >= 0 (got -10.5)",
+    "original_value": "-10.50"
+  },
+  {
+    "row_number": 408,
+    "record_id": "ORD-00407",
+    "column": "unit_price",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'unit_price' must be >= 0 (got -5.0)",
+    "original_value": "-5.00"
+  },
+  {
+    "row_number": 414,
+    "record_id": "ORD-00413",
+    "column": "amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'amount' must be >= 0 (got -12.5)",
+    "original_value": "-12.50"
+  },
+  {
+    "row_number": 420,
+    "record_id": "ORD-00419",
+    "column": "unit_price",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'unit_price' must be >= 0 (got -5.0)",
+    "original_value": "-5.00"
+  },
+  {
+    "row_number": 426,
+    "record_id": "ORD-00425",
+    "column": "amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'amount' must be >= 0 (got -14.5)",
+    "original_value": "-14.50"
+  },
+  {
+    "row_number": 432,
+    "record_id": "ORD-00431",
+    "column": "unit_price",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'unit_price' must be >= 0 (got -5.0)",
+    "original_value": "-5.00"
+  },
+  {
+    "row_number": 438,
+    "record_id": "ORD-00437",
+    "column": "amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'amount' must be >= 0 (got -16.5)",
+    "original_value": "-16.50"
+  },
+  {
+    "row_number": 444,
+    "record_id": "ORD-00443",
+    "column": "unit_price",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'unit_price' must be >= 0 (got -5.0)",
+    "original_value": "-5.00"
+  },
+  {
+    "row_number": 450,
+    "record_id": "ORD-00449",
+    "column": "amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'amount' must be >= 0 (got -18.5)",
+    "original_value": "-18.50"
+  },
+  {
+    "row_number": 456,
+    "record_id": "ORD-00455",
+    "column": "unit_price",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'unit_price' must be >= 0 (got -5.0)",
+    "original_value": "-5.00"
+  },
+  {
+    "row_number": 512,
+    "record_id": "ORD-00511",
+    "column": "quantity",
+    "error_code": "INVALID_RANGE",
+    "reason": "'quantity' must be >= 1 (got 0)",
+    "original_value": "0"
+  },
+  {
+    "row_number": 519,
+    "record_id": "ORD-00518",
+    "column": "quantity",
+    "error_code": "INVALID_TYPE",
+    "reason": "Expected a numeric value for 'quantity'",
+    "original_value": "two"
+  },
+  {
+    "row_number": 526,
+    "record_id": "ORD-00525",
+    "column": "quantity",
+    "error_code": "INVALID_TYPE",
+    "reason": "Expected a whole integer for 'quantity'",
+    "original_value": "2.5"
+  },
+  {
+    "row_number": 533,
+    "record_id": "ORD-00532",
+    "column": "amount",
+    "error_code": "INVALID_TYPE",
+    "reason": "Expected a numeric value for 'amount'",
+    "original_value": "ABC"
+  },
+  {
+    "row_number": 540,
+    "record_id": "ORD-00539",
+    "column": "quantity",
+    "error_code": "INVALID_RANGE",
+    "reason": "'quantity' must be >= 1 (got 0)",
+    "original_value": "0"
+  },
+  {
+    "row_number": 547,
+    "record_id": "ORD-00546",
+    "column": "quantity",
+    "error_code": "INVALID_TYPE",
+    "reason": "Expected a numeric value for 'quantity'",
+    "original_value": "two"
+  },
+  {
+    "row_number": 554,
+    "record_id": "ORD-00553",
+    "column": "quantity",
+    "error_code": "INVALID_TYPE",
+    "reason": "Expected a whole integer for 'quantity'",
+    "original_value": "2.5"
+  },
+  {
+    "row_number": 561,
+    "record_id": "ORD-00560",
+    "column": "amount",
+    "error_code": "INVALID_TYPE",
+    "reason": "Expected a numeric value for 'amount'",
+    "original_value": "ABC"
+  },
+  {
+    "row_number": 612,
+    "record_id": "ORD-00611",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
+    "original_value": "unknown_state"
+  },
+  {
+    "row_number": 618,
+    "record_id": "ORD-00617",
+    "column": "currency",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
+    "original_value": "XYZ"
+  },
+  {
+    "row_number": 624,
+    "record_id": "ORD-00623",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
+    "original_value": "unknown_state"
+  },
+  {
+    "row_number": 630,
+    "record_id": "ORD-00629",
+    "column": "currency",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
+    "original_value": "XYZ"
+  },
+  {
+    "row_number": 636,
+    "record_id": "ORD-00635",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
+    "original_value": "unknown_state"
+  },
+  {
+    "row_number": 642,
+    "record_id": "ORD-00641",
+    "column": "currency",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
+    "original_value": "XYZ"
+  },
+  {
+    "row_number": 648,
+    "record_id": "ORD-00647",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
+    "original_value": "unknown_state"
+  },
+  {
+    "row_number": 654,
+    "record_id": "ORD-00653",
+    "column": "currency",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
+    "original_value": "XYZ"
+  },
+  {
+    "row_number": 712,
+    "record_id": "ORD-00001",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 2)",
+    "original_value": "ORD-00001"
+  },
+  {
+    "row_number": 717,
+    "record_id": "ORD-00002",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 3)",
+    "original_value": "ORD-00002"
+  },
+  {
+    "row_number": 722,
+    "record_id": "ORD-00003",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 4)",
+    "original_value": "ORD-00003"
+  },
+  {
+    "row_number": 727,
+    "record_id": "ORD-00004",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 5)",
+    "original_value": "ORD-00004"
+  },
+  {
+    "row_number": 732,
+    "record_id": "ORD-00005",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 6)",
+    "original_value": "ORD-00005"
+  },
+  {
+    "row_number": 737,
+    "record_id": "ORD-00006",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 7)",
+    "original_value": "ORD-00006"
+  },
+  {
+    "row_number": 812,
+    "record_id": "ORD-00811",
+    "column": "amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "amount (3258.00) does not match quantity * unit_price (3243.00)",
+    "original_value": "3258.00"
+  },
+  {
+    "row_number": 818,
+    "record_id": "ORD-00817",
+    "column": "amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "amount (2672.88) does not match quantity * unit_price (2657.88)",
+    "original_value": "2672.88"
+  },
+  {
+    "row_number": 824,
+    "record_id": "ORD-00823",
+    "column": "amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "amount (4466.10) does not match quantity * unit_price (4451.10)",
+    "original_value": "4466.10"
+  },
+  {
+    "row_number": 830,
+    "record_id": "ORD-00829",
+    "column": "amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "amount (889.95) does not match quantity * unit_price (874.95)",
+    "original_value": "889.95"
+  },
+  {
+    "row_number": 836,
+    "record_id": "ORD-00835",
+    "column": "amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "amount (3222.27) does not match quantity * unit_price (3207.27)",
+    "original_value": "3222.27"
+  },
+  {
+    "row_number": 842,
+    "record_id": "ORD-00841",
+    "column": "amount",
+    "error_code": "AMOUNT_MISMATCH",
+    "reason": "amount (109.56) does not match quantity * unit_price (94.56)",
+    "original_value": "109.56"
+  },
+  {
+    "row_number": 922,
+    "record_id": "ORD-00921",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "bad-email"
+  },
+  {
+    "row_number": 922,
+    "record_id": "ORD-00921",
+    "column": "amount",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'amount' must be >= 0 (got -25.0)",
+    "original_value": "-25.00"
+  },
+  {
+    "row_number": 922,
+    "record_id": "ORD-00921",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
+    "original_value": "bogus"
+  },
+  {
+    "row_number": 942,
+    "record_id": "ORD-00941",
+    "column": "order_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'order_date'",
+    "original_value": "2026-02-30"
+  },
+  {
+    "row_number": 942,
+    "record_id": "ORD-00941",
+    "column": "quantity",
+    "error_code": "INVALID_RANGE",
+    "reason": "'quantity' must be >= 1 (got 0)",
+    "original_value": "0"
+  },
+  {
+    "row_number": 942,
+    "record_id": "ORD-00941",
+    "column": "currency",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",
+    "original_value": "ZZZ"
+  },
+  {
+    "row_number": 962,
+    "record_id": "ORD-00961",
+    "column": "customer_name",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'customer_name' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 962,
+    "record_id": "ORD-00961",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "x@y"
+  },
+  {
+    "row_number": 962,
+    "record_id": "ORD-00961",
+    "column": "order_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2030-01-01 is in the future (reference date: 2026-12-21)",
+    "original_value": "2030-01-01"
+  },
+  {
+    "row_number": 982,
+    "record_id": "ORD-00001",
+    "column": "customer_email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "no_at_sign"
+  },
+  {
+    "row_number": 982,
+    "record_id": "ORD-00001",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",
+    "original_value": "nope"
+  },
+  {
+    "row_number": 982,
+    "record_id": "ORD-00001",
+    "column": "order_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate order_id (first seen at row 2)",
+    "original_value": "ORD-00001"
+  }
+]

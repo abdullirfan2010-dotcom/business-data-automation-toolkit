@@ -1,0 +1,218 @@
+[
+  {
+    "row_number": 6,
+    "record_id": "CUST-0006",
+    "column": "email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "broken-email-0"
+  },
+  {
+    "row_number": 10,
+    "record_id": "CUST-0010",
+    "column": "email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "broken-email-1"
+  },
+  {
+    "row_number": 14,
+    "record_id": "CUST-0014",
+    "column": "email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "broken-email-2"
+  },
+  {
+    "row_number": 18,
+    "record_id": "CUST-0018",
+    "column": "email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "broken-email-3"
+  },
+  {
+    "row_number": 22,
+    "record_id": "CUST-0022",
+    "column": "email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "broken-email-4"
+  },
+  {
+    "row_number": 36,
+    "record_id": "CUST-0036",
+    "column": "credit_limit",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'credit_limit' must be >= 0 (got -100.0)",
+    "original_value": "-100"
+  },
+  {
+    "row_number": 41,
+    "record_id": "CUST-0041",
+    "column": "credit_limit",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'credit_limit' must be >= 0 (got -200.0)",
+    "original_value": "-200"
+  },
+  {
+    "row_number": 46,
+    "record_id": "CUST-0046",
+    "column": "credit_limit",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'credit_limit' must be >= 0 (got -300.0)",
+    "original_value": "-300"
+  },
+  {
+    "row_number": 51,
+    "record_id": "CUST-0051",
+    "column": "credit_limit",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'credit_limit' must be >= 0 (got -400.0)",
+    "original_value": "-400"
+  },
+  {
+    "row_number": 71,
+    "record_id": "CUST-0071",
+    "column": "signup_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'signup_date'",
+    "original_value": "2026-02-30"
+  },
+  {
+    "row_number": 76,
+    "record_id": "CUST-0076",
+    "column": "signup_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'signup_date'",
+    "original_value": "2026-02-30"
+  },
+  {
+    "row_number": 81,
+    "record_id": "CUST-0081",
+    "column": "signup_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'signup_date'",
+    "original_value": "2026-02-30"
+  },
+  {
+    "row_number": 86,
+    "record_id": "CUST-0086",
+    "column": "signup_date",
+    "error_code": "INVALID_DATE",
+    "reason": "Unrecognized or impossible calendar date in 'signup_date'",
+    "original_value": "2026-02-30"
+  },
+  {
+    "row_number": 106,
+    "record_id": "CUST-0106",
+    "column": "signup_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2031-08-20 is in the future (reference date: 2026-12-21)",
+    "original_value": "2031-08-20"
+  },
+  {
+    "row_number": 111,
+    "record_id": "CUST-0111",
+    "column": "signup_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2031-08-20 is in the future (reference date: 2026-12-21)",
+    "original_value": "2031-08-20"
+  },
+  {
+    "row_number": 116,
+    "record_id": "CUST-0116",
+    "column": "signup_date",
+    "error_code": "FUTURE_DATE",
+    "reason": "Date 2031-08-20 is in the future (reference date: 2026-12-21)",
+    "original_value": "2031-08-20"
+  },
+  {
+    "row_number": 141,
+    "record_id": "CUST-0141",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: active, inactive, suspended, vip)",
+    "original_value": "archived_unknown"
+  },
+  {
+    "row_number": 146,
+    "record_id": "CUST-0146",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: active, inactive, suspended, vip)",
+    "original_value": "archived_unknown"
+  },
+  {
+    "row_number": 151,
+    "record_id": "CUST-0151",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: active, inactive, suspended, vip)",
+    "original_value": "archived_unknown"
+  },
+  {
+    "row_number": 176,
+    "record_id": "CUST-0001",
+    "column": "customer_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate customer_id (first seen at row 1)",
+    "original_value": "CUST-0001"
+  },
+  {
+    "row_number": 181,
+    "record_id": "CUST-0002",
+    "column": "customer_id",
+    "error_code": "DUPLICATE_ID",
+    "reason": "Duplicate customer_id (first seen at row 2)",
+    "original_value": "CUST-0002"
+  },
+  {
+    "row_number": 201,
+    "record_id": "CUST-0201",
+    "column": "phone",
+    "error_code": "INVALID_PHONE",
+    "reason": "Phone number format is invalid (expected 7-15 digits)",
+    "original_value": "123"
+  },
+  {
+    "row_number": 206,
+    "record_id": "CUST-0206",
+    "column": "phone",
+    "error_code": "INVALID_PHONE",
+    "reason": "Phone number format is invalid (expected 7-15 digits)",
+    "original_value": "123"
+  },
+  {
+    "row_number": 226,
+    "record_id": "CUST-0226",
+    "column": "full_name",
+    "error_code": "MISSING_REQUIRED",
+    "reason": "Required field 'full_name' is missing or blank",
+    "original_value": ""
+  },
+  {
+    "row_number": 241,
+    "record_id": "CUST-0241",
+    "column": "email",
+    "error_code": "INVALID_EMAIL",
+    "reason": "Email format is invalid (expected user@domain.tld)",
+    "original_value": "bad@@x.com"
+  },
+  {
+    "row_number": 241,
+    "record_id": "CUST-0241",
+    "column": "credit_limit",
+    "error_code": "NEGATIVE_AMOUNT",
+    "reason": "'credit_limit' must be >= 0 (got -50.0)",
+    "original_value": "-50"
+  },
+  {
+    "row_number": 241,
+    "record_id": "CUST-0241",
+    "column": "status",
+    "error_code": "INVALID_ENUM",
+    "reason": "Invalid value for 'status' (allowed: active, inactive, suspended, vip)",
+    "original_value": "ghost"
+  }
+]

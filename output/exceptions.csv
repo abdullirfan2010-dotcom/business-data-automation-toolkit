@@ -1,0 +1,89 @@
+row_number,record_id,column,error_code,reason,original_value
+12,ORD-00011,customer_email,MISSING_REQUIRED,Required field 'customer_email' is missing or blank,
+19,ORD-00018,customer_name,MISSING_REQUIRED,Required field 'customer_name' is missing or blank,   
+26,<row:26>,order_id,MISSING_REQUIRED,Required field 'order_id' is missing or blank,
+33,ORD-00032,customer_email,MISSING_REQUIRED,Required field 'customer_email' is missing or blank,
+40,ORD-00039,customer_name,MISSING_REQUIRED,Required field 'customer_name' is missing or blank,   
+47,<row:47>,order_id,MISSING_REQUIRED,Required field 'order_id' is missing or blank,
+54,ORD-00053,customer_email,MISSING_REQUIRED,Required field 'customer_email' is missing or blank,
+61,ORD-00060,customer_name,MISSING_REQUIRED,Required field 'customer_name' is missing or blank,   
+68,<row:68>,order_id,MISSING_REQUIRED,Required field 'order_id' is missing or blank,
+75,ORD-00074,customer_email,MISSING_REQUIRED,Required field 'customer_email' is missing or blank,
+122,ORD-00121,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),not-an-email
+127,ORD-00126,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),alice@missingtld
+132,ORD-00131,customer_email,INVALID_EMAIL,Email contains whitespace or consecutive dots,bob..smith@example.com
+137,ORD-00136,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),@example.com
+142,ORD-00141,customer_email,INVALID_EMAIL,Email contains whitespace or consecutive dots,alice smith@example.com
+147,ORD-00146,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),user@.example.com
+152,ORD-00151,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),user@domain.
+157,ORD-00156,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),plainaddress
+162,ORD-00161,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),double@@example.com
+167,ORD-00166,customer_email,INVALID_EMAIL,Email contains whitespace or consecutive dots,bad@host..com
+212,ORD-00211,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',2026-02-30
+218,ORD-00217,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',2026-13-01
+224,ORD-00223,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',32/01/2026
+230,ORD-00229,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',not-a-date
+236,ORD-00235,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',2026/00/10
+242,ORD-00241,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',99-99-9999
+248,ORD-00247,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',2025-04-31
+254,ORD-00253,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',yesterday
+260,ORD-00259,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',2026-02-29
+266,ORD-00265,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',13/13/2026
+312,ORD-00311,order_date,FUTURE_DATE,Date 2029-01-15 is in the future (reference date: 2026-12-21),2029-01-15
+317,ORD-00316,order_date,FUTURE_DATE,Date 2029-02-15 is in the future (reference date: 2026-12-21),2029-02-15
+322,ORD-00321,order_date,FUTURE_DATE,Date 2029-03-15 is in the future (reference date: 2026-12-21),2029-03-15
+327,ORD-00326,order_date,FUTURE_DATE,Date 2029-04-15 is in the future (reference date: 2026-12-21),2029-04-15
+332,ORD-00331,order_date,FUTURE_DATE,Date 2029-05-15 is in the future (reference date: 2026-12-21),2029-05-15
+337,ORD-00336,order_date,FUTURE_DATE,Date 2029-06-15 is in the future (reference date: 2026-12-21),2029-06-15
+342,ORD-00341,order_date,FUTURE_DATE,Date 2029-07-15 is in the future (reference date: 2026-12-21),2029-07-15
+347,ORD-00346,order_date,FUTURE_DATE,Date 2029-08-15 is in the future (reference date: 2026-12-21),2029-08-15
+402,ORD-00401,amount,NEGATIVE_AMOUNT,'amount' must be >= 0 (got -10.5),-10.50
+408,ORD-00407,unit_price,NEGATIVE_AMOUNT,'unit_price' must be >= 0 (got -5.0),-5.00
+414,ORD-00413,amount,NEGATIVE_AMOUNT,'amount' must be >= 0 (got -12.5),-12.50
+420,ORD-00419,unit_price,NEGATIVE_AMOUNT,'unit_price' must be >= 0 (got -5.0),-5.00
+426,ORD-00425,amount,NEGATIVE_AMOUNT,'amount' must be >= 0 (got -14.5),-14.50
+432,ORD-00431,unit_price,NEGATIVE_AMOUNT,'unit_price' must be >= 0 (got -5.0),-5.00
+438,ORD-00437,amount,NEGATIVE_AMOUNT,'amount' must be >= 0 (got -16.5),-16.50
+444,ORD-00443,unit_price,NEGATIVE_AMOUNT,'unit_price' must be >= 0 (got -5.0),-5.00
+450,ORD-00449,amount,NEGATIVE_AMOUNT,'amount' must be >= 0 (got -18.5),-18.50
+456,ORD-00455,unit_price,NEGATIVE_AMOUNT,'unit_price' must be >= 0 (got -5.0),-5.00
+512,ORD-00511,quantity,INVALID_RANGE,'quantity' must be >= 1 (got 0),0
+519,ORD-00518,quantity,INVALID_TYPE,Expected a numeric value for 'quantity',two
+526,ORD-00525,quantity,INVALID_TYPE,Expected a whole integer for 'quantity',2.5
+533,ORD-00532,amount,INVALID_TYPE,Expected a numeric value for 'amount',ABC
+540,ORD-00539,quantity,INVALID_RANGE,'quantity' must be >= 1 (got 0),0
+547,ORD-00546,quantity,INVALID_TYPE,Expected a numeric value for 'quantity',two
+554,ORD-00553,quantity,INVALID_TYPE,Expected a whole integer for 'quantity',2.5
+561,ORD-00560,amount,INVALID_TYPE,Expected a numeric value for 'amount',ABC
+612,ORD-00611,status,INVALID_ENUM,"Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",unknown_state
+618,ORD-00617,currency,INVALID_ENUM,"Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",XYZ
+624,ORD-00623,status,INVALID_ENUM,"Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",unknown_state
+630,ORD-00629,currency,INVALID_ENUM,"Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",XYZ
+636,ORD-00635,status,INVALID_ENUM,"Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",unknown_state
+642,ORD-00641,currency,INVALID_ENUM,"Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",XYZ
+648,ORD-00647,status,INVALID_ENUM,"Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",unknown_state
+654,ORD-00653,currency,INVALID_ENUM,"Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",XYZ
+712,ORD-00001,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 2),ORD-00001
+717,ORD-00002,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 3),ORD-00002
+722,ORD-00003,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 4),ORD-00003
+727,ORD-00004,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 5),ORD-00004
+732,ORD-00005,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 6),ORD-00005
+737,ORD-00006,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 7),ORD-00006
+812,ORD-00811,amount,AMOUNT_MISMATCH,amount (3258.00) does not match quantity * unit_price (3243.00),3258.00
+818,ORD-00817,amount,AMOUNT_MISMATCH,amount (2672.88) does not match quantity * unit_price (2657.88),2672.88
+824,ORD-00823,amount,AMOUNT_MISMATCH,amount (4466.10) does not match quantity * unit_price (4451.10),4466.10
+830,ORD-00829,amount,AMOUNT_MISMATCH,amount (889.95) does not match quantity * unit_price (874.95),889.95
+836,ORD-00835,amount,AMOUNT_MISMATCH,amount (3222.27) does not match quantity * unit_price (3207.27),3222.27
+842,ORD-00841,amount,AMOUNT_MISMATCH,amount (109.56) does not match quantity * unit_price (94.56),109.56
+922,ORD-00921,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),bad-email
+922,ORD-00921,amount,NEGATIVE_AMOUNT,'amount' must be >= 0 (got -25.0),-25.00
+922,ORD-00921,status,INVALID_ENUM,"Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",bogus
+942,ORD-00941,order_date,INVALID_DATE,Unrecognized or impossible calendar date in 'order_date',2026-02-30
+942,ORD-00941,quantity,INVALID_RANGE,'quantity' must be >= 1 (got 0),0
+942,ORD-00941,currency,INVALID_ENUM,"Invalid value for 'currency' (allowed: aed, cad, eur, gbp, inr, pkr, usd)",ZZZ
+962,ORD-00961,customer_name,MISSING_REQUIRED,Required field 'customer_name' is missing or blank,
+962,ORD-00961,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),x@y
+962,ORD-00961,order_date,FUTURE_DATE,Date 2030-01-01 is in the future (reference date: 2026-12-21),2030-01-01
+982,ORD-00001,customer_email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),no_at_sign
+982,ORD-00001,status,INVALID_ENUM,"Invalid value for 'status' (allowed: cancelled, delivered, paid, pending, refunded, shipped)",nope
+982,ORD-00001,order_id,DUPLICATE_ID,Duplicate order_id (first seen at row 2),ORD-00001

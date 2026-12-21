@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataKit Report — 20261221-163557-7e8e41</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --accent: #0f766e;
+    --accent-soft: #ccfbf1;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --ok: #15803d;
+    --ok-soft: #dcfce7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .container { max-width: 1120px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+  .pill {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+  .pill.ok { background: var(--ok-soft); color: var(--ok); }
+  .pill.err { background: var(--danger-soft); color: var(--danger); }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+  .kpi-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .kpi-value { font-size: 1.9rem; font-weight: 700; margin-top: 4px; }
+  .kpi-sub { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+  .progress {
+    height: 14px;
+    border-radius: 999px;
+    background: var(--danger-soft);
+    overflow: hidden;
+    margin: 10px 0 6px;
+    display: flex;
+  }
+  .progress-pass { background: var(--accent); height: 100%; }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 820px) { .two-col { grid-template-columns: 1fr; } }
+  h2 { margin: 0 0 14px; font-size: 1.05rem; }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 165px 1fr 48px;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+  }
+  .bar-label { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; }
+  .bar-track { background: #f1f5f9; height: 12px; border-radius: 6px; overflow: hidden; }
+  .bar-fill { background: var(--danger); height: 100%; border-radius: 6px; }
+  .bar-count { text-align: right; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); background: #f9fafb; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+  .badge { background: var(--danger-soft); color: var(--danger); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.74rem; padding: 2px 6px; border-radius: 4px; font-weight: 600; white-space: nowrap; }
+  .muted { color: var(--muted); font-size: 0.85rem; }
+  .table-wrap { overflow-x: auto; }
+  footer { margin-top: 24px; color: var(--muted); font-size: 0.8rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>Business Data Automation Toolkit — Audit Report</h1>
+      <div class="subtitle">
+        Run ID: <code>20261221-163557-7e8e41</code> &middot;
+        Input: <code>input\customers.json</code> &middot;
+        Schema: <code>customers</code> &middot;
+        2026-12-21T16:35:57+00:00
+      </div>
+    </div>
+    <span class="pill ok">Row Invariant: VERIFIED</span>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <div class="kpi-label">Total Rows</div>
+      <div class="kpi-value">250</div>
+      <div class="kpi-sub">Processed in 76.7 ms</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Passed (Clean)</div>
+      <div class="kpi-value" style="color:var(--accent)">225</div>
+      <div class="kpi-sub">90.00% pass rate</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Failed (Rejected)</div>
+      <div class="kpi-value" style="color:var(--danger)">25</div>
+      <div class="kpi-sub">27 total rule violations</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Est. Manual Time Saved</div>
+      <div class="kpi-value">83.3 min</div>
+      <div class="kpi-sub">~65,235x faster (20s/row baseline)</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:20px;">
+    <h2>Quality Score: Before vs. After</h2>
+    <div class="progress">
+      <div class="progress-pass" style="width:90.00%"></div>
+    </div>
+    <div style="display:flex; justify-content:space-between; font-size:0.84rem; color:var(--muted);">
+      <span>Raw Input Quality: <strong>90.00%</strong> (225 clean)</span>
+      <span>Rejected for Remediation: <strong>10.00%</strong> (25 rows)</span>
+      <span>Clean Output Quality: <strong>100.00%</strong></span>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h2>Error Breakdown by Code</h2>
+      <div class="bar-row"><div class="bar-label">INVALID_EMAIL</div><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><div class="bar-count">6</div></div><div class="bar-row"><div class="bar-label">NEGATIVE_AMOUNT</div><div class="bar-track"><div class="bar-fill" style="width:83.3%"></div></div><div class="bar-count">5</div></div><div class="bar-row"><div class="bar-label">INVALID_DATE</div><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><div class="bar-count">4</div></div><div class="bar-row"><div class="bar-label">INVALID_ENUM</div><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><div class="bar-count">4</div></div><div class="bar-row"><div class="bar-label">FUTURE_DATE</div><div class="bar-track"><div class="bar-fill" style="width:50.0%"></div></div><div class="bar-count">3</div></div><div class="bar-row"><div class="bar-label">DUPLICATE_ID</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="bar-count">2</div></div><div class="bar-row"><div class="bar-label">INVALID_PHONE</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="bar-count">2</div></div><div class="bar-row"><div class="bar-label">MISSING_REQUIRED</div><div class="bar-track"><div class="bar-fill" style="width:16.7%"></div></div><div class="bar-count">1</div></div>
+    </div>
+    <div class="card">
+      <h2>Error Breakdown by Column</h2>
+      <table>
+        <thead><tr><th>Column</th><th style="text-align:right">Errors</th></tr></thead>
+        <tbody><tr><td><code>signup_date</code></td><td class='num'>7</td></tr><tr><td><code>email</code></td><td class='num'>6</td></tr><tr><td><code>credit_limit</code></td><td class='num'>5</td></tr><tr><td><code>status</code></td><td class='num'>4</td></tr><tr><td><code>customer_id</code></td><td class='num'>2</td></tr><tr><td><code>phone</code></td><td class='num'>2</td></tr><tr><td><code>full_name</code></td><td class='num'>1</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Exception Report Preview</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Row</th><th>Record ID</th><th>Column</th><th>Code</th><th>Reason</th><th>Original Value</th></tr>
+        </thead>
+        <tbody><tr><td class='num'>6</td><td><code>CUST-0006</code></td><td><code>email</code></td><td><span class='badge'>INVALID_EMAIL</span></td><td>Email format is invalid (expected user@domain.tld)</td><td><code>broken-email-0</code></td></tr><tr><td class='num'>10</td><td><code>CUST-0010</code></td><td><code>email</code></td><td><span class='badge'>INVALID_EMAIL</span></td><td>Email format is invalid (expected user@domain.tld)</td><td><code>broken-email-1</code></td></tr><tr><td class='num'>14</td><td><code>CUST-0014</code></td><td><code>email</code></td><td><span class='badge'>INVALID_EMAIL</span></td><td>Email format is invalid (expected user@domain.tld)</td><td><code>broken-email-2</code></td></tr><tr><td class='num'>18</td><td><code>CUST-0018</code></td><td><code>email</code></td><td><span class='badge'>INVALID_EMAIL</span></td><td>Email format is invalid (expected user@domain.tld)</td><td><code>broken-email-3</code></td></tr><tr><td class='num'>22</td><td><code>CUST-0022</code></td><td><code>email</code></td><td><span class='badge'>INVALID_EMAIL</span></td><td>Email format is invalid (expected user@domain.tld)</td><td><code>broken-email-4</code></td></tr><tr><td class='num'>36</td><td><code>CUST-0036</code></td><td><code>credit_limit</code></td><td><span class='badge'>NEGATIVE_AMOUNT</span></td><td>&#x27;credit_limit&#x27; must be &gt;= 0 (got -100.0)</td><td><code>-100</code></td></tr><tr><td class='num'>41</td><td><code>CUST-0041</code></td><td><code>credit_limit</code></td><td><span class='badge'>NEGATIVE_AMOUNT</span></td><td>&#x27;credit_limit&#x27; must be &gt;= 0 (got -200.0)</td><td><code>-200</code></td></tr><tr><td class='num'>46</td><td><code>CUST-0046</code></td><td><code>credit_limit</code></td><td><span class='badge'>NEGATIVE_AMOUNT</span></td><td>&#x27;credit_limit&#x27; must be &gt;= 0 (got -300.0)</td><td><code>-300</code></td></tr><tr><td class='num'>51</td><td><code>CUST-0051</code></td><td><code>credit_limit</code></td><td><span class='badge'>NEGATIVE_AMOUNT</span></td><td>&#x27;credit_limit&#x27; must be &gt;= 0 (got -400.0)</td><td><code>-400</code></td></tr><tr><td class='num'>71</td><td><code>CUST-0071</code></td><td><code>signup_date</code></td><td><span class='badge'>INVALID_DATE</span></td><td>Unrecognized or impossible calendar date in &#x27;signup_date&#x27;</td><td><code>2026-02-30</code></td></tr><tr><td class='num'>76</td><td><code>CUST-0076</code></td><td><code>signup_date</code></td><td><span class='badge'>INVALID_DATE</span></td><td>Unrecognized or impossible calendar date in &#x27;signup_date&#x27;</td><td><code>2026-02-30</code></td></tr><tr><td class='num'>81</td><td><code>CUST-0081</code></td><td><code>signup_date</code></td><td><span class='badge'>INVALID_DATE</span></td><td>Unrecognized or impossible calendar date in &#x27;signup_date&#x27;</td><td><code>2026-02-30</code></td></tr><tr><td class='num'>86</td><td><code>CUST-0086</code></td><td><code>signup_date</code></td><td><span class='badge'>INVALID_DATE</span></td><td>Unrecognized or impossible calendar date in &#x27;signup_date&#x27;</td><td><code>2026-02-30</code></td></tr><tr><td class='num'>106</td><td><code>CUST-0106</code></td><td><code>signup_date</code></td><td><span class='badge'>FUTURE_DATE</span></td><td>Date 2031-08-20 is in the future (reference date: 2026-12-21)</td><td><code>2031-08-20</code></td></tr><tr><td class='num'>111</td><td><code>CUST-0111</code></td><td><code>signup_date</code></td><td><span class='badge'>FUTURE_DATE</span></td><td>Date 2031-08-20 is in the future (reference date: 2026-12-21)</td><td><code>2031-08-20</code></td></tr><tr><td class='num'>116</td><td><code>CUST-0116</code></td><td><code>signup_date</code></td><td><span class='badge'>FUTURE_DATE</span></td><td>Date 2031-08-20 is in the future (reference date: 2026-12-21)</td><td><code>2031-08-20</code></td></tr><tr><td class='num'>141</td><td><code>CUST-0141</code></td><td><code>status</code></td><td><span class='badge'>INVALID_ENUM</span></td><td>Invalid value for &#x27;status&#x27; (allowed: active, inactive, suspended, vip)</td><td><code>archived_unknown</code></td></tr><tr><td class='num'>146</td><td><code>CUST-0146</code></td><td><code>status</code></td><td><span class='badge'>INVALID_ENUM</span></td><td>Invalid value for &#x27;status&#x27; (allowed: active, inactive, suspended, vip)</td><td><code>archived_unknown</code></td></tr><tr><td class='num'>151</td><td><code>CUST-0151</code></td><td><code>status</code></td><td><span class='badge'>INVALID_ENUM</span></td><td>Invalid value for &#x27;status&#x27; (allowed: active, inactive, suspended, vip)</td><td><code>archived_unknown</code></td></tr><tr><td class='num'>176</td><td><code>CUST-0001</code></td><td><code>customer_id</code></td><td><span class='badge'>DUPLICATE_ID</span></td><td>Duplicate customer_id (first seen at row 1)</td><td><code>CUST-0001</code></td></tr><tr><td class='num'>181</td><td><code>CUST-0002</code></td><td><code>customer_id</code></td><td><span class='badge'>DUPLICATE_ID</span></td><td>Duplicate customer_id (first seen at row 2)</td><td><code>CUST-0002</code></td></tr><tr><td class='num'>201</td><td><code>CUST-0201</code></td><td><code>phone</code></td><td><span class='badge'>INVALID_PHONE</span></td><td>Phone number format is invalid (expected 7-15 digits)</td><td><code>123</code></td></tr><tr><td class='num'>206</td><td><code>CUST-0206</code></td><td><code>phone</code></td><td><span class='badge'>INVALID_PHONE</span></td><td>Phone number format is invalid (expected 7-15 digits)</td><td><code>123</code></td></tr><tr><td class='num'>226</td><td><code>CUST-0226</code></td><td><code>full_name</code></td><td><span class='badge'>MISSING_REQUIRED</span></td><td>Required field &#x27;full_name&#x27; is missing or blank</td><td><code></code></td></tr><tr><td class='num'>241</td><td><code>CUST-0241</code></td><td><code>email</code></td><td><span class='badge'>INVALID_EMAIL</span></td><td>Email format is invalid (expected user@domain.tld)</td><td><code>bad@@x.com</code></td></tr><tr><td class='num'>241</td><td><code>CUST-0241</code></td><td><code>credit_limit</code></td><td><span class='badge'>NEGATIVE_AMOUNT</span></td><td>&#x27;credit_limit&#x27; must be &gt;= 0 (got -50.0)</td><td><code>-50</code></td></tr><tr><td class='num'>241</td><td><code>CUST-0241</code></td><td><code>status</code></td><td><span class='badge'>INVALID_ENUM</span></td><td>Invalid value for &#x27;status&#x27; (allowed: active, inactive, suspended, vip)</td><td><code>ghost</code></td></tr></tbody>
+      </table>
+    </div>
+    
+  </div>
+
+  <footer>
+    Generated by <strong>datakit v1.0.0</strong> &middot; Arrowstack Python Internship Project 1
+  </footer>
+</div>
+</body>
+</html>

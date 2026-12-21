@@ -1,0 +1,28 @@
+row_number,record_id,column,error_code,reason,original_value
+6,CUST-0006,email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),broken-email-0
+10,CUST-0010,email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),broken-email-1
+14,CUST-0014,email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),broken-email-2
+18,CUST-0018,email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),broken-email-3
+22,CUST-0022,email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),broken-email-4
+36,CUST-0036,credit_limit,NEGATIVE_AMOUNT,'credit_limit' must be >= 0 (got -100.0),-100
+41,CUST-0041,credit_limit,NEGATIVE_AMOUNT,'credit_limit' must be >= 0 (got -200.0),-200
+46,CUST-0046,credit_limit,NEGATIVE_AMOUNT,'credit_limit' must be >= 0 (got -300.0),-300
+51,CUST-0051,credit_limit,NEGATIVE_AMOUNT,'credit_limit' must be >= 0 (got -400.0),-400
+71,CUST-0071,signup_date,INVALID_DATE,Unrecognized or impossible calendar date in 'signup_date',2026-02-30
+76,CUST-0076,signup_date,INVALID_DATE,Unrecognized or impossible calendar date in 'signup_date',2026-02-30
+81,CUST-0081,signup_date,INVALID_DATE,Unrecognized or impossible calendar date in 'signup_date',2026-02-30
+86,CUST-0086,signup_date,INVALID_DATE,Unrecognized or impossible calendar date in 'signup_date',2026-02-30
+106,CUST-0106,signup_date,FUTURE_DATE,Date 2031-08-20 is in the future (reference date: 2026-12-21),2031-08-20
+111,CUST-0111,signup_date,FUTURE_DATE,Date 2031-08-20 is in the future (reference date: 2026-12-21),2031-08-20
+116,CUST-0116,signup_date,FUTURE_DATE,Date 2031-08-20 is in the future (reference date: 2026-12-21),2031-08-20
+141,CUST-0141,status,INVALID_ENUM,"Invalid value for 'status' (allowed: active, inactive, suspended, vip)",archived_unknown
+146,CUST-0146,status,INVALID_ENUM,"Invalid value for 'status' (allowed: active, inactive, suspended, vip)",archived_unknown
+151,CUST-0151,status,INVALID_ENUM,"Invalid value for 'status' (allowed: active, inactive, suspended, vip)",archived_unknown
+176,CUST-0001,customer_id,DUPLICATE_ID,Duplicate customer_id (first seen at row 1),CUST-0001
+181,CUST-0002,customer_id,DUPLICATE_ID,Duplicate customer_id (first seen at row 2),CUST-0002
+201,CUST-0201,phone,INVALID_PHONE,Phone number format is invalid (expected 7-15 digits),123
+206,CUST-0206,phone,INVALID_PHONE,Phone number format is invalid (expected 7-15 digits),123
+226,CUST-0226,full_name,MISSING_REQUIRED,Required field 'full_name' is missing or blank,
+241,CUST-0241,email,INVALID_EMAIL,Email format is invalid (expected user@domain.tld),bad@@x.com
+241,CUST-0241,credit_limit,NEGATIVE_AMOUNT,'credit_limit' must be >= 0 (got -50.0),-50
+241,CUST-0241,status,INVALID_ENUM,"Invalid value for 'status' (allowed: active, inactive, suspended, vip)",ghost
