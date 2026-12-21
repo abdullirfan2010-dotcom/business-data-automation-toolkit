@@ -1,0 +1,97 @@
+{
+  "name": "orders",
+  "version": "1.0.0",
+  "description": "E-commerce and retail order transactions schema.",
+  "primary_key": "order_id",
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "string",
+      "required": true,
+      "uppercase_on_transform": true
+    },
+    {
+      "name": "customer_name",
+      "type": "name",
+      "required": true
+    },
+    {
+      "name": "customer_email",
+      "type": "email",
+      "required": true,
+      "lowercase_on_transform": true
+    },
+    {
+      "name": "order_date",
+      "type": "date",
+      "required": true
+    },
+    {
+      "name": "quantity",
+      "type": "int",
+      "required": true,
+      "min_value": 1,
+      "max_value": 1000000
+    },
+    {
+      "name": "unit_price",
+      "type": "float",
+      "required": true,
+      "min_value": 0.0,
+      "max_value": 10000000.0,
+      "reject_negative_as": "NEGATIVE_AMOUNT"
+    },
+    {
+      "name": "amount",
+      "type": "float",
+      "required": true,
+      "min_value": 0.0,
+      "max_value": 100000000.0,
+      "reject_negative_as": "NEGATIVE_AMOUNT"
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "required": true,
+      "allowed_values": ["pending", "paid", "shipped", "delivered", "cancelled", "refunded"],
+      "lowercase_on_transform": true
+    },
+    {
+      "name": "currency",
+      "type": "enum",
+      "required": false,
+      "allowed_values": ["usd", "eur", "gbp", "pkr", "inr", "aed", "cad"],
+      "uppercase_on_transform": true,
+      "default_if_missing": "USD"
+    }
+  ],
+  "cross_field_checks": [
+    {
+      "kind": "product_equals",
+      "left": "quantity",
+      "right": "unit_price",
+      "target": "amount",
+      "tolerance": 0.02,
+      "error_code": "AMOUNT_MISMATCH"
+    }
+  ],
+  "derived_fields": [
+    {
+      "name": "computed_total",
+      "kind": "product",
+      "left": "quantity",
+      "right": "unit_price"
+    },
+    {
+      "name": "order_month",
+      "kind": "date_slice",
+      "source": "order_date",
+      "length": 7
+    },
+    {
+      "name": "is_high_value",
+      "kind": "gte_threshold",
+      "source": "amount"
+    }
+  ]
+}

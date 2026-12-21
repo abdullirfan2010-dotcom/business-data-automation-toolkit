@@ -1,0 +1,71 @@
+{
+  "name": "customers",
+  "version": "1.0.0",
+  "description": "CRM customer master records schema.",
+  "primary_key": "customer_id",
+  "fields": [
+    {
+      "name": "customer_id",
+      "type": "string",
+      "required": true,
+      "uppercase_on_transform": true
+    },
+    {
+      "name": "full_name",
+      "type": "name",
+      "required": true
+    },
+    {
+      "name": "email",
+      "type": "email",
+      "required": true,
+      "lowercase_on_transform": true
+    },
+    {
+      "name": "signup_date",
+      "type": "date",
+      "required": true
+    },
+    {
+      "name": "credit_limit",
+      "type": "float",
+      "required": true,
+      "min_value": 0.0,
+      "max_value": 10000000.0,
+      "reject_negative_as": "NEGATIVE_AMOUNT"
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "required": true,
+      "allowed_values": ["active", "inactive", "suspended", "vip"],
+      "lowercase_on_transform": true
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "required": false,
+      "uppercase_on_transform": true,
+      "default_if_missing": "UNKNOWN"
+    },
+    {
+      "name": "phone",
+      "type": "phone",
+      "required": false
+    }
+  ],
+  "cross_field_checks": [],
+  "derived_fields": [
+    {
+      "name": "signup_year",
+      "kind": "date_slice",
+      "source": "signup_date",
+      "length": 4
+    },
+    {
+      "name": "has_phone",
+      "kind": "non_empty_flag",
+      "source": "phone"
+    }
+  ]
+}

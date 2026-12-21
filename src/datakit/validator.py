@@ -1,12 +1,13 @@
-"""Schema-level and row-level data validation engine."""
+"""Schema-driven validation engine supporting full and chunked execution."""
 
 from __future__ import annotations
 
+import json
 import logging
 import math
 import re
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from typing import Any
 
@@ -60,20 +61,29 @@ class ExceptionRecord:
     """Single rule violation captured for traceability and remediation."""
 
     row_number: int
+    row_index: int
     record_id: str
     column: str
     error_code: str
     reason: str
     original_value: str
+    raw_payload: dict[str, str] = field(default_factory=dict)
 
-    def to_dict(self) -> dict[str, Any]:
+    def to_dict(self, *, serialize_payload: bool = False) -> dict[str, Any]:
+        payload_val: Any = (
+            json.dumps(self.raw_payload, ensure_ascii=False, separators=(",", ":"))
+            if serialize_payload
+            else self.raw_payload
+        )
         return {
             "row_number": self.row_number,
+            "row_index": self.row_index,
             "record_id": self.record_id,
             "column": self.column,
             "error_code": self.error_code,
             "reason": self.reason,
             "original_value": self.original_value,
+            "raw_payload": payload_val,
         }
 
 
@@ -144,10 +154,10 @@ def _validate_numeric(
     else:
         parsed = parsed_float
 
-    if parsed < 0 and rule.name in {"amount", "unit_price", "credit_limit"}:
+    if parsed < 0 and rule.reject_negative_as:
         return (
             None,
-            ERR_NEGATIVE_AMOUNT,
+            rule.reject_negative_as,
             f"'{rule.name}' must be >= 0 (got {parsed})",
         )
     if rule.min_value is not None and parsed < rule.min_value:
@@ -184,50 +194,62 @@ def validate_dataset(
     schema: DatasetSchema,
     *,
     row_number_offset: int = 2,
+    row_index_offset: int = 0,
     allow_future_dates: bool = False,
     reference_date: date | None = None,
+    seen_ids: dict[str, int] | None = None,
 ) -> ValidationResult:
-    """Validate all records in `df` against `schema` without stopping on partial failures."""
+    """Validate all records in `df` against `schema` without stopping on partial failures.
+
+    Pass a shared `seen_ids` dictionary when validating CSV chunks sequentially so
+    duplicate primary keys spanning chunk boundaries are still detected accurately.
+    """
     validate_required_columns(df, schema)
 
     today = reference_date or datetime.now(timezone.utc).date()
     exceptions: list[ExceptionRecord] = []
     valid_indices: list[int] = []
     failed_row_numbers: set[int] = set()
-    seen_ids: dict[str, int] = {}
+    pk_tracker = seen_ids if seen_ids is not None else {}
 
     pk_col = schema.primary_key
     active_rules = [rule for rule in schema.fields if rule.name in df.columns]
 
-    logger.info(
-        "Validating %d rows against schema '%s' (allow_future_dates=%s)",
+    logger.debug(
+        "Validating %d rows against schema '%s' v%s (offset=%d, allow_future_dates=%s)",
         len(df),
         schema.name,
+        schema.version,
+        row_number_offset,
         allow_future_dates,
     )
 
     records = df.to_dict(orient="records")
     for idx, row in enumerate(records):
         row_num = idx + row_number_offset
+        row_index = idx + row_index_offset
         row_errors: list[ExceptionRecord] = []
-        raw_pk = str(row.get(pk_col, "")).strip()
+        raw_payload = {str(k): "" if v is None else str(v) for k, v in row.items()}
+        raw_pk = raw_payload.get(pk_col, "").strip()
         record_id = raw_pk if raw_pk and not _is_missing(raw_pk) else f"<row:{row_num}>"
 
         parsed_numbers: dict[str, float | int] = {}
 
         for rule in active_rules:
-            raw_val = "" if row.get(rule.name) is None else str(row.get(rule.name))
+            raw_val = raw_payload.get(rule.name, "")
 
             if _is_missing(raw_val):
                 if rule.required:
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=ERR_MISSING_REQUIRED,
                             reason=f"Required field '{rule.name}' is missing or blank",
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
                 continue
@@ -236,11 +258,13 @@ def validate_dataset(
                 row_errors.append(
                     ExceptionRecord(
                         row_number=row_num,
+                        row_index=row_index,
                         record_id=record_id,
                         column=rule.name,
                         error_code=ERR_CONTROL_CHARS,
                         reason=f"Field '{rule.name}' contains non-printable control characters",
                         original_value=repr(raw_val),
+                        raw_payload=raw_payload,
                     )
                 )
                 continue
@@ -251,11 +275,13 @@ def validate_dataset(
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=ERR_INVALID_EMAIL,
                             reason=reason,
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
 
@@ -265,17 +291,20 @@ def validate_dataset(
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=ERR_INVALID_DATE,
                             reason=f"Unrecognized or impossible calendar date in '{rule.name}'",
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
                 elif not allow_future_dates and parsed_date > today:
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=ERR_FUTURE_DATE,
@@ -284,6 +313,7 @@ def validate_dataset(
                                 f"(reference date: {today.isoformat()})"
                             ),
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
 
@@ -293,11 +323,13 @@ def validate_dataset(
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=err_code,
                             reason=err_reason,
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
                 elif parsed_num is not None:
@@ -310,11 +342,13 @@ def validate_dataset(
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=ERR_INVALID_ENUM,
                             reason=f"Invalid value for '{rule.name}' (allowed: {allowed})",
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
 
@@ -324,55 +358,64 @@ def validate_dataset(
                     row_errors.append(
                         ExceptionRecord(
                             row_number=row_num,
+                            row_index=row_index,
                             record_id=record_id,
                             column=rule.name,
                             error_code=ERR_INVALID_PHONE,
                             reason="Phone number format is invalid (expected 7-15 digits)",
                             original_value=raw_val,
+                            raw_payload=raw_payload,
                         )
                     )
 
-        # Duplicate primary key check (case-insensitive, trimmed).
+        # Duplicate primary key check (case-insensitive, trimmed; supports cross-chunk tracker).
         if raw_pk and not _is_missing(raw_pk):
             canonical_pk = raw_pk.upper()
-            if canonical_pk in seen_ids:
-                first_row = seen_ids[canonical_pk]
+            if canonical_pk in pk_tracker:
+                first_row = pk_tracker[canonical_pk]
                 row_errors.append(
                     ExceptionRecord(
                         row_number=row_num,
+                        row_index=row_index,
                         record_id=record_id,
                         column=pk_col,
                         error_code=ERR_DUPLICATE_ID,
                         reason=f"Duplicate {pk_col} (first seen at row {first_row})",
                         original_value=raw_pk,
+                        raw_payload=raw_payload,
                     )
                 )
             else:
-                seen_ids[canonical_pk] = row_num
+                pk_tracker[canonical_pk] = row_num
 
-        # Cross-field billing check for orders: amount ~= quantity * unit_price.
-        if (
-            schema.check_order_total
-            and {"quantity", "unit_price", "amount"}.issubset(parsed_numbers)
-        ):
-            expected_total = float(parsed_numbers["quantity"]) * float(
-                parsed_numbers["unit_price"]
-            )
-            actual_amount = float(parsed_numbers["amount"])
-            if abs(expected_total - actual_amount) > 0.02:
-                row_errors.append(
-                    ExceptionRecord(
-                        row_number=row_num,
-                        record_id=record_id,
-                        column="amount",
-                        error_code=ERR_AMOUNT_MISMATCH,
-                        reason=(
-                            f"amount ({actual_amount:.2f}) does not match "
-                            f"quantity * unit_price ({expected_total:.2f})"
-                        ),
-                        original_value=str(row.get("amount", "")),
+        # Declarative cross-field checks from schema JSON config.
+        for check in schema.cross_field_checks:
+            if {check.left, check.right, check.target}.issubset(parsed_numbers):
+                left_val = float(parsed_numbers[check.left])
+                right_val = float(parsed_numbers[check.right])
+                actual_val = float(parsed_numbers[check.target])
+                if check.kind == "product_equals":
+                    expected = left_val * right_val
+                    expr = f"{check.left} * {check.right}"
+                else:
+                    expected = left_val + right_val
+                    expr = f"{check.left} + {check.right}"
+                if abs(expected - actual_val) > check.tolerance:
+                    row_errors.append(
+                        ExceptionRecord(
+                            row_number=row_num,
+                            row_index=row_index,
+                            record_id=record_id,
+                            column=check.target,
+                            error_code=check.error_code,
+                            reason=(
+                                f"{check.target} ({actual_val:.2f}) does not match "
+                                f"{expr} ({expected:.2f})"
+                            ),
+                            original_value=raw_payload.get(check.target, ""),
+                            raw_payload=raw_payload,
+                        )
                     )
-                )
 
         if row_errors:
             exceptions.extend(row_errors)
@@ -389,8 +432,8 @@ def validate_dataset(
     code_counts = dict(Counter(e.error_code for e in exceptions).most_common())
     col_counts = dict(Counter(e.column for e in exceptions).most_common())
 
-    logger.info(
-        "Validation finished: total=%d, passed=%d, failed=%d, total_errors=%d, invariant_ok=%s",
+    logger.debug(
+        "Batch validated: total=%d, passed=%d, failed=%d, total_errors=%d, invariant_ok=%s",
         total_rows,
         passed_rows,
         failed_rows,

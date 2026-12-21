@@ -1,4 +1,4 @@
-"""Data normalization and derived-field transformation for valid records."""
+"""Schema-driven normalization and derived-field transformation for valid records."""
 
 from __future__ import annotations
 
@@ -53,16 +53,12 @@ def transform_dataset(
     date_format: str = "%Y-%m-%d",
     high_value_threshold: float = 1000.0,
 ) -> pd.DataFrame:
-    """Standardize validated rows and enrich them with business-ready derived fields."""
+    """Standardize validated rows and enrich them with schema-declared derived fields."""
     if valid_df.empty:
         return valid_df.copy()
 
     df = valid_df.copy()
-    logger.info(
-        "Transforming %d valid rows for schema '%s'",
-        len(df),
-        schema.name,
-    )
+    logger.debug("Transforming %d valid rows for schema '%s'", len(df), schema.name)
 
     for rule in schema.fields:
         col = rule.name
@@ -113,16 +109,20 @@ def transform_dataset(
     extra_cols = [c for c in df.columns if c not in ordered_cols]
     df = df[ordered_cols + extra_cols]
 
-    # Derived analytics-ready fields.
-    if schema.name == "orders":
-        df["computed_total"] = (df["quantity"] * df["unit_price"]).round(2)
-        df["order_month"] = df["order_date"].astype(str).str.slice(0, 7)
-        df["is_high_value"] = df["amount"] >= high_value_threshold
-    elif schema.name == "customers":
-        df["signup_year"] = df["signup_date"].astype(str).str.slice(0, 4)
-        if "phone" in df.columns:
-            df["has_phone"] = df["phone"].astype(str).str.strip().ne("")
-        else:
-            df["has_phone"] = False
+    # Declarative derived analytics fields declared in schema JSON config.
+    for derived in schema.derived_fields:
+        if derived.kind == "product" and derived.left in df.columns and derived.right in df.columns:
+            df[derived.name] = (df[derived.left] * df[derived.right]).round(2)
+        elif derived.kind == "sum" and derived.left in df.columns and derived.right in df.columns:
+            df[derived.name] = (df[derived.left] + df[derived.right]).round(2)
+        elif derived.kind == "date_slice" and derived.source in df.columns:
+            df[derived.name] = df[derived.source].astype(str).str.slice(0, derived.length)
+        elif derived.kind == "gte_threshold" and derived.source in df.columns:
+            df[derived.name] = df[derived.source] >= high_value_threshold
+        elif derived.kind == "non_empty_flag":
+            if derived.source and derived.source in df.columns:
+                df[derived.name] = df[derived.source].astype(str).str.strip().ne("")
+            else:
+                df[derived.name] = False
 
     return df

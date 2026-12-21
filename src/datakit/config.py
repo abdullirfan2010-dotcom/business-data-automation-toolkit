@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -12,7 +14,6 @@ from dotenv import dotenv_values
 from datakit.exceptions import DataKitError
 
 VALID_LOG_LEVELS = {"DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"}
-VALID_SCHEMAS = {"auto", "orders", "customers"}
 
 
 def _parse_bool(raw: str | bool | None, default: bool) -> bool:
@@ -49,6 +50,24 @@ def _parse_float(raw: str | float | None, default: float, name: str) -> float:
     return value
 
 
+def _parse_int(raw: str | int | None, default: int, name: str) -> int:
+    if raw is None or (isinstance(raw, str) and not raw.strip()):
+        return default
+    try:
+        value = int(raw)
+    except ValueError as exc:
+        raise DataKitError(
+            f"Invalid integer configuration value for {name}: {raw!r}.",
+            hint="Provide a valid non-negative whole integer.",
+        ) from exc
+    if value < 0:
+        raise DataKitError(
+            f"Configuration value for {name} cannot be negative: {value}.",
+            hint="Provide a value >= 0.",
+        )
+    return value
+
+
 @dataclass(frozen=True)
 class Settings:
     """Resolved runtime configuration for a single datakit execution."""
@@ -57,6 +76,7 @@ class Settings:
     output_dir: Path = Path("output")
     exceptions_dir: Path | None = None
     log_dir: Path = Path("logs")
+    schema_dir: Path = Path("schemas")
     log_file: str = "application.log"
     log_level: str = "INFO"
     schema: str = "auto"
@@ -66,16 +86,31 @@ class Settings:
     date_format: str = "%Y-%m-%d"
     high_value_threshold: float = 1000.0
     manual_seconds_per_row: float = 20.0
+    sla_min_pass_rate: float = 90.0
+    chunk_size: int = 0
+    skip_if_unchanged: bool = False
     output_formats: tuple[str, ...] = field(default_factory=lambda: ("csv",))
     write_html_report: bool = False
     write_md_summary: bool = False
+
+    def config_fingerprint(self) -> str:
+        """Return a deterministic SHA-256 hash of validation & transform settings."""
+        payload = {
+            "allow_future_dates": self.allow_future_dates,
+            "date_format": self.date_format,
+            "high_value_threshold": self.high_value_threshold,
+            "sla_min_pass_rate": self.sla_min_pass_rate,
+            "output_formats": list(self.output_formats),
+        }
+        canonical = json.dumps(payload, sort_keys=True, separators=(",", ":"))
+        return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
 def load_settings(
     env_file: Path | str | None = None,
     overrides: dict[str, Any] | None = None,
 ) -> Settings:
-    """Load settings from `.env` (if present), process env vars, and CLI overrides."""
+    """Load settings from `.env` (isolated, without mutating os.environ), env vars, and CLI overrides."""
     file_env: dict[str, str | None] = {}
     if env_file is not None:
         env_path = Path(env_file)
@@ -106,17 +141,15 @@ def load_settings(
     schema = str(
         raw_overrides.get("schema") or _env("DATAKIT_SCHEMA", "auto")
     ).lower()
-    if schema not in VALID_SCHEMAS:
-        raise DataKitError(
-            f"Unsupported schema profile: {schema!r}.",
-            hint=f"Choose one of: {', '.join(sorted(VALID_SCHEMAS))}.",
-        )
 
     input_dir = Path(
         raw_overrides.get("input_dir") or _env("DATAKIT_INPUT_DIR", "input")
     )
     output_dir = Path(
         raw_overrides.get("output_dir") or _env("DATAKIT_OUTPUT_DIR", "output")
+    )
+    schema_dir = Path(
+        raw_overrides.get("schema_dir") or _env("DATAKIT_SCHEMA_DIR", "schemas")
     )
 
     exceptions_dir_val = raw_overrides.get("exceptions_dir")
@@ -170,6 +203,26 @@ def load_settings(
         default=20.0,
         name="DATAKIT_MANUAL_SECONDS_PER_ROW",
     )
+    sla_min_pass_rate = _parse_float(
+        raw_overrides.get("sla_min_pass_rate")
+        if "sla_min_pass_rate" in raw_overrides
+        else _env("DATAKIT_SLA_MIN_PASS_RATE"),
+        default=90.0,
+        name="DATAKIT_SLA_MIN_PASS_RATE",
+    )
+    if sla_min_pass_rate > 100.0:
+        raise DataKitError(
+            f"Configuration value for DATAKIT_SLA_MIN_PASS_RATE cannot exceed 100: {sla_min_pass_rate}.",
+            hint="Provide a percentage between 0 and 100.",
+        )
+
+    chunk_size = _parse_int(
+        raw_overrides.get("chunk_size")
+        if "chunk_size" in raw_overrides
+        else _env("DATAKIT_CHUNK_SIZE"),
+        default=0,
+        name="DATAKIT_CHUNK_SIZE",
+    )
 
     fmt_raw = raw_overrides.get("output_format", "csv")
     if fmt_raw == "both":
@@ -184,6 +237,7 @@ def load_settings(
         output_dir=output_dir,
         exceptions_dir=exceptions_dir,
         log_dir=log_dir,
+        schema_dir=schema_dir,
         log_file=log_file,
         log_level=log_level,
         schema=schema,
@@ -193,6 +247,9 @@ def load_settings(
         date_format=date_format,
         high_value_threshold=high_value_threshold,
         manual_seconds_per_row=manual_seconds_per_row,
+        sla_min_pass_rate=sla_min_pass_rate,
+        chunk_size=chunk_size,
+        skip_if_unchanged=bool(raw_overrides.get("skip_if_unchanged", False)),
         output_formats=output_formats,
         write_html_report=bool(raw_overrides.get("write_html_report", False)),
         write_md_summary=bool(raw_overrides.get("write_md_summary", False)),

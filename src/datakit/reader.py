@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Iterator
 import csv
 import json
 import logging
@@ -85,36 +86,40 @@ def _normalize_columns(df: pd.DataFrame) -> pd.DataFrame:
     return result
 
 
-def _read_csv(path: Path) -> LoadedDataset:
+def _validate_csv_header(path: Path) -> tuple[str, str]:
     text, encoding = _decode_text(path)
-
-    # Reject single-line files with no data or obviously broken quoting early.
     first_non_empty = next((ln for ln in text.splitlines() if ln.strip()), "")
     if not first_non_empty:
         raise EmptyInputError(f"CSV file contains no data: {path}")
 
-    try:
-        reader = csv.reader(text.splitlines())
-        header = next(reader, None)
-        if not header or all(not cell.strip() for cell in header):
+    reader = csv.reader(text.splitlines())
+    header = next(reader, None)
+    if not header or all(not cell.strip() for cell in header):
+        raise MalformedFileError(
+            f"CSV file is missing a valid header row: {path}",
+            hint="Add column names on the first line of the CSV file.",
+        )
+    seen_raw: set[str] = set()
+    for idx, col_name in enumerate(header):
+        cleaned_col = col_name.strip().lower()
+        if not cleaned_col:
             raise MalformedFileError(
-                f"CSV file is missing a valid header row: {path}",
-                hint="Add column names on the first line of the CSV file.",
+                f"Column #{idx + 1} has an empty or unnamed header.",
+                hint="Ensure every column in the CSV/JSON file has a non-empty header name.",
             )
-        seen_raw: set[str] = set()
-        for idx, col_name in enumerate(header):
-            cleaned_col = col_name.strip().lower()
-            if not cleaned_col:
-                raise MalformedFileError(
-                    f"Column #{idx + 1} has an empty or unnamed header.",
-                    hint="Ensure every column in the CSV/JSON file has a non-empty header name.",
-                )
-            if cleaned_col in seen_raw:
-                raise MalformedFileError(
-                    f"Duplicate header column detected: {cleaned_col!r}.",
-                    hint="Remove or rename duplicate column headers before running datakit.",
-                )
-            seen_raw.add(cleaned_col)
+        if cleaned_col in seen_raw:
+            raise MalformedFileError(
+                f"Duplicate header column detected: {cleaned_col!r}.",
+                hint="Remove or rename duplicate column headers before running datakit.",
+            )
+        seen_raw.add(cleaned_col)
+    return text, encoding
+
+
+def _read_csv(path: Path) -> LoadedDataset:
+    _text, encoding = _validate_csv_header(path)
+
+    try:
         df = pd.read_csv(
             path,
             dtype=str,
@@ -256,3 +261,57 @@ def read_dataset(path: Path | str) -> LoadedDataset:
         dataset.encoding,
     )
     return dataset
+
+
+def iter_csv_chunks(path: Path | str, chunk_size: int) -> Iterator[LoadedDataset]:
+    """Stream a CSV file in bounded DataFrame chunks while preserving exact Excel row offsets."""
+    file_path = Path(path)
+    if not file_path.exists():
+        raise InputFileError(f"Input file not found: {file_path}")
+    if file_path.is_dir():
+        raise InputFileError(f"Input path is a directory, not a file: {file_path}")
+    if file_path.suffix.lower() != ".csv":
+        raise UnsupportedFormatError(
+            f"Chunked streaming currently supports .csv files only (got {file_path.suffix!r})."
+        )
+    if chunk_size <= 0:
+        raise ValueError("chunk_size must be a positive integer")
+
+    _text, encoding = _validate_csv_header(file_path)
+    logger.info("Streaming CSV file in chunks of %d rows: %s", chunk_size, file_path)
+
+    offset = 2  # CSV header is row 1
+    yielded = 0
+    try:
+        chunks = pd.read_csv(
+            file_path,
+            dtype=str,
+            keep_default_na=False,
+            na_filter=False,
+            encoding=encoding,
+            skip_blank_lines=True,
+            chunksize=chunk_size,
+        )
+        for chunk in chunks:
+            norm = _normalize_columns(chunk)
+            if norm.empty:
+                continue
+            yielded += 1
+            yield LoadedDataset(
+                dataframe=norm,
+                source_path=file_path,
+                file_format="csv",
+                encoding=encoding,
+                row_number_offset=offset,
+            )
+            offset += len(norm)
+    except (pd.errors.ParserError, csv.Error) as exc:
+        raise MalformedFileError(f"Malformed CSV syntax in {file_path}: {exc}") from exc
+    except pd.errors.EmptyDataError as exc:
+        raise EmptyInputError(f"CSV file has no readable columns or rows: {file_path}") from exc
+
+    if yielded == 0:
+        raise EmptyInputError(
+            f"CSV file contains headers only and 0 data rows: {file_path}",
+            hint="Include at least one data record to process.",
+        )

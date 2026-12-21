@@ -1,0 +1,92 @@
+{
+  "name": "invoices",
+  "version": "1.0.0",
+  "description": "Accounts receivable invoice dataset — added purely via config with zero core code changes.",
+  "primary_key": "invoice_id",
+  "fields": [
+    {
+      "name": "invoice_id",
+      "type": "string",
+      "required": true,
+      "uppercase_on_transform": true
+    },
+    {
+      "name": "vendor_name",
+      "type": "name",
+      "required": true
+    },
+    {
+      "name": "billing_email",
+      "type": "email",
+      "required": true,
+      "lowercase_on_transform": true
+    },
+    {
+      "name": "issue_date",
+      "type": "date",
+      "required": true
+    },
+    {
+      "name": "subtotal",
+      "type": "float",
+      "required": true,
+      "min_value": 0.0,
+      "max_value": 100000000.0,
+      "reject_negative_as": "NEGATIVE_AMOUNT"
+    },
+    {
+      "name": "tax_amount",
+      "type": "float",
+      "required": true,
+      "min_value": 0.0,
+      "max_value": 50000000.0,
+      "reject_negative_as": "NEGATIVE_AMOUNT"
+    },
+    {
+      "name": "total_amount",
+      "type": "float",
+      "required": true,
+      "min_value": 0.0,
+      "max_value": 150000000.0,
+      "reject_negative_as": "NEGATIVE_AMOUNT"
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "required": true,
+      "allowed_values": ["draft", "sent", "paid", "overdue", "void"],
+      "lowercase_on_transform": true
+    },
+    {
+      "name": "currency",
+      "type": "enum",
+      "required": false,
+      "allowed_values": ["usd", "eur", "gbp", "pkr", "aed"],
+      "uppercase_on_transform": true,
+      "default_if_missing": "USD"
+    }
+  ],
+  "cross_field_checks": [
+    {
+      "kind": "sum_equals",
+      "left": "subtotal",
+      "right": "tax_amount",
+      "target": "total_amount",
+      "tolerance": 0.02,
+      "error_code": "AMOUNT_MISMATCH"
+    }
+  ],
+  "derived_fields": [
+    {
+      "name": "invoice_month",
+      "kind": "date_slice",
+      "source": "issue_date",
+      "length": 7
+    },
+    {
+      "name": "is_high_value",
+      "kind": "gte_threshold",
+      "source": "total_amount"
+    }
+  ]
+}
