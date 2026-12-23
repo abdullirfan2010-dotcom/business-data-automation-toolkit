@@ -144,6 +144,30 @@ python -m datakit input/orders.csv --out output --strict
 
 ---
 
+## BadDrop Interactive Dashboard (Obsidian & Electric Violet UI)
+
+A real-data React + TypeScript + Tailwind + Recharts companion dashboard lives in `meridian/` and visualizes the **actual outputs** of `datakit` (zero mock data):
+
+- **Overview** — dataset filter (`All / Orders / Customers / Invoices`), real KPIs, error breakdown bar chart, SLA health cards, and clickable recent exceptions
+- **Exceptions** — full explorer (`row_number`, `row_index`, `error_code`, `reason`, `raw_payload` JSON drawer), search, sorting, pagination & CSV export
+- **Clean Data** — standardized outputs highlighting derived analytics columns
+- **Schemas & Rules** — live viewer of declarative `schemas/*.json` configs
+- **Runs & Audit** — SHA-256 `run_manifest.json` cards, row invariants, honest `EST. ROI` note, and email PII masking toggle
+
+```bash
+# 1. Sync latest Python pipeline outputs into the dashboard bundle
+python scripts/sync_dashboard_data.py
+
+# 2. Run the BadDrop dashboard locally
+cd meridian
+npm install
+npm run dev
+```
+
+*(Note: By default `orders.csv` writes `output/clean.csv` & `output/exceptions.csv`; pass `--prefix orders` if you prefer `clean_orders.csv` & `orders_errors.csv`.)*
+
+---
+
 ## Testing & Benchmark
 
 ```bash

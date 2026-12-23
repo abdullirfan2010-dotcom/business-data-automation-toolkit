@@ -2,9 +2,9 @@
 
 ## 1. Project Overview
 - **Project:** Arrowstack Python Development 1-Month Internship — Project 1
-- **Package Name:** `datakit` (version `1.0.0`)
-- **Problem Statement:** Operations, Finance/Billing, and Data Analytics teams receive recurring CSV and JSON business extracts (orders, customers, sales) containing missing fields, malformed emails, impossible or future dates, negative amounts, billing mismatches, and duplicate IDs. Manual inspection in spreadsheets is slow, error-prone, and leaves no auditable trail.
-- **Objective:** Deliver a modular, configurable, tested Python CLI and library that ingests CSV/JSON files, validates every record against explicit schema rules, transforms valid rows into standardized analytics-ready formats, and produces traceable exception reports and run summaries.
+- **Package Name:** `datakit` (version `1.1.0`)
+- **Problem Statement:** Operations, Finance/Billing, and Data Analytics teams receive recurring CSV and JSON business extracts (orders, customers, invoices) containing missing fields, malformed emails, impossible or future dates, negative amounts, billing mismatches, and duplicate IDs. Manual inspection in spreadsheets is slow, error-prone, and leaves no auditable trail.
+- **Objective:** Deliver a modular, configurable, tested Python CLI and library that ingests CSV/JSON files, validates every record against explicit declarative JSON schemas, transforms valid rows into standardized analytics-ready formats, and produces traceable exception reports (`raw_payload`), SHA-256 run manifests, and visual dashboards.
 
 ## 2. Stakeholder Matrix & Enabled Decisions
 
