@@ -42,13 +42,6 @@ function ErrorCodeTooltip({ active, payload, label }: ErrorTooltipProps) {
   );
 }
 
-const SCOPE_OPTIONS: Array<{ id: DatasetScope; label: string }> = [
-  { id: 'all', label: 'All Datasets' },
-  { id: 'orders', label: 'Orders' },
-  { id: 'customers', label: 'Customers' },
-  { id: 'invoices', label: 'Invoices' },
-];
-
 export function OverviewView({
   datasets,
   allExceptions,
@@ -59,6 +52,10 @@ export function OverviewView({
   onViewAllExceptions,
 }: OverviewViewProps) {
   const [query, setQuery] = useState('');
+  const scopeOptions = useMemo(
+    () => [{ id: 'all', label: 'All Datasets' }, ...datasets.map((d) => ({ id: d.key, label: d.label }))],
+    [datasets]
+  );
 
   const activeBundles = useMemo(
     () => (scope === 'all' ? datasets : datasets.filter((d) => d.key === scope)),
@@ -141,7 +138,7 @@ export function OverviewView({
           role="group"
           aria-label="Filter by dataset"
         >
-          {SCOPE_OPTIONS.map((opt) => {
+          {scopeOptions.map((opt) => {
             const active = scope === opt.id;
             return (
               <button

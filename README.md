@@ -1,4 +1,4 @@
-# `datakit` — Business Data Automation Toolkit (`v1.1.0`)
+# `datakit` — Business Data Automation Toolkit & BadDrop Studio (`v1.2.0`)
 
 [![CI](https://github.com/YOUR_USERNAME/datakit/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/datakit/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
@@ -144,21 +144,25 @@ python -m datakit input/orders.csv --out output --strict
 
 ---
 
-## BadDrop Interactive Dashboard (Obsidian & Electric Violet UI)
+## BadDrop Interactive Dashboard & Data Studio (Obsidian & Electric Violet UI)
 
-A real-data React + TypeScript + Tailwind + Recharts companion dashboard lives in `meridian/` and visualizes the **actual outputs** of `datakit` (zero mock data):
+A real-data React + TypeScript + Tailwind + Recharts companion app powered by a **Python FastAPI backend** (`src/datakit/api.py`), living in `meridian/`:
 
-- **Overview** — dataset filter (`All / Orders / Customers / Invoices`), real KPIs, error breakdown bar chart, SLA health cards, and clickable recent exceptions
-- **Exceptions** — full explorer (`row_number`, `row_index`, `error_code`, `reason`, `raw_payload` JSON drawer), search, sorting, pagination & CSV export
-- **Clean Data** — standardized outputs highlighting derived analytics columns
-- **Schemas & Rules** — live viewer of declarative `schemas/*.json` configs
-- **Runs & Audit** — SHA-256 `run_manifest.json` cards, row invariants, honest `EST. ROI` note, and email PII masking toggle
+- **Overview, Exceptions, Clean Data, Schemas & Rules, Runs & Audit:** Live view of core datasets (`orders`, `customers`, `invoices`) **plus** every user-imported workspace project (`GET /api/dashboard-data`), with `row_number`, `row_index`, `raw_payload` drawer, SHA-256 manifests, honest `EST. ROI` note, and PII email masking toggle.
+- **Projects & Multi-File Data Studio (`src/datakit/studio.py` + `workspace.py`):**
+  - **Combined Project Overview & File-wise Results:** Add multiple CSV/JSON/XLSX/XML files into one project; inspect combined stats or click any file for isolated metrics.
+  - **Data Profiling:** Missing values, empty cells, duplicates, inferred column types, unique counts, incorrect formats, suspicious values, and inconsistent text formatting.
+  - **7-Field Validation & Reusable Custom Rules:** Every issue shows `file`, `row`, `column`, `actual_value`, `error_type`, `explanation`, and `suggested_fix`. Create reusable rule sets (`required`, `email`, `phone`, `numeric`, `gt_zero`, `min_value`, `max_value`, `enum`, `regex`) and apply them to any file.
+  - **Original File Protection & Safe Cleaning Preview:** Untouched original copies are always preserved; cleaning runs only on a separate working copy after a dry-run **Preview** (`Keep First`, `Keep Last`, `Manual Review`; user-defined defaults only — never invents missing data) with one-click **Reset to Original**.
+  - **Before vs. After Comparison & Problem Data Buckets:** Side-by-side diff, changed cell counts, removed duplicates, and separate **Invalid / Missing / Duplicates / Unresolved** views.
+  - **7 Export Artifacts (CSV & JSON) + Change Log:** Cleaned Dataset, Invalid Records, Error Report, Duplicate Records, Missing Data Report, Processing Summary, and Change Log (with full run & export history).
+  - **Refinement Grid (OpenRefine-style):** Inline cell editing, Undo/Redo stack, stars/flags, quick facets, column transforms, Permalink URLs, and `.tar.gz` project archive export/import.
 
 ```bash
-# 1. Sync latest Python pipeline outputs into the dashboard bundle
-python scripts/sync_dashboard_data.py
+# 1. Start Python FastAPI backend (port 8000)
+python -m uvicorn datakit.api:app --app-dir src --host 127.0.0.1 --port 8000
 
-# 2. Run the BadDrop dashboard locally
+# 2. Run BadDrop UI (port 5173)
 cd meridian
 npm install
 npm run dev

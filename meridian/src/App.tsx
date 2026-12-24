@@ -17,6 +17,10 @@ import { ExceptionsView } from './views/ExceptionsView';
 import { CleanDataView } from './views/CleanDataView';
 import { SchemasView } from './views/SchemasView';
 import { RunsAuditView } from './views/RunsAuditView';
+import { ProjectsView } from './views/ProjectsView';
+import { ImportStudioView } from './views/ImportStudioView';
+import { WorkspaceView } from './views/WorkspaceView';
+import { DataStudioView } from './views/DataStudioView';
 import { downloadCsv } from './utils/csv';
 
 const SIDEBAR_KEY = 'datakit_sidebar_collapsed';
@@ -27,7 +31,9 @@ export function App() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
 
-  const [activeView, setActiveView] = useState<NavView>('overview');
+  const initialProject = new URLSearchParams(window.location.search).get('project');
+  const [activeView, setActiveView] = useState<NavView>(initialProject ? 'workspace' : 'overview');
+  const [activeProjectId, setActiveProjectId] = useState<string | null>(initialProject);
   const [overviewScope, setOverviewScope] = useState<DatasetScope>('all');
   const [cleanDatasetKey, setCleanDatasetKey] = useState<DatasetKey>('orders');
 
@@ -65,25 +71,34 @@ export function App() {
     setToasts((prev) => prev.filter((item) => item.id !== id));
   }, []);
 
+const API_DASHBOARD_URL = 'http://127.0.0.1:8000/api/dashboard-data';
+
   const fetchData = useCallback(
     async (announce = false) => {
       setIsLoading(true);
       setLoadError(null);
       try {
-        const res = await fetch(`/data/dashboard_data.json?t=${Date.now()}`);
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status} loading /data/dashboard_data.json`);
+        let json: DashboardPayload;
+        try {
+          const liveRes = await fetch(`${API_DASHBOARD_URL}?t=${Date.now()}`);
+          if (!liveRes.ok) throw new Error(`HTTP ${liveRes.status}`);
+          json = (await liveRes.json()) as DashboardPayload;
+        } catch {
+          const res = await fetch(`/data/dashboard_data.json?t=${Date.now()}`);
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status} loading /data/dashboard_data.json`);
+          }
+          json = (await res.json()) as DashboardPayload;
         }
-        const json = (await res.json()) as DashboardPayload;
         setPayload(json);
         if (announce) {
-          pushToast('Reloaded latest real datakit pipeline artifacts.', 'info');
+          pushToast('Synced live pipeline & workspace data.', 'info');
         }
       } catch (err) {
         setLoadError(
           err instanceof Error
             ? err.message
-            : 'Failed to load real datakit outputs. Run python scripts/sync_dashboard_data.py.'
+            : 'Failed to load datakit outputs. Run python scripts/sync_dashboard_data.py.'
         );
       } finally {
         setIsLoading(false);
@@ -248,6 +263,7 @@ export function App() {
 
               {activeView === 'exceptions' && (
                 <ExceptionsView
+                  datasets={payload.datasets}
                   exceptions={allExceptions}
                   maskPii={maskPii}
                   onSelectException={(item) => setDrawerSelection({ kind: 'exception', item })}
@@ -275,6 +291,58 @@ export function App() {
                   maskPii={maskPii}
                   onToggleMaskPii={() => setMaskPii((prev) => !prev)}
                   onCopy={handleCopy}
+                />
+              )}
+
+              {activeView === 'projects' && (
+                <ProjectsView
+                  onOpenProject={(pid) => {
+                    setActiveProjectId(pid);
+                    setActiveView('studio');
+                  }}
+                  onGoToImport={() => setActiveView('import')}
+                  onNotify={pushToast}
+                  onDataChanged={() => void fetchData(false)}
+                />
+              )}
+
+              {activeView === 'import' && (
+                <ImportStudioView
+                  onProjectCreated={(pid) => {
+                    void fetchData(false);
+                    setActiveProjectId(pid);
+                    setActiveView('studio');
+                  }}
+                  onNotify={pushToast}
+                />
+              )}
+
+              {activeView === 'studio' && activeProjectId && (
+                <DataStudioView
+                  projectId={activeProjectId}
+                  onBack={() => {
+                    void fetchData(false);
+                    setActiveView('projects');
+                  }}
+                  onOpenGrid={(pid) => {
+                    setActiveProjectId(pid);
+                    setActiveView('workspace');
+                  }}
+                  onNotify={pushToast}
+                  onDataChanged={() => void fetchData(false)}
+                />
+              )}
+
+              {activeView === 'workspace' && activeProjectId && (
+                <WorkspaceView
+                  projectId={activeProjectId}
+                  onBack={() => {
+                    window.history.replaceState({}, '', window.location.pathname);
+                    void fetchData(false);
+                    setActiveView('studio');
+                  }}
+                  onNotify={pushToast}
+                  onDataChanged={() => void fetchData(false)}
                 />
               )}
             </>

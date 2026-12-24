@@ -1,7 +1,7 @@
-export type NavView = 'overview' | 'exceptions' | 'clean' | 'schemas' | 'runs';
+export type NavView = 'overview' | 'projects' | 'import' | 'workspace' | 'studio' | 'exceptions' | 'clean' | 'schemas' | 'runs';
 
-export type DatasetKey = 'orders' | 'customers' | 'invoices';
-export type DatasetScope = 'all' | DatasetKey;
+export type DatasetKey = string;
+export type DatasetScope = string;
 
 export interface SlaCalibration {
   min_pass_rate_pct: number;

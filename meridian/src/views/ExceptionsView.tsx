@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react';
 import { ArrowUpDown, ChevronLeft, ChevronRight, Search } from 'lucide-react';
-import type { DatasetScope, DecoratedException } from '../types';
+import type { DatasetBundle, DatasetScope, DecoratedException } from '../types';
 import { formatNumber, maskEmailValue } from '../utils/format';
 
 interface ExceptionsViewProps {
+  datasets: DatasetBundle[];
   exceptions: DecoratedException[];
   maskPii: boolean;
   onSelectException: (exc: DecoratedException) => void;
@@ -12,20 +13,18 @@ interface ExceptionsViewProps {
 type SortKey = 'row_number' | 'record_id' | 'column' | 'error_code';
 type SortDir = 'asc' | 'desc';
 
-const SCOPE_TABS: Array<{ id: DatasetScope; label: string }> = [
-  { id: 'all', label: 'All' },
-  { id: 'orders', label: 'Orders' },
-  { id: 'customers', label: 'Customers' },
-  { id: 'invoices', label: 'Invoices' },
-];
-
 const PAGE_SIZE = 10;
 
 export function ExceptionsView({
+  datasets,
   exceptions,
   maskPii,
   onSelectException,
 }: ExceptionsViewProps) {
+  const scopeTabs = useMemo(
+    () => [{ id: 'all', label: 'All' }, ...datasets.map((d) => ({ id: d.key, label: d.label }))],
+    [datasets]
+  );
   const [scope, setScope] = useState<DatasetScope>('all');
   const [codeFilter, setCodeFilter] = useState('ALL');
   const [search, setSearch] = useState('');
@@ -123,7 +122,7 @@ export function ExceptionsView({
           role="tablist"
           aria-label="Filter exceptions by dataset"
         >
-          {SCOPE_TABS.map((tab) => {
+          {scopeTabs.map((tab) => {
             const active = scope === tab.id;
             return (
               <button

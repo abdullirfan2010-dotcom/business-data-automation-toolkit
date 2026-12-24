@@ -4,8 +4,10 @@ import {
   ChevronRight,
   Database,
   FileCode2,
+  FolderKanban,
   History,
   LayoutDashboard,
+  UploadCloud,
   X,
 } from 'lucide-react';
 import type { NavView } from '../types';
@@ -23,6 +25,8 @@ interface SidebarProps {
 
 const WORKSPACE_ITEMS: Array<{ id: NavView; label: string; Icon: typeof LayoutDashboard }> = [
   { id: 'overview', label: 'Overview', Icon: LayoutDashboard },
+  { id: 'projects', label: 'Projects', Icon: FolderKanban },
+  { id: 'import', label: 'Import Studio', Icon: UploadCloud },
   { id: 'exceptions', label: 'Exceptions', Icon: AlertTriangle },
   { id: 'clean', label: 'Clean Data', Icon: Database },
   { id: 'schemas', label: 'Schemas & Rules', Icon: FileCode2 },

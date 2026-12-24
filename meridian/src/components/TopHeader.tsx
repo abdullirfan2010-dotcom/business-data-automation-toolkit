@@ -12,6 +12,10 @@ interface TopHeaderProps {
 
 const VIEW_BREADCRUMBS: Record<NavView, { section: string; label: string }> = {
   overview: { section: 'Pipeline', label: 'Overview' },
+  projects: { section: 'Workspace', label: 'Projects' },
+  import: { section: 'Workspace', label: 'Import Studio' },
+  workspace: { section: 'Workspace', label: 'Refinement Grid' },
+  studio: { section: 'Workspace', label: 'File Analysis & Cleaning Studio' },
   exceptions: { section: 'Pipeline', label: 'Exceptions' },
   clean: { section: 'Pipeline', label: 'Clean Data' },
   schemas: { section: 'Pipeline', label: 'Schemas & Rules' },

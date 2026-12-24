@@ -33,3 +33,6 @@ Thumbs.db
 # BadDrop dashboard build artifacts & dependencies
 meridian/node_modules/
 meridian/dist/
+
+# Isolated user-imported project workspaces (local runtime data)
+projects/
