@@ -90,8 +90,9 @@ export function Sidebar({
             onSelectView('overview');
             onCloseMobile();
           }}
-          className="flex items-center gap-2.5 text-left"
-          aria-label="BadDrop Home"
+          className="flex cursor-pointer items-center gap-2.5 text-left"
+          aria-label="BadDrop Dashboard"
+          title="Go to Overview Dashboard"
         >
           <BrandMark className="h-8 w-8 shrink-0" />
           {!isCompact && (
@@ -166,11 +167,11 @@ export function Sidebar({
         <button
           type="button"
           onClick={() => {
-            onSelectView('runs');
+            onSelectView('overview');
             onCloseMobile();
           }}
-          title={isCompact ? 'Arrowstack Internship · Project 1' : undefined}
-          className={`flex w-full items-center gap-3 rounded-lg p-2 text-left transition-colors hover:bg-[#24252D] ${
+          title={isCompact ? 'BadDrop — Open Dashboard' : 'Open Overview Dashboard'}
+          className={`flex w-full cursor-pointer items-center gap-3 rounded-lg p-2 text-left transition-colors hover:bg-[#24252D] ${
             isCompact ? 'justify-center' : ''
           }`}
         >

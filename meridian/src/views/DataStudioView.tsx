@@ -593,7 +593,7 @@ export function DataStudioView({
                     <option value="">Built-in Heuristic Rules Only</option>
                     {ruleSets.map((rs) => (
                       <option key={rs.id} value={rs.id}>
-                        {rs.name} ({rs.rules.length} rules)
+                        {rs.name} ({rs.rules.length} {rs.rules.length === 1 ? 'rule' : 'rules'})
                       </option>
                     ))}
                   </select>

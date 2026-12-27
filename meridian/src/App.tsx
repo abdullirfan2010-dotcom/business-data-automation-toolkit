@@ -196,7 +196,13 @@ const API_DASHBOARD_URL = 'http://127.0.0.1:8000/api/dashboard-data';
     <div className="flex min-h-screen bg-[#17181D] text-[#F4F3F8]">
       <Sidebar
         activeView={activeView}
-        onSelectView={setActiveView}
+        onSelectView={(view) => {
+          if (view === 'overview') {
+            window.history.replaceState({}, '', window.location.pathname);
+            setOverviewScope('all');
+          }
+          setActiveView(view);
+        }}
         collapsed={sidebarCollapsed}
         onToggleCollapse={() => setSidebarCollapsed((c) => !c)}
         mobileOpen={mobileMenuOpen}
